@@ -19,8 +19,8 @@
 <p class="eyebrow">Piter Garcia / Technical documentation</p>
 <h1>Methods &amp;<br><span>strategies.</span></h1>
 <p class="lead">I build systems and write the documentation people use to run, test and maintain them. I developed Pyramid to keep the evidence behind each recommendation traceable to its source.</p>
-<p class="principle">In MLADIS, one booking rule connects a database diagram, an operator’s guide and a test for double booking.</p>
-<div class="actions"><a class="btn primary" href="#samples">Browse samples →</a><a class="btn" href="#oop">Try the booking rule</a><a class="maps-link" href="#library">Project maps</a></div></div>
+<p class="principle">In MLADIS, <a href="#oop">one booking rule</a> connects a database diagram, an operator’s guide and a test for double booking.</p>
+<div class="actions"><a class="btn primary" href="#process">Follow a change →</a><a class="btn" href="#samples">Browse samples</a><a class="maps-link" href="#library">Project maps</a></div></div>
 <nav class="hero-visual methods-list" aria-label="Method index"><p class="eyebrow">Select a method</p>
 <a href="#pyramid"><span>01</span><span><strong>Pyramid</strong><small>My data-mining framework</small></span>→</a>
 <a href="#crisp-dm"><span>02</span><span><strong>CRISP-DM</strong><small>Missing data and valid comparisons</small></span>→</a>
@@ -29,6 +29,7 @@
 <a href="#sdlc"><span>05</span><span><strong>SDLC</strong><small>Accessibility and release testing</small></span>→</a>
 <a href="#quantum"><span>06</span><span><strong>Quantum evaluation</strong><small>Reward and route balance</small></span>→</a>
 <a href="#puzzle-plan"><span>07</span><span><strong>Puzzle Plan</strong><small>Reusing evidence across disciplines</small></span>→</a>
+<a href="#process"><span>08</span><span><strong>Documentation engineering</strong><small>Requirements, release and maintenance</small></span>→</a>
 </nav></div></section>
 <div class="wrap book methods-book" id="methods">
 <nav class="contents" aria-label="Jump between methods">
@@ -39,6 +40,7 @@
 <a href="#sdlc"><span>05</span>SDLC</a>
 <a href="#quantum"><span>06</span>Quantum evaluation</a>
 <a href="#puzzle-plan"><span>07</span>Puzzle Plan</a>
+<a href="#process"><span>08</span>Process</a>
 <a href="#samples">Writing samples ↓</a>
 <a href="#library">Project maps ↓</a></nav>
 <div class="chapters">
@@ -158,6 +160,55 @@
 <details><summary>Apply the same distinction to a seminar forecast</summary><p>In an eight-week seminar prototype, the weekly floor is 20 attendances. In the synthetic example, week 3 misses the floor. Week 4 models a recovery. I keep the missed target visible alongside the forecast so a proposed intervention never reads as an observed result.</p></details>
 <nav class="evidence-links" aria-label="Puzzle Plan examples"><a href="mladis-system.html#portfolio">Portfolio object model →</a><a href="mladis-system.html#education">Learning evidence →</a><a href="quantum-system.html#products">Research evidence families →</a></nav>
 </section>
+<section tabindex="-1" class="chapter method" id="process">
+<div class="marker"><small>08 / Documentation engineering</small><a href="#main">Index ↑</a></div>
+<h2>From requirements to release and maintenance</h2>
+<p>I write the requirement as a testable rule, map it to the design and document how to reproduce the result. My release notes tell the next maintainer what passed and what still needs checking.</p>
+<nav class="case-links" aria-label="Documentation engineering examples">
+<a href="#process-mladis">MLADIS</a>
+<a href="#process-quantum">Quantum</a>
+<a href="#process-web">Web Application</a>
+</nav>
+<article class="change" id="process-mladis" tabindex="-1" aria-labelledby="mladis-question">
+<div class="method-pair"><div><p class="eyebrow">MLADIS / Reservation entry</p>
+<h3 id="mladis-question">Who made the request, and who is the guest?</h3>
+<p>A staff member enters a stay for a guest. Reusing the public booking form could put the employee’s details on the request. I documented the two identities separately in the form, the service and the audit record.</p></div>
+<a class="method-figure inspect" href="mladis-portal.html#fig-entry"><img loading="lazy" src="figures/entry.svg" alt="The staff form passes guest details and operator identity through separate checks before creating an inquiry."><span>Inspect staff reservation entry</span></a></div>
+<ol class="trace">
+<li><strong>Requirement<small>Staff request</small></strong><p>A successful save creates one inquiry. It must not confirm a stay, charge the guest, place a hold, issue an invoice or send email. <a href="mladis-system.html#fig-erd-inventory">Booking model →</a></p></li>
+<li><strong>Design<small>Form contract</small></strong><p>Reuse the guest form’s validation. When dates change, discard the old availability result. Check inventory again on the server before saving. <a href="mladis-portal.html#entry">Form behavior →</a></p></li>
+<li><strong>Acceptance<small>Scenario test</small></strong><p>Block the dates between the availability check and the save. The server must reject the request. The form must preserve the draft. After a valid save, reload the selected inquiry and check for duplicates. <a href="mladis-portal.html#entry-tests">Test record →</a></p></li>
+<li><strong>Release<small>Build notes</small></strong><p>All 15 new backend tests passed. Both opt-in browser suites passed separately at 390, 834 and 1,440 px. The evidence covers the local build only.</p></li>
+<li><strong>Maintenance<small>Layout retest</small></strong><p>On narrow screens, the same nine table cells became labeled rows. I checked six screen sizes for the layout change and kept that result separate from the creation tests. <a href="mladis-portal.html#entry-tests">Layout check →</a></p></li>
+</ol>
+</article>
+<article class="change" id="process-quantum" tabindex="-1" aria-labelledby="quantum-question">
+<div class="method-pair"><div><p class="eyebrow">Quantum / P165 release</p>
+<h3 id="quantum-question">Can 7,200 rows hide a missing result?</h3>
+<p>A missing policy and a duplicate can cancel each other out in a row count. For the P165 routing comparison, I made the experimental condition the unit of verification. That gives a reviewer a practical way to trace a chart back to the runs it represents.</p></div>
+<a class="method-figure inspect" href="quantum-system.html#fig-comparison"><img loading="lazy" src="figures/comparison.svg" alt="Filter settings select matched conditions with one result per model in the P165 comparison."><span>Inspect the P165 comparison</span></a></div>
+<ol class="trace">
+<li><strong>Requirement<small>Data contract</small></strong><p>Compare five routing policies with the Oracle reference under identical conditions. If one result is missing, the pair is unavailable. Zero would mean something different. <a href="quantum-system.html#contract">Data contract →</a></p></li>
+<li><strong>Design<small>Grouping key</small></strong><p>Group by allocator, replay, scale, threat, position and frame count. Within each group, require the six expected model IDs exactly once. <a href="quantum-system.html#verify">Matching rule →</a></p></li>
+<li><strong>Acceptance<small>Negative test</small></strong><p>Replace one policy with a second copy of another. The count stays at six. The check must identify both the missing model and the duplicate. <a href="quantum-system.html#pair-check">Try the check →</a></p></li>
+<li><strong>Release<small>Export record</small></strong><p>The published file matched the local export byte for byte: 7,200 outcomes across 1,200 matched conditions. The release verifier also checked 120 filter cohorts and five recorded histories. <a href="quantum-system.html#export-record">Release record →</a></p></li>
+<li><strong>Maintenance<small>Regression note</small></strong><p>When a chart goes blank, check which groups the view requested before changing the data. In a separate P100 repair, reading the recorded group names restored three panels without changing a single outcome. <a href="quantum-portal.html#query">P100 regression →</a></p></li>
+</ol>
+</article>
+<article class="change" id="process-web" tabindex="-1" aria-labelledby="web-question">
+<div class="method-pair"><div><p class="eyebrow">Web Application / Accessibility review</p>
+<h3 id="web-question">When is it safe to scan a recovered page?</h3>
+<p>The error alert vanished as soon as loading began. A test could pass before the records came back. I changed the test to wait for evidence a keyboard user could work with: a known row in the recovered list.</p></div>
+<a class="method-figure inspect" href="web-qa.html#fig-release"><img loading="lazy" src="figures/release.svg" alt="The release review distinguishes local checks, runtime evidence and acceptance of the user workflow."><span>Inspect release acceptance</span></a></div>
+<ol class="trace">
+<li><strong>Requirement<small>Keyboard task</small></strong><p>After an error, a keyboard user must be able to retry and reach the expected records. An empty alert area cannot establish recovery. <a href="web-qa.html#access">Recovery procedure →</a></p></li>
+<li><strong>Design<small>Test procedure</small></strong><p>Return a controlled error, restore the synthetic response and activate Retry by keyboard. Start the scan only after the expected row appears. If it never appears, fail recovery.</p></li>
+<li><strong>Acceptance<small>Defect report</small></strong><p>Both builds passed eight state checks across two lists. After recovery, the number of nodes flagged for contrast fell from 17 to 11 and from 22 to 18. <a href="web-qa.html#state-checks">Eight checks →</a></p></li>
+<li><strong>Release<small>Review decision</small></strong><p>Hold the accessibility change. Every scan still flagged a landmark issue, and the automated checks did not establish screen-reader behavior. <a href="web-qa.html#release">Release criteria →</a></p></li>
+<li><strong>Maintenance<small>Focus retest</small></strong><p>A follow-up patch cleared that landmark warning. Focus reached the main content on two of three routes. The third passed in isolation, so I kept the inconsistent result in the report. <a href="web-qa.html#focus-check">Retest notes →</a></p></li>
+</ol>
+</article>
+</section>
 </div></div>
 <section id="samples" class="wrap work-list" aria-labelledby="sample-heading">
 <div class="library-head"><h2 id="sample-heading">Writing samples</h2><p>Open a specific procedure, diagram or guide in its project. Filter by the kind of documentation you need.</p></div>
@@ -229,6 +280,25 @@
 <script src="viewer.js"></script>
 <script src="examples.js"></script>
 <script>
+// The hash is the shareable case selection. Without scripts all records remain readable.
+const cases = [...document.querySelectorAll('.case-links a')];
+const processSection = document.querySelector('#process');
+function selectCase(){
+  const selected = cases.find(a => a.hash === location.hash);
+  if (!selected && location.hash !== '#process' && cases.some(a => a.hasAttribute('aria-current'))) return;
+  for (const a of cases) {
+    const current = a === (selected || cases[0]);
+    document.querySelector(a.hash).hidden = !current;
+    if (current) a.setAttribute('aria-current','location');
+    else a.removeAttribute('aria-current');
+  }
+  if (selected) {
+    document.querySelector(selected.hash).focus({preventScroll:true});
+    processSection.scrollIntoView();
+  }
+}
+selectCase();
+addEventListener('hashchange', selectCase);
 const links = [...document.querySelectorAll('.methods-book .contents a')];
 const sections = links.map(link => document.querySelector(link.hash));
 let previous;

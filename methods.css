@@ -138,3 +138,38 @@ a.method-figure.inspect::after{display:none}
   #viewer .tools strong{font-size:14px}
   #viewer .tools #close{margin-left:auto}
 }
+/* Documentation engineering: show each change alongside its original guide. */
+.case-links{display:flex;gap:clamp(12px,3vw,32px);border-bottom:1px solid #bacbd0}
+.case-links a{padding:11px 0;text-decoration:none;font-size:15px;font-weight:650;color:#3c5568;border-bottom:3px solid transparent}
+.case-links a:is(:hover,[aria-current]){color:#0b6561;border-color:var(--teal)}
+.change{scroll-margin-top:56px;padding-top:24px}
+.change:focus{outline:none}
+.change h3{font-size:clamp(23px,2.15vw,30px);letter-spacing:-.03em;line-height:1.16;margin:10px 0 14px}
+.trace{list-style:none;counter-reset:step;margin:24px 0 0;padding:0;font-size:15px}
+.trace li{counter-increment:step;display:grid;grid-template-columns:164px 1fr;gap:4px 16px;border-top:1px solid #c9d8d9;padding:15px 0}
+.trace strong{color:#105f5c}
+.trace strong::before{content:counter(step,decimal-leading-zero);margin-right:10px;color:#506670;font:13px monospace}
+.trace a{display:inline-block;color:#105f5c;font-weight:650;text-underline-offset:3px;margin-left:3px;font-size:14px}
+#pair-check code{overflow-wrap:anywhere}
+#pair-check button{margin-top:12px;cursor:pointer}
+#pair-check button[hidden]{display:none}
+#process-web .method-figure img{height:auto;min-height:100px}
+#process .change h3{color:var(--navy)}
+.trace strong small{display:block;margin-left:26px;color:#48626e;font-size:13px;font-weight:450}
+#pair-check output{display:block;margin-top:12px;font-size:15px;font-weight:650;color:#105f5c}
+#pair-check [data-repeated],#pair-check [data-fail]{background:#fff1dc;color:#7c3912}
+#pair-check ul{display:grid;list-style:none;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));padding:0;gap:5px}
+#pair-check li{background:#e9f3f1;padding:7px;font-size:14px;margin:0}
+@media(max-width:680px){
+  .trace li{grid-template-columns:1fr}
+  .trace strong small{display:inline;margin-left:10px}
+  .case-links{justify-content:space-between;gap:8px}
+  .case-links a{font-size:14px}
+  .change{scroll-margin-top:72px}
+}
+@media print{
+  .case-links,#pair-check button{display:none}
+  .change[hidden]{display:block}
+  .change+.change{break-before:page}
+  .trace li{break-inside:avoid}
+}

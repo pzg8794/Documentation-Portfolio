@@ -186,13 +186,51 @@
 <tr><td>Pairing</td><td>Group by allocator, replay, scale, threat, position and frames. Each group contains each of the six models exactly once.</td><td>Report missing and repeated model IDs with the group key. Never pair across groups.</td></tr>
 <tr><td>History</td><td>For each recorded policy, the final cumulative reward agrees with its matched outcome.</td><td>Check frame count and source identity. Do not infer a trajectory from a scalar.</td></tr>
 <tr><td>Balance</td><td>Eight equally used routes score 100%. One used route out of eight scores 12.5%. No selections gives no value.</td><td>Keep unused routes in the denominator. Distinguish an empty history from a concentrated one.</td></tr></tbody></table></div></details></article>
+<article class="card excerpt" id="pair-check">
+<p class="eyebrow">Worked example · P165 model IDs</p>
+<h3>Would this group pass?</h3>
+<p>These six IDs come from the first condition in the published export: Default allocator, replay T, scale 1.0, adaptive threat, position 1 and 4,000 frames. The exercise changes only the display, never the export.</p>
+<ul><li><code>CPursuitNeuralUCB</code></li><li><code>EXPNeuralUCB</code></li><li><code>GNeuralUCB</code></li><li><code>Oracle</code></li><li><code>iCEpochGreedyNeuralUCB</code></li><li><code>iCPursuitNeuralUCB</code></li></ul>
+<button type="button" class="btn primary" hidden>Duplicate one model</button>
+<output aria-live="polite">Pass · 6 rows, 6 distinct models. Each expected model appears once.</output>
+</article>
+<script>
+{
+  const example = document.querySelector('#pair-check');
+  const ids = [...example.querySelectorAll('li code')];
+  const expected = ids.map(node => node.textContent);
+  const toggle = example.querySelector('button');
+  const result = example.querySelector('output');
+  toggle.hidden = false;
+  toggle.onclick = () => {
+    const duplicate = ids[5].textContent === expected[5];
+    ids[5].textContent = duplicate ? expected[4] : expected[5];
+    const observed = ids.map(node => node.textContent);
+    const missing = expected.find(id => !observed.includes(id));
+    const repeated = observed.find((id,i) => observed.indexOf(id) !== i);
+    ids.forEach(node => node.parentElement.toggleAttribute('data-repeated',node.textContent === repeated));
+    result.toggleAttribute('data-fail',!!missing);
+    result.textContent = (missing ? 'Fail' : 'Pass') + ' · ' + observed.length + ' rows, ' +
+      new Set(observed).size + ' distinct models. ' +
+      (missing ? 'Repeated: ' + repeated + '. Missing: ' + missing + '.' : 'Each expected model appears once.');
+    toggle.textContent = duplicate ? 'Restore the original group' : 'Duplicate one model';
+  };
+}
+</script>
 <div class="grid2"><article class="card"><p class="eyebrow">Developer README</p><h3 id="readme">Run the repository checks</h3><p>These commands apply to the research exhibit source checkout, not this documentation site. Start with Git, Python 3 and Node.js. From the root of a clean local checkout, run each command in order. Stop at the first failed check.</p><pre>git rev-parse HEAD
 python3 tests/verify_research.py
 python3 tests/verify_poster.py
 node tests/verify_mediation.mjs</pre><p>Save the commit hash with the check results. Preview the site with <code>python3 -m http.server 8000 --bind 127.0.0.1</code> and open <code>http://127.0.0.1:8000/#evidence</code>. Stop the server with Ctrl+C.</p></article>
 <article class="card"><p class="eyebrow">Strategy</p><h3>Define what a passing check proves</h3><p>I separate the research export, poster and mediation checks because a valid dataset can still be misrepresented in another artifact. A check applies to the revision you ran, not a newer live deployment.</p><h4>If a comparison is incomplete</h4><p>Match both observations on their experimental conditions. If either member is absent, mark the pair unavailable and report the number excluded. Substituting zero would create a measured difference where none was observed.</p><p><b>Issue report:</b> include the commit, failing command, first failed assertion and affected artifact. Keep the original export intact.</p></article></div>
 <aside class="call"><strong>Recorded result.</strong> The P165 verifier passed across 7,200 rows, 120 filter cohorts and five matched histories. That verifies the published comparison structure, not the performance of a new simulation.</aside>
-<nav class="method-return" aria-label="Methods for verify"><span>Methods</span><a href="index.html#crisp-dm">CRISP-DM ↗</a><a href="index.html#sdlc">SDLC ↗</a></nav>
+<article class="card excerpt" id="export-record">
+<p class="eyebrow">Release record · P165</p>
+<h3>What reached the reader?</h3>
+<p>On December 20, 2026, I compared the public CSV without signing in against the repository copy and local export. All three had the same SHA-256 digest. A separate membership check found exactly six distinct expected model IDs in each of 1,200 experimental conditions.</p>
+<p>These are different checks. A digest tests whether the same file reached the reader. The membership check tests whether the rows support a matched comparison. Neither requires rerunning a simulation.</p>
+<details><summary>File and checksum</summary><p><code>data/latest-outcomes.csv</code> · Revision <code>e13cbe6b0d51</code></p><p><code>6c2e0f108ebfd3fd0b450d5c8078e95071bd2ea80915a48eb73d9855a47a540e</code></p></details>
+</article>
+<nav class="method-return" aria-label="Methods for verify"><span>Methods</span><a href="index.html#crisp-dm">CRISP-DM ↗</a><a href="index.html#sdlc">SDLC ↗</a><a href="index.html#process-quantum">Follow the change ↗</a></nav>
 </section>
 <section class="chapter" tabindex="-1" id="products"><div class="marker"><small>05 / Evidence families</small><a href="#map">Map ↑</a></div>
 <h2>Choose the evidence family before interpreting a result</h2>

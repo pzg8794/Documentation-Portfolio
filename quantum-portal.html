@@ -172,7 +172,11 @@
 <p>Read the dataset identity and applied filters together. A request for grouped results should show the replay groups that actually exist in each comparison column.</p>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Recorded membership reference"><table><thead><tr><th scope="col">Recorded membership</th><th scope="col">Display</th><th scope="col">Incorrect behavior</th></tr></thead><tbody><tr><th scope="row">T only</th><td>T</td><td>Inventing a combined group</td></tr><tr><th scope="row">Tb only</th><td>Tb</td><td>Leaving a valid panel blank</td></tr><tr><th scope="row">Separate T and Tb</th><td>Two groups</td><td>Averaging without an agreed rule</td></tr><tr><th scope="row">Recorded combined group</th><td>Combined group</td><td>Splitting a summary into invented individual values</td></tr></tbody></table></div>
 <aside class="call"><strong>Resolved display defect.</strong> A grouped view looked only for a combined key. The source contained Tb alone. Selecting Tb exposed the data. Reading the actual group keys restored three panels across 1,800 recorded P100 outcomes. That repair changed display logic, not the science.</aside><p class="scope">This P100 regression case is separate from the P165 comparison below.</p>
-<nav class="method-return" aria-label="Methods for query"><span>Methods</span><a href="index.html#mvc">MVC ↗</a></nav>
+<article class="card excerpt" id="layout-result"><p class="eyebrow">Maintenance note · P100</p>
+<h3>Recover the panels without recomputing the series</h3>
+<p>Compare two columns with different replay groups. If one contains only <code>Tb</code>, selecting the grouped view must still show its three panels. Read the keys from each column separately. Never use the first column to decide which panels belong to the second.</p>
+<p><b>Local verification:</b> six layout checks passed. Across 1,800 recorded outcomes, the first informed-pursuit marker at 50 frames still read 5.538 reward units per frame, with 20 of 20 observations. The repair changed the view, not the underlying experiment.</p></article>
+<nav class="method-return" aria-label="Methods for query"><span>Methods</span><a href="index.html#mvc">MVC ↗</a><a href="index.html#process-quantum">Follow the change ↗</a></nav>
 </section>
 <section class="chapter" tabindex="-1" id="model"><div class="marker"><small>03 / Analysis model</small><a href="#map">Map ↑</a></div>
 <h2>Read the denominator</h2>

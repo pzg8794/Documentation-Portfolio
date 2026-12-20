@@ -177,12 +177,18 @@
 <p>The original test started an accessibility scan as soon as the error alert disappeared. That condition was also true while the table was loading. A scan could finish without ever examining the recovered rows.</p>
 <div class="steps"><div><strong>01</strong>Return an error</div><div><strong>02</strong>Retry by keyboard</div><div><strong>03</strong>Wait for the expected row</div><div><strong>04</strong>Scan the recovered view</div></div>
 <p><b>Acceptance rule:</b> restore a valid synthetic response before activating Retry. Wait for the known fixture row, not a timeout. If the row never appears, record a recovery failure and do not label a loading-state scan as recovered.</p>
-<details open><summary>Read the test report · Two lists, four states</summary>
+<details id="state-checks" open><summary>Read the test report · Two lists, four states</summary>
 <p>Automated contrast findings by affected node, baseline → draft. Both builds passed all eight state and recovery checks.</p>
 <div class="table-wrap"><table><thead><tr><th>View</th><th>Empty</th><th>Populated</th><th>Error</th><th>Recovered</th></tr></thead><tbody><tr><td>List A</td><td>17 → 10</td><td>17 → 11</td><td>18 → 10</td><td>17 → 11</td></tr><tr><td>List B</td><td>21 → 17</td><td>22 → 18</td><td>16 → 10</td><td>22 → 18</td></tr></tbody></table></div>
 <p><b>Decision:</b> keep the corrected wait. Contrast findings fell in every state, but each scan still reported a landmark issue. Keep accessibility review open. These local synthetic checks did not test screen-reader announcements or production permissions.</p></details></article>
 
-<nav class="method-return" aria-label="Methods for access"><span>Methods</span><a href="index.html#sdlc">SDLC ↗</a></nav>
+<article class="card excerpt" id="focus-check"><p class="eyebrow">Maintenance note · Synthetic keyboard test</p>
+<h3>The warning cleared. Where did focus go?</h3>
+<p>A separate draft placed the skip link inside a labeled navigation landmark. With both drafts in place, the automated scan no longer flagged the landmark on any of three routes. I checked what happened after activating the link with Enter.</p>
+<p>On two routes, focus moved to the main content. On the home page, focus stayed on the document body. The home page passed on an isolated rerun. That left the cause unresolved.</p>
+<p><b>Hold for review.</b> The test focused the link programmatically. Repeat the full route sequence using Tab from page entry, check the focus target after Enter, and verify the experience with a screen reader before accepting the change.</p>
+</article>
+<nav class="method-return" aria-label="Methods for access"><span>Methods</span><a href="index.html#sdlc">SDLC ↗</a><a href="index.html#process-web">Follow the change ↗</a></nav>
 </section>
 <section class="chapter" tabindex="-1" id="release"><div class="marker"><small>05 / Release evidence</small><a href="#map">Map ↑</a></div>
 <h2>What qualifies as release evidence?</h2>
