@@ -9,12 +9,13 @@
 <link rel="stylesheet" href="portfolio-navigation.css">
 <link rel="stylesheet" href="samples.css">
 <link rel="stylesheet" href="methods.css">
+<script src="viewer.js" defer></script>
 <script src="reader.js" defer></script>
 </head>
 <body class="project-page portfolio-overview"><a class="skip" href="#main">Skip to content</a>
 <div class="draftbar"><div class="wrap"><span>DOCUMENTATION PORTFOLIO · PITER GARCIA</span><span>Read-only samples · No sign-in</span></div></div>
 <header class="mast"><div class="wrap"><a class="brand" href="index.html"><span class="monogram" aria-hidden="true">PG</span><span><strong>Piter Garcia</strong><small>Documentation portfolio</small></span></a>
-<nav class="nav" aria-label="Projects"><a href="index.html">Methods</a><a href="mladis-system.html">MLADIS System</a><a aria-current="page" href="mladis-portal.html">MLADIS Portal</a><a href="quantum-system.html">Quantum System</a><a href="quantum-portal.html">Quantum Portal</a><a href="web-qa.html">Web Application</a></nav></div></header>
+<nav class="nav" aria-label="Projects"><a href="index.html">Methods</a><a href="index.html#samples">Samples</a><a href="mladis-system.html">MLADIS System</a><a aria-current="page" href="mladis-portal.html">MLADIS Portal</a><a href="quantum-system.html">Quantum System</a><a href="quantum-portal.html">Quantum Portal</a><a href="web-qa.html">Web Application</a></nav></div></header>
 <main id="main" class="wrap manual">
 <header class="intro"><div><p class="eyebrow">02 / MLADIS Portal</p><h1>MLADIS operations portal</h1></div><p>Follow a staff reservation request from the availability check to the guest record. See which views share data, when a selection becomes stale, and what a successful save actually creates.</p></header>
 <div class="atlas " id="map">
@@ -188,7 +189,7 @@
 <h2>Calendar: match the resource, not just the listing</h2>
 <p>Start with the physical resources the offer consumes. A calendar can advertise two separate units and their combination. The combined listing has its own content and history, but it cannot supply an extra unit of capacity.</p>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Overlapping dates reference"><table><thead><tr><th scope="col">Overlapping dates</th><th scope="col">A</th><th scope="col">B</th><th scope="col">A+B</th></tr></thead><tbody><tr><th scope="row">Neither occupied</th><td>Available</td><td>Available</td><td>Available</td></tr><tr><th scope="row">A occupied</th><td>Blocked</td><td>Available</td><td>Blocked</td></tr><tr><th scope="row">B occupied</th><td>Available</td><td>Blocked</td><td>Blocked</td></tr><tr><th scope="row">Combined stay</th><td>Blocked</td><td>Blocked</td><td>Blocked</td></tr></tbody></table></div><p class="scope">Illustrative inventory check. Assume no other blocks or restrictions. The calendar rechecks live availability when the request is created.</p>
-<a class="jump" href="mladis-system.html#booking">Inspect the inventory ERD →</a>
+<a class="jump" href="mladis-system.html#fig-erd-inventory">Inspect the inventory ERD →</a>
 <aside class="call"><strong>Calendar QA.</strong> In the recorded Rooms and Nights review, 24 frontend tests passed. The resize check covered 320–1440 CSS pixels. Reaching the last date disabled forward navigation. This was a navigation check, not a booking transaction.</aside>
 <nav class="method-return" aria-label="Methods for availability"><span>Methods</span><a href="index.html#oop">OOP ↗</a></nav>
 </section>
@@ -234,7 +235,11 @@
 <p><b>To export nine:</b> clear the two selections, leave Open active and export all matches. Verify nine distinct order IDs, including the one on page two. If the file contains eight, compare its IDs against the first page before reporting a pagination defect.</p>
 <details><summary>Reconcile status, cost and trend discrepancies</summary><ul><li>Pending means Draft, so this example returns three. Open also includes Logged, Scheduled and In progress. Overdue means still open more than seven days after reporting.</li><li>Group costs by report month and currency. A December report paid in January belongs in December. Do not combine currencies into one total.</li><li>The 14-day trend groups orders by reported day and current state. Closing an old order can change a previous day’s grouping. It is not a daily snapshot.</li></ul></details></article>
 <figure class="plate" id="fig-work-orders-frontend"><a class="enlarge" href="figures/work-orders-frontend.svg" aria-label="Inspect Work order projections"><img loading="lazy" src="figures/work-orders-frontend.svg" alt="Work order projections"><span>Inspect diagram</span></a><figcaption><small>Design contract</small><h3>Work order projections</h3><p>A snapshot supplies rows and metrics. The selected object drives the detail panel, report preview and timeline. The table does not decide whether a report is ready.</p></figcaption></figure><div class="grid2"><article class="card"><p class="eyebrow">Export guide</p><h3>Prepare a list of open orders</h3><ol><li>Apply the filters for the ledger you need. The summary metrics reflect these filters.</li><li>Choose <b>Open</b> for Draft, Logged, Scheduled and In progress orders. Choose <b>Pending</b> only if you want drafts.</li><li>To export a subset, check the rows you need and export the selection. For the entire filtered tab, clear the selection and export all matches.</li><li>Open the CSV. Count data rows without the header and compare them with the intended set, including matches on later pages.</li></ol></article>
-<article class="card"><p class="eyebrow">Strategy</p><h3>Show where the counts diverge</h3><p>I use a worked example to distinguish what the summary counts from what the file contains. These figures are illustrative.</p><div class="table-wrap"><table><thead><tr><th>Scope</th><th>Example</th></tr></thead><tbody><tr><td>Filtered ledger</td><td>14 orders across all states</td></tr><tr><td>Open tab</td><td>10 matches across two pages</td></tr><tr><td>Selected rows</td><td>3 orders for follow-up</td></tr></tbody></table></div><p><b>Expected:</b> the selection produces three data rows. Exporting all open matches produces ten, even though the first page shows only eight.</p></article></div>
+<article class="card"><p class="eyebrow">Troubleshooting · Same example</p><h3>What does the row count tell you?</h3>
+<p>Exclude the header. Use the same property, date range and Open tab as in the example above.</p>
+<dl><dt><b>2 rows</b> · Selection</dt><dd>Check whether the two marked orders are the ones in the file. Clear the selection before exporting all matches.</dd>
+<dt><b>8 rows</b> · Page limit</dt><dd>Look for the ninth order on page two. If it is missing from the file, compare the exported IDs with the first page.</dd>
+<dt><b>9 rows</b> · Expected count</dt><dd>Verify nine distinct IDs. A duplicate can conceal a missing order even when the total looks right.</dd></dl></article></div>
 <a class="jump" href="mladis-system.html#maintenance">Review closeout and archive controls →</a>
 <nav class="method-return" aria-label="Methods for export"><span>Methods</span><a href="index.html#crisp-dm">CRISP-DM ↗</a><a href="index.html#sdlc">SDLC ↗</a></nav>
 </section>
