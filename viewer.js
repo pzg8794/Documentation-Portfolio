@@ -51,7 +51,7 @@
   const jump = document.createElement('select');
   jump.setAttribute('aria-label','Find a table in this diagram');
   fit.before(jump);
-  let width, fitWidth, maxWidth, drag, centers;
+  let width, fitWidth, maxWidth, drag, centers, ready = false;
   function scale(to, reset=false) {
     const x = image.clientWidth <= pan.clientWidth ? .5 : (pan.scrollLeft + pan.clientWidth / 2) / image.clientWidth;
     const y = image.clientHeight <= pan.clientHeight ? .5 : (pan.scrollTop + pan.clientHeight / 2) / image.clientHeight;
@@ -90,11 +90,19 @@
       chapter.hidden = !link.classList.contains('inspect');
       chapter.href = link.href;
       [plus,minus,fit,labels].forEach(control => control.disabled = true);
-      image.onload = () => { if (viewer.open) measure(); };
+      // A cached SVG may already be complete and still dispatch load later.
+      // Initialize once so the late event cannot reset a reader's table choice.
+      ready = false;
+      function initialize() {
+        if (ready || !viewer.open || !image.complete || !image.naturalWidth) return;
+        ready = true;
+        measure();
+      }
+      image.onload = initialize;
       image.onerror = () => { viewer.querySelector('strong').textContent = 'Diagram unavailable: ' + title; };
       image.src = src;
       viewer.showModal();
-      if (image.complete && image.naturalWidth) measure();
+      initialize();
     });
   });
   jump.onchange = () => {
@@ -112,7 +120,15 @@
     pan.focus({preventScroll:true});
   };
   viewer.querySelector('#close').onclick = () => viewer.close();
-  window.addEventListener('resize', () => { if (viewer.open && image.naturalWidth) measure(); });
+  window.addEventListener('resize', () => {
+    if (!viewer.open || !ready) return;
+    const selected = jump.value;
+    measure();
+    if (selected) {
+      jump.value = selected;
+      jump.onchange();
+    }
+  });
   pan.onpointerdown = event => {
     if (event.pointerType !== 'mouse' || event.button !== 0) return;
     pan.setPointerCapture(event.pointerId);
