@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:,">
-<title>Quantum experiment architecture — Piter Garcia</title>
+<title>Experiment pipelines &amp; release checks | Quantum System — Piter Garcia</title>
+<meta name="description" content="Trace a routing result from the experiment to the published dataset. Use the release checklist to catch a missing model even when the file contains all 7,200 rows.">
 <link rel="stylesheet" href="portfolio-v1.css">
 <link rel="stylesheet" href="portfolio-navigation.css">
 <link rel="stylesheet" href="samples.css">
@@ -15,9 +16,9 @@
 <body class="project-page portfolio-overview"><a class="skip" href="#main">Skip to content</a>
 <div class="draftbar"><div class="wrap"><span>DOCUMENTATION PORTFOLIO · PITER GARCIA</span><span>Read-only samples · No sign-in</span></div></div>
 <header class="mast"><div class="wrap"><a class="brand" href="index.html"><span class="monogram" aria-hidden="true">PG</span><span><strong>Piter Garcia</strong><small>Documentation portfolio</small></span></a>
-<nav class="nav" aria-label="Projects"><a href="index.html">Methods</a><a href="index.html#samples">Samples</a><a href="mladis-system.html">MLADIS System</a><a href="mladis-portal.html">MLADIS Portal</a><a aria-current="page" href="quantum-system.html">Quantum System</a><a href="quantum-portal.html">Quantum Portal</a><a href="web-qa.html">Web Application</a></nav></div></header>
+<nav class="nav" aria-label="Projects"><a href="index.html#samples">Samples</a><a href="index.html#methods">Methods</a><a href="mladis-system.html">MLADIS System</a><a href="mladis-portal.html">MLADIS Portal</a><a aria-current="page" href="quantum-system.html">Quantum System</a><a href="quantum-portal.html">Quantum Portal</a><a href="web-qa.html">Web Application</a></nav></div></header>
 <main id="main" class="wrap manual">
-<header class="intro"><div><p class="eyebrow">03 / Quantum System</p><h1>Quantum experiment architecture</h1></div><p>A run log tells you that something happened. To justify a comparison, you also need to know which evaluator produced each outcome, what was held constant, and which revision reached the chart.</p></header>
+<header class="intro"><div><p class="eyebrow">03 / Quantum System</p><h1>Experiment pipelines &amp; release checks</h1></div><p>Trace a routing result from the experiment to the published dataset. Use the release checklist to catch a missing model even when the file contains all 7,200 rows.</p></header>
 <div class="atlas " id="map">
 <div class="map-head"><h2>System map</h2><p>Select a component to explore it</p></div>
 <svg class="map" role="group" aria-label="Quantum System diagram" width="713pt" height="138pt"
@@ -163,7 +164,7 @@
 <h2>Prepare a revision without overwriting the source</h2>
 <p>Preparation starts with a declared roster. The publisher preserves the inputs, derives the requested projection and verifies the published product before the dashboard consumes it. Existing evidence, complete membership and publication are separate checks.</p>
 <figure class="plate" id="fig-prepared-data"><a class="enlarge" href="figures/prepared-data.svg" aria-label="Inspect Prepared dataset upgrade path"><img loading="lazy" src="figures/prepared-data.svg" alt="Prepared dataset upgrade path"><span>Inspect diagram</span></a><figcaption><small>Preparation design</small><h3>Prepared dataset upgrade path</h3><p>Follow a dataset and revision through projection, validation and publication. The ledger retains both the original source identity and the output receipt. The model reads the published projection.</p></figcaption></figure>
-<div class="table-wrap" tabindex="0" role="region" aria-label="Question reference"><table><thead><tr><th scope="col">Question</th><th scope="col">Evidence needed</th><th scope="col">If absent</th></tr></thead><tbody><tr><th scope="row">Was this run assigned?</th><td>Evaluator and runner membership</td><td>Keep it outside the group.</td></tr><tr><th scope="row">Did it finish?</th><td>Recorded outcome and expected horizon</td><td>Do not infer completion from a log.</td></tr><tr><th scope="row">Can a view consume it?</th><td>Matching purpose, schema and revision</td><td>Hold the projection for reconciliation.</td></tr><tr><th scope="row">Is the release recoverable?</th><td>Verified readback tied to the revision</td><td>Do not treat a local build as publication.</td></tr></tbody></table></div>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Run and release checks"><table><thead><tr><th scope="col">Check</th><th scope="col">Evidence needed</th><th scope="col">If absent</th></tr></thead><tbody><tr><th scope="row">Run assignment</th><td>Evaluator and runner membership</td><td>Keep it outside the group.</td></tr><tr><th scope="row">Run completion</th><td>Recorded outcome and expected horizon</td><td>Do not infer completion from a log.</td></tr><tr><th scope="row">Dashboard compatibility</th><td>Matching purpose, schema and revision</td><td>Hold the projection for reconciliation.</td></tr><tr><th scope="row">Release recovery</th><td>Verified readback tied to the revision</td><td>Do not treat a local build as publication.</td></tr></tbody></table></div>
 <nav class="method-return" aria-label="Methods for prepare"><span>Methods</span><a href="index.html#crisp-dm">CRISP-DM ↗</a></nav>
 </section>
 <section class="chapter" tabindex="-1" id="contract"><div class="marker"><small>03 / Data contract</small><a href="#map">Map ↑</a></div>
@@ -176,7 +177,7 @@
 </section>
 <section class="chapter" tabindex="-1" id="verify"><div class="marker"><small>04 / Release checks</small><a href="#map">Map ↑</a></div>
 <h2>Test the release, not just the row count</h2>
-<article class="card excerpt"><p class="eyebrow">Developer reference · Release acceptance</p><h3>When 7,200 rows are still wrong</h3>
+<article class="card excerpt"><p class="eyebrow">Developer reference · Release acceptance</p><h3>Check model IDs as well as row counts</h3>
 <p>Duplicate one policy’s row and omit another in the same condition. The total stays at 7,200. Even the condition still contains six rows. Only a check of policy identities exposes the substitution.</p>
 <pre>node tests/verify_latest.mjs</pre>
 <p><b>Expected:</b> 7,200 outcomes, 120 filter cohorts and five matched histories. The verifier checks the source digest, route balance, rendered controls and public export boundaries. This is a saved-data check, not a new experiment.</p>
@@ -188,7 +189,7 @@
 <tr><td>Balance</td><td>Eight equally used routes score 100%. One used route out of eight scores 12.5%. No selections gives no value.</td><td>Keep unused routes in the denominator. Distinguish an empty history from a concentrated one.</td></tr></tbody></table></div></details></article>
 <article class="card excerpt" id="pair-check">
 <p class="eyebrow">Worked example · P165 model IDs</p>
-<h3>Would this group pass?</h3>
+<h3>Detect duplicate and missing models</h3>
 <p>These six IDs come from the first condition in the published export: Default allocator, replay T, scale 1.0, adaptive threat, position 1 and 4,000 frames. The exercise changes only the display, never the export.</p>
 <ul><li><code>CPursuitNeuralUCB</code></li><li><code>EXPNeuralUCB</code></li><li><code>GNeuralUCB</code></li><li><code>Oracle</code></li><li><code>iCEpochGreedyNeuralUCB</code></li><li><code>iCPursuitNeuralUCB</code></li></ul>
 <button type="button" class="btn primary" hidden>Duplicate one model</button>
@@ -217,7 +218,7 @@
   };
 }
 </script>
-<div class="grid2"><article class="card"><p class="eyebrow">Developer README</p><h3 id="readme">Run the repository checks</h3><p>These commands apply to the research exhibit source checkout, not this documentation site. Start with Git, Python 3 and Node.js. From the root of a clean local checkout, run each command in order. Stop at the first failed check.</p><pre>git rev-parse HEAD
+<div class="grid2"><article class="card"><p class="eyebrow">Developer README</p><h3 id="readme">Verify a research dataset before release</h3><p>These commands apply to the research exhibit source checkout, not this documentation site. Start with Git, Python 3 and Node.js. From the root of a clean local checkout, run each command in order. Stop at the first failed check.</p><pre>git rev-parse HEAD
 python3 tests/verify_research.py
 python3 tests/verify_poster.py
 node tests/verify_mediation.mjs</pre><p>Save the commit hash with the check results. Preview the site with <code>python3 -m http.server 8000 --bind 127.0.0.1</code> and open <code>http://127.0.0.1:8000/#evidence</code>. Stop the server with Ctrl+C.</p></article>
@@ -225,7 +226,7 @@ node tests/verify_mediation.mjs</pre><p>Save the commit hash with the check resu
 <aside class="call"><strong>Recorded result.</strong> The P165 verifier passed across 7,200 rows, 120 filter cohorts and five matched histories. That verifies the published comparison structure, not the performance of a new simulation.</aside>
 <article class="card excerpt" id="export-record">
 <p class="eyebrow">Release record · P165</p>
-<h3>What reached the reader?</h3>
+<h3>Verify the published file against the source</h3>
 <p>On December 20, 2026, I compared the public CSV without signing in against the repository copy and local export. All three had the same SHA-256 digest. A separate membership check found exactly six distinct expected model IDs in each of 1,200 experimental conditions.</p>
 <p>These are different checks. A digest tests whether the same file reached the reader. The membership check tests whether the rows support a matched comparison. Neither requires rerunning a simulation.</p>
 <details><summary>File and checksum</summary><p><code>data/latest-outcomes.csv</code> · Revision <code>e13cbe6b0d51</code></p><p><code>6c2e0f108ebfd3fd0b450d5c8078e95071bd2ea80915a48eb73d9855a47a540e</code></p></details>
@@ -234,11 +235,11 @@ node tests/verify_mediation.mjs</pre><p>Save the commit hash with the check resu
 </section>
 <section class="chapter" tabindex="-1" id="products"><div class="marker"><small>05 / Evidence families</small><a href="#map">Map ↑</a></div>
 <h2>Choose the evidence family before interpreting a result</h2>
-<article class="card excerpt"><p class="eyebrow">Release documentation · Source inventory excerpt</p><h3>Which export should I check?</h3><dl><dt><strong>Routing P165</strong> · <code>data/latest-findings.json</code>, <code>data/latest-outcomes.csv</code></dt><dd>7,200 outcomes, six policies including Oracle, 1,200 matched condition cells; five saved 10,000-frame policy trajectories in one matched Adaptive case</dd><dt><strong>Historical routing comparisons</strong> · <code>data/comparison-catalog.json</code></dt><dd>14 captured profiles and 36,885 scientific rows; different workloads, retained separately</dd></dl></article>
+<article class="card excerpt"><p class="eyebrow">Release documentation · Source inventory excerpt</p><h3>Select the correct export for each analysis</h3><dl><dt><strong>Routing P165</strong> · <code>data/latest-findings.json</code>, <code>data/latest-outcomes.csv</code></dt><dd>7,200 outcomes, six policies including Oracle, 1,200 matched condition cells; five saved 10,000-frame policy trajectories in one matched Adaptive case</dd><dt><strong>Historical routing comparisons</strong> · <code>data/comparison-catalog.json</code></dt><dd>14 captured profiles and 36,885 scientific rows; different workloads, retained separately</dd></dl></article>
 
-<div class="table-wrap" tabindex="0" role="region" aria-label="Question reference"><table><thead><tr><th scope="col">Question</th><th scope="col">Evidence family</th><th scope="col">Limit</th></tr></thead><tbody><tr><th scope="row">Which policy earned more?</th><td>Matched P165 endpoints</td><td>Do not infer within-run learning from a final value.</td></tr><tr><th scope="row">Which route was selected?</th><td>Five P165 histories in one case</td><td>Do not extend that route distribution to all 120 cohorts.</td></tr><tr><th scope="row">What if the assignment changed?</th><td>P165 and P170 retrospective comparisons, 32 each</td><td>Separate saved-history evaluation from native execution.</td></tr><tr><th scope="row">How did the estimator generalize?</th><td>14,400 held-out predictions in the fixed-route kernel study</td><td>A different task and denominator from routing.</td></tr></tbody></table></div>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Analysis types and supporting evidence"><table><thead><tr><th scope="col">Analysis</th><th scope="col">Evidence family</th><th scope="col">Limit</th></tr></thead><tbody><tr><th scope="row">Compare policy rewards</th><td>Matched P165 endpoints</td><td>Do not infer within-run learning from a final value.</td></tr><tr><th scope="row">Trace route choices</th><td>Five P165 histories in one case</td><td>Do not extend that route distribution to all 120 cohorts.</td></tr><tr><th scope="row">Replay alternative assignments</th><td>P165 and P170 retrospective comparisons, 32 each</td><td>Separate saved-history evaluation from native execution.</td></tr><tr><th scope="row">Evaluate the estimator on held-out data</th><td>14,400 held-out predictions in the fixed-route kernel study</td><td>A different task and denominator from routing.</td></tr></tbody></table></div>
 <article id="mediation" class="card excerpt">
-<p class="eyebrow">Method note · Mediation</p><h3>Which decisions can we reconstruct?</h3>
+<p class="eyebrow">Method note · Mediation</p><h3>Reconstruct policy choices from recorded runs</h3>
 <p>In the routing framework, a policy selects a route and an allocator distributes resources along it. In the capstone analysis, I asked whether combining policy choices could improve the balance of outcomes. The answer depends on how the choices were combined.</p>
 <div class="table-wrap" role="region" aria-label="Replay rules" tabindex="0"><table><thead><tr><th scope="col">P170 replay rule</th><th scope="col">Condition for switching on saved histories</th></tr></thead><tbody>
 <tr><th scope="row">M1 · Fairness first</th><td>Increase the Jain index of route selections by at least five percentage points. No reward floor applies.</td></tr>
@@ -246,7 +247,7 @@ node tests/verify_mediation.mjs</pre><p>Save the commit hash with the check resu
 <tr><th scope="row">M3 · Blend</th><td>Combine the proposed switches. If the blend fails the checks, use the higher-reward fallback and report it separately. The fallback may miss a target.</td></tr>
 </tbody></table></div>
 <h4>M4 · Assign one policy to each threat regime</h4>
-<p>Choosing Pursuit or Epoch-greedy for each of five regimes gives 32 assignments. Two use the same policy throughout. Of the 30 mixed assignments, how many matched or exceeded the best fixed-policy result on both average reward relative to Oracle and the evenness of reward across threats?</p>
+<p>Choosing Pursuit or Epoch-greedy for each of five regimes gives 32 assignments. Two use the same policy throughout. For each dataset, I counted the mixed assignments that matched or exceeded the best fixed-policy result on both measures: average reward relative to Oracle and the evenness of reward across threats.</p>
 <div class="route"><strong>P165</strong><meter aria-label="P165 mixed assignments meeting both targets" max="30" value="11"></meter><span>11/30</span></div>
 <div class="route"><strong>P170</strong><meter aria-label="P170 mixed assignments meeting both targets" max="30" value="1"></meter><span>1/30</span></div>
 <p>Here the Jain index describes rewards across five threats, not selections across eight routes. Both counts use completed outcomes. Neither estimates how often a live policy will succeed. The separate P165 native trace records 10,000 decisions in one matched case.</p></article>

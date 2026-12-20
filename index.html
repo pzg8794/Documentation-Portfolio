@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:,">
-<title>Technical Documentation &amp; Strategy — Piter Garcia</title>
+<title>Piter Garcia | Technical Writing Portfolio</title>
+<meta name="description" content="User guides, standard operating procedures, developer READMEs, system diagrams and QA reports by Piter Garcia. Explore 15 writing samples across five projects.">
 <link rel="stylesheet" href="portfolio-v1.css">
 <link rel="stylesheet" href="portfolio-navigation.css">
 <link rel="stylesheet" href="samples.css">
@@ -14,25 +15,85 @@
 <body class="project-page portfolio-overview"><a class="skip" href="#main">Skip to content</a>
 <div class="draftbar"><div class="wrap"><span>DOCUMENTATION PORTFOLIO · PITER GARCIA</span><span>Read-only samples · No sign-in</span></div></div>
 <header class="mast"><div class="wrap"><a class="brand" href="index.html"><span class="monogram" aria-hidden="true">PG</span><span><strong>Piter Garcia</strong><small>Documentation portfolio</small></span></a>
-<nav class="nav" aria-label="Projects"><a href="index.html" aria-current="page">Methods</a><a href="#samples">Samples</a><a href="mladis-system.html">MLADIS System</a><a href="mladis-portal.html">MLADIS Portal</a><a href="quantum-system.html">Quantum System</a><a href="quantum-portal.html">Quantum Portal</a><a href="web-qa.html">Web Application</a></nav></div></header>
+<nav class="nav" aria-label="Projects"><a href="#samples">Samples</a><a href="#methods">Methods</a><a href="mladis-system.html">MLADIS System</a><a href="mladis-portal.html">MLADIS Portal</a><a href="quantum-system.html">Quantum System</a><a href="quantum-portal.html">Quantum Portal</a><a href="web-qa.html">Web Application</a></nav></div></header>
 <main id="main"><section class="hero"><div class="wrap"><div class="hero-copy">
-<p class="eyebrow">Piter Garcia / Technical documentation</p>
-<h1>Methods &amp;<br><span>strategies.</span></h1>
-<p class="lead">I build systems and write the documentation people use to run, test and maintain them. I developed Pyramid to keep the evidence behind each recommendation traceable to its source.</p>
-<p class="principle">In MLADIS, <a href="#oop">one booking rule</a> connects a database diagram, an operator’s guide and a test for double booking.</p>
-<div class="actions"><a class="btn primary" href="#process">Follow a change →</a><a class="btn" href="#samples">Browse samples</a><a class="maps-link" href="#library">Project maps</a></div></div>
-<nav class="hero-visual methods-list" aria-label="Method index"><p class="eyebrow">Select a method</p>
+<p class="eyebrow">Piter Garcia / Documentation engineering</p>
+<h1>Technical writing<br><span>portfolio.</span></h1>
+<p class="lead">I write user guides, SOPs and developer documentation for software I build and test.</p>
+<p class="principle">See how to <a href="#oop">prevent a double booking</a> or <a href="quantum-system.html#pair-check">catch a missing result in 7,200 rows</a>.</p>
+<div class="actions"><a class="btn primary" href="#samples">View writing samples →</a><a class="btn" href="#process">Documentation process</a><a class="maps-link" href="#library">Project maps</a></div></div>
+<nav class="hero-visual methods-list" aria-label="Method index"><p class="eyebrow">Methods in practice</p>
 <a href="#pyramid"><span>01</span><span><strong>Pyramid</strong><small>My data-mining framework</small></span>→</a>
-<a href="#crisp-dm"><span>02</span><span><strong>CRISP-DM</strong><small>Missing data and valid comparisons</small></span>→</a>
-<a href="#oop"><span>03</span><span><strong>OOP</strong><small>Booking rules and object ownership</small></span>→</a>
-<a href="#mvc"><span>04</span><span><strong>MVC</strong><small>Dashboard state and replay</small></span>→</a>
-<a href="#sdlc"><span>05</span><span><strong>SDLC</strong><small>Accessibility and release testing</small></span>→</a>
-<a href="#quantum"><span>06</span><span><strong>Quantum evaluation</strong><small>Reward and route balance</small></span>→</a>
-<a href="#puzzle-plan"><span>07</span><span><strong>Puzzle Plan</strong><small>Reusing evidence across disciplines</small></span>→</a>
-<a href="#process"><span>08</span><span><strong>Documentation engineering</strong><small>Requirements, release and maintenance</small></span>→</a>
+<a href="#crisp-dm"><span>02</span><span><strong>CRISP-DM</strong><small>Data quality and missing values</small></span>→</a>
+<a href="#oop"><span>03</span><span><strong>OOP</strong><small>Shared inventory and booking rules</small></span>→</a>
+<a href="#mvc"><span>04</span><span><strong>MVC</strong><small>Dashboard controls and data flow</small></span>→</a>
+<a href="#sdlc"><span>05</span><span><strong>SDLC</strong><small>Accessibility and regression testing</small></span>→</a>
+<a href="#quantum"><span>06</span><span><strong>Quantum evaluation</strong><small>Performance and route balance</small></span>→</a>
+<a href="#puzzle-plan"><span>07</span><span><strong>Puzzle Plan</strong><small>Content reuse for different audiences</small></span>→</a>
+<a href="#process"><span>08</span><span><strong>Documentation engineering</strong><small>Requirements to maintenance</small></span>→</a>
 </nav></div></section>
+<section id="samples" class="wrap work-list" aria-labelledby="sample-heading">
+<div class="library-head"><h2 id="sample-heading">Writing samples</h2><p>Explore 15 samples by document type. Each opens directly to the procedure, diagram or test report.</p></div>
+<div class="sample-filters" hidden>
+<div role="group" aria-label="Filter writing samples">
+<button type="button" data-filter="featured" aria-pressed="true">Featured</button>
+<button type="button" data-filter="guides" aria-pressed="false">Guides</button>
+<button type="button" data-filter="procedures" aria-pressed="false">Procedures</button>
+<button type="button" data-filter="developer" aria-pressed="false">Developer</button>
+<button type="button" data-filter="diagrams" aria-pressed="false">Diagrams</button>
+<button type="button" data-filter="qa" aria-pressed="false">QA</button>
+<button type="button" data-filter="all" aria-pressed="false">All</button>
+</div><span role="status"></span></div>
+<ul>
+<li data-kind="guides" data-featured><a href="mladis-portal.html#export">
+<span class="sample-type">User guide<small>MLADIS Portal</small></span>
+<span class="sample-title"><strong>Export all open work orders to CSV</strong><span>Clear a partial selection and verify that the export includes orders from every page.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
+<li data-kind="procedures" data-featured><a href="mladis-system.html#closeout">
+<span class="sample-type">Closeout SOP<small>MLADIS System</small></span>
+<span class="sample-title"><strong>Close a work order before the receipt arrives</strong><span>Record the repair without marking it paid, then verify the archived record.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
+<li data-kind="developer" data-featured><a href="quantum-system.html#readme">
+<span class="sample-type">Developer README<small>Quantum System</small></span>
+<span class="sample-title"><strong>Verify a research dataset before release</strong><span>Check the revision, run the validation commands and report the first failure.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
+<li data-kind="qa" data-featured><a href="web-qa.html#qa">
+<span class="sample-type">Test procedure<small>Web Application</small></span>
+<span class="sample-title"><strong>Test keyboard recovery after a page fails to load</strong><span>Use a six-record fixture to distinguish an empty result from a failed page load.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
+<li data-kind="diagrams" data-featured><a href="mladis-system.html#fig-erd-inventory">
+<span class="sample-type">Entity relationship diagram<small>MLADIS System</small></span>
+<span class="sample-title"><strong>Map guest reservations to physical units</strong><span>Inspect the inventory model behind individual and combined listings.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
+<li data-kind="guides"><a href="mladis-portal.html#entry">
+<span class="sample-type">Operator guide<small>MLADIS Portal</small></span>
+<span class="sample-title"><strong>Create a request on a guest’s behalf</strong><span>Check availability, handle a stale result and verify exactly what was saved.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
+<li data-kind="procedures"><a href="mladis-system.html#archive-check">
+<span class="sample-type">Recovery procedure<small>MLADIS System</small></span>
+<span class="sample-title"><strong>Verify a work order archive</strong><span>Check the version index, snapshot and photos before accepting the release.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
+<li data-kind="developer"><a href="quantum-system.html#contract">
+<span class="sample-type">Data contract<small>Quantum System</small></span>
+<span class="sample-title"><strong>Define the fields for a valid routing comparison</strong><span>Separate the six comparison coordinates from the model identifier.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
+<li data-kind="qa"><a href="web-qa.html#access">
+<span class="sample-type">Accessibility report<small>Web Application</small></span>
+<span class="sample-title"><strong>Check the recovered table, not the loading screen</strong><span>Compare two builds across four states and identify the remaining test gaps.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
+<li data-kind="diagrams"><a href="quantum-portal.html#fig-dashboard-mvc">
+<span class="sample-type">MVC diagram<small>Quantum Portal</small></span>
+<span class="sample-title"><strong>Follow a replay control through the dashboard</strong><span>See why a route map and a cumulative summary have different scopes.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
+<li data-kind="guides"><a href="quantum-portal.html#guide">
+<span class="sample-type">Research guide<small>Quantum Portal</small></span>
+<span class="sample-title"><strong>Compare two policies over the same 10,000 decisions</strong><span>Use all eight routes to interpret concentration alongside reward.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
+<li data-kind="developer"><a href="quantum-portal.html#query">
+<span class="sample-type">Troubleshooting note<small>Quantum Portal</small></span>
+<span class="sample-title"><strong>Restore three blank dashboard panels</strong><span>Trace a display error to a hard-coded group name and verify that the recorded values stay intact.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
+<li data-kind="diagrams"><a href="web-qa.html#fig-lineage">
+<span class="sample-type">Data flow<small>Web Application</small></span>
+<span class="sample-title"><strong>Trace a displayed number back to its source</strong><span>Distinguish live queries, daily summaries, cached peaks and counters.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
+<li data-kind="qa"><a href="quantum-system.html#verify">
+<span class="sample-type">Regression test<small>Quantum System</small></span>
+<span class="sample-title"><strong>Detect a missing result in a full set of 7,200 rows</strong><span>Catch a duplicated policy that a row-count check would miss.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
+<li data-kind="procedures"><a href="mladis-system.html#software-order">
+<span class="sample-type">Change control<small>MLADIS System</small></span>
+<span class="sample-title"><strong>Track a software change from intake to closeout</strong><span>Keep one feature order, separate the jobs and preserve estimate revisions.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
+</ul></section>
 <div class="wrap book methods-book" id="methods">
 <nav class="contents" aria-label="Jump between methods">
+<a href="#samples">Writing samples ↑</a>
 <a href="#pyramid"><span>01</span>Pyramid</a>
 <a href="#crisp-dm"><span>02</span>CRISP-DM</a>
 <a href="#oop"><span>03</span>OOP</a>
@@ -41,12 +102,11 @@
 <a href="#quantum"><span>06</span>Quantum evaluation</a>
 <a href="#puzzle-plan"><span>07</span>Puzzle Plan</a>
 <a href="#process"><span>08</span>Process</a>
-<a href="#samples">Writing samples ↓</a>
 <a href="#library">Project maps ↓</a></nav>
 <div class="chapters">
 <section tabindex="-1" class="chapter method" id="pyramid">
 <div class="marker"><small>01 / Pyramid · Data mining</small><a href="#main">Index ↑</a></div>
-<h2>What should a system remember?</h2>
+<h2>Ground guest support in current property records</h2>
 <div class="method-pair"><div><p>Guests keep asking whether parking is available. That pattern is useful, but it can’t tell MLADIS whether this property has a space tonight.</p><p>I designed Pyramid to keep those two kinds of evidence separate. The history of questions tells the system <em>when</em> to offer information. The current property record tells it <em>what</em> to say. If the records conflict, the answer needs review.</p></div>
 <nav class="stages" aria-label="Pyramid stages, from source to use"><small>Explore a stage · start at the base ↑</small>
 <a href="mladis-system.html#stage-use"><strong>05 Use</strong><span>Serve the view</span></a>
@@ -61,7 +121,7 @@
 </section>
 <section tabindex="-1" class="chapter method" id="crisp-dm">
 <div class="marker"><small>02 / CRISP-DM · Analytical design</small><a href="#main">Index ↑</a></div>
-<h2>Which records can answer the question?</h2>
+<h2>Distinguish missing data from a measured zero</h2>
 <div class="method-pair"><div><p>In a hospital infection analysis, I flagged standardized infection ratios above 1.0. More than half the hospitals lacked a reported ratio. Treating a blank as zero would put those hospitals in the same group as hospitals reporting no infections.</p><p>That finding sent me back from a classification rule to data understanding. I could describe the hospitals with reported ratios. I could not rank every hospital’s need for help from that field.</p></div>
 <a class="method-figure inspect" href="quantum-system.html#fig-prepared-data"><img src="figures/prepared-data.svg" alt="Pipeline membership is checked before a prepared revision reaches the analysis views."><span>Inspect dataset preparation</span></a></div>
 <p class="takeaway">In the Quantum System, I apply the same check before comparing policies. A missing policy run invalidates the pair. The portal must distinguish an incomplete comparison from a measured zero.</p>
@@ -76,12 +136,12 @@
 </section>
 <section tabindex="-1" class="chapter method" id="oop">
 <div class="marker"><small>03 / OOP · Object-oriented design</small><a href="#main">Index ↑</a></div>
-<h2>How can three listings share two units?</h2>
+<h2>Prevent double bookings across shared listings</h2>
 <div class="method-pair"><div><p>In MLADIS, a guest can book unit A, unit B or both together. If each listing kept its own availability flag, a guest could reserve A while someone else booked the pair.</p>
 <p>I model the listing separately from the physical units it needs. The booking rule belongs to the inventory model. The calendar displays the result, and the server checks it again when the operator creates a request.</p></div>
 <fieldset class="example inventory">
 <legend>MLADIS · Illustrative calendar</legend>
-<p>Which units are occupied on the same nights?</p>
+<p>Select the units already booked for the same dates.</p>
 <div class="switch"><label><input type="radio" name="inventory" value="0"><span>Neither</span></label><label><input type="radio" name="inventory" value="1" checked><span>A</span></label><label><input type="radio" name="inventory" value="2"><span>B</span></label><label><input type="radio" name="inventory" value="3"><span>Both</span></label></div>
 <div class="readout" aria-live="polite" aria-atomic="true">
 <div hidden><dl class="offers"><div><dt>Offer A</dt><dd class="free">Available</dd></div><div><dt>Offer B</dt><dd class="free">Available</dd></div><div><dt>Offer A + B</dt><dd class="free">Available</dd></div></dl><p>All three offers are open, but only two units exist.</p></div>
@@ -94,16 +154,16 @@
 </section>
 <section tabindex="-1" class="chapter method" id="mvc">
 <div class="marker"><small>04 / MVC · Model–view–controller</small><a href="#main">Index ↑</a></div>
-<h2>Why do two views show different numbers?</h2>
+<h2>Trace a dashboard value back to its source</h2>
 <div class="method-pair"><div><p>At checkpoint 5 in the Quantum Portal, the route map shows position 5. The concentration summary covers positions 1 through 5. Both can be correct.</p><p>I document the controller event, the data selected by the model and the scope shown by each view. Moving the replay control changes the selection. It must leave the original run intact.</p></div>
 <a class="method-figure inspect" href="quantum-portal.html#fig-dashboard-mvc"><img src="figures/dashboard-mvc.svg" alt="Replay controls update the query; views present selected and cumulative evidence."><span>Inspect controller diagram</span></a></div>
-<p class="takeaway">In the MLADIS Portal, the same question applies to identity: after an operator switches reservations, which detail panels still refer to the previous stay?</p>
+<p class="takeaway">In the MLADIS Portal, I document the equivalent check for reservations. When an operator switches stays, every detail panel must show the newly selected record.</p>
 
 <nav class="evidence-links" aria-label="MVC examples"><a href="quantum-portal.html#controller">Replay guide →</a><a href="quantum-portal.html#query">Query scope →</a><a href="mladis-portal.html#reservation">Reservation views →</a></nav>
 </section>
 <section tabindex="-1" class="chapter method" id="sdlc">
 <div class="marker"><small>05 / SDLC · Software development life cycle</small><a href="#main">Index ↑</a></div>
-<h2>When has a retry actually succeeded?</h2>
+<h2>Verify keyboard recovery after a failed request</h2>
 <div class="method-pair"><div><p>A keyboard recovery test started its accessibility scan the moment an error disappeared. The alert was also absent while the table was loading. The test could pass without inspecting a single recovered row.</p><p>I write the acceptance condition in terms of the user’s task: retry with the keyboard, confirm the expected records are back and check focus. That gives the developer a failure to reproduce and the reviewer a specific state to inspect.</p></div>
 <div class="example regression"><p class="eyebrow">Accessibility · Regression report</p>
 <h3>Contrast findings after retry</h3>
@@ -115,7 +175,7 @@
 </section>
 <section tabindex="-1" class="chapter method" id="quantum">
 <div class="marker"><small>06 / Quantum evaluation · Experimental strategy</small><a href="#main">Index ↑</a></div>
-<h2>Does a better reward mean better service?</h2>
+<h2>Compare routing performance and traffic distribution</h2>
 <div class="method-pair"><div><p>In our threat-aware quantum routing framework, I separate the choice of route from the allocation of resources along it. I compare policies under matched budgets and disruption rules, distinguishing fixed disruptions from those that respond to routing decisions.</p><p>My capstone extends that work by asking how rewards and route choices are distributed. In this recorded run, iCEpochGreedy earned more reward per frame than iCPursuit and increasingly favored one route. Change the interval to compare the same two policies from the start of the run.</p></div>
 <fieldset class="example matched">
 <legend>P165 · Frames from the start</legend>
@@ -153,7 +213,7 @@
 </section>
 <section tabindex="-1" class="chapter method" id="puzzle-plan">
 <div class="marker"><small>07 / Puzzle Plan · Evidence strategy</small><a href="#main">Index ↑</a></div>
-<h2>How can one lesson answer two questions?</h2>
+<h2>Reuse a lesson plan across two teaching portfolios</h2>
 <div class="method-pair"><div><p>My Puzzle Plan connects work across computing and education. I preserve the original source, plan how the work fits across terms, and identify the question each portfolio needs to answer before reusing an artifact.</p><p>In a Minecraft programming unit, a student could understand a loop and still struggle with the interface. For Computer Science and Inclusion, I used the planning sheet and rubric to show how I designed for different ways of expressing reasoning. For Digitally-Rich Teaching, I examined what the tool lets a teacher observe.</p></div>
 <ol class="pieces" aria-label="Six pieces of the Puzzle Plan"><li>Collect and prepare sources</li><li>Plan the curriculum</li><li>Sequence work across terms</li><li>Connect disciplines</li><li>Reuse work in context</li><li>Organize portfolio evidence</li></ol></div>
 <p class="takeaway">The lesson plan documents the assessment design. A claim about its effectiveness would need evidence from students’ work.</p>
@@ -171,7 +231,7 @@
 </nav>
 <article class="change" id="process-mladis" tabindex="-1" aria-labelledby="mladis-question">
 <div class="method-pair"><div><p class="eyebrow">MLADIS / Reservation entry</p>
-<h3 id="mladis-question">Who made the request, and who is the guest?</h3>
+<h3 id="mladis-question">Keep staff and guest identities separate</h3>
 <p>A staff member enters a stay for a guest. Reusing the public booking form could put the employee’s details on the request. I documented the two identities separately in the form, the service and the audit record.</p></div>
 <a class="method-figure inspect" href="mladis-portal.html#fig-entry"><img loading="lazy" src="figures/entry.svg" alt="The staff form passes guest details and operator identity through separate checks before creating an inquiry."><span>Inspect staff reservation entry</span></a></div>
 <ol class="trace">
@@ -184,7 +244,7 @@
 </article>
 <article class="change" id="process-quantum" tabindex="-1" aria-labelledby="quantum-question">
 <div class="method-pair"><div><p class="eyebrow">Quantum / P165 release</p>
-<h3 id="quantum-question">Can 7,200 rows hide a missing result?</h3>
+<h3 id="quantum-question">Catch missing results before publishing a dataset</h3>
 <p>A missing policy and a duplicate can cancel each other out in a row count. For the P165 routing comparison, I made the experimental condition the unit of verification. That gives a reviewer a practical way to trace a chart back to the runs it represents.</p></div>
 <a class="method-figure inspect" href="quantum-system.html#fig-comparison"><img loading="lazy" src="figures/comparison.svg" alt="Filter settings select matched conditions with one result per model in the P165 comparison."><span>Inspect the P165 comparison</span></a></div>
 <ol class="trace">
@@ -197,7 +257,7 @@
 </article>
 <article class="change" id="process-web" tabindex="-1" aria-labelledby="web-question">
 <div class="method-pair"><div><p class="eyebrow">Web Application / Accessibility review</p>
-<h3 id="web-question">When is it safe to scan a recovered page?</h3>
+<h3 id="web-question">Test the recovered page after a keyboard retry</h3>
 <p>The error alert vanished as soon as loading began. A test could pass before the records came back. I changed the test to wait for evidence a keyboard user could work with: a known row in the recovered list.</p></div>
 <a class="method-figure inspect" href="web-qa.html#fig-release"><img loading="lazy" src="figures/release.svg" alt="The release review distinguishes local checks, runtime evidence and acceptance of the user workflow."><span>Inspect release acceptance</span></a></div>
 <ol class="trace">
@@ -210,73 +270,14 @@
 </article>
 </section>
 </div></div>
-<section id="samples" class="wrap work-list" aria-labelledby="sample-heading">
-<div class="library-head"><h2 id="sample-heading">Writing samples</h2><p>Open a specific procedure, diagram or guide in its project. Filter by the kind of documentation you need.</p></div>
-<div class="sample-filters" hidden>
-<div role="group" aria-label="Filter writing samples">
-<button type="button" data-filter="featured" aria-pressed="true">Featured</button>
-<button type="button" data-filter="guides" aria-pressed="false">Guides</button>
-<button type="button" data-filter="procedures" aria-pressed="false">Procedures</button>
-<button type="button" data-filter="developer" aria-pressed="false">Developer</button>
-<button type="button" data-filter="diagrams" aria-pressed="false">Diagrams</button>
-<button type="button" data-filter="qa" aria-pressed="false">QA</button>
-<button type="button" data-filter="all" aria-pressed="false">All</button>
-</div><span role="status"></span></div>
-<ul>
-<li data-kind="guides" data-featured><a href="mladis-portal.html#export">
-<span class="sample-type">User guide<small>MLADIS Portal</small></span>
-<span class="sample-title"><strong>Export all nine open orders, not just the selected rows</strong><span>Reconcile the CSV with the filtered ledger, including the second page.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
-<li data-kind="procedures" data-featured><a href="mladis-system.html#closeout">
-<span class="sample-type">Closeout SOP<small>MLADIS System</small></span>
-<span class="sample-title"><strong>Close a repair when the receipt is still missing</strong><span>Separate completion from payment and verify the archive before reopening.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
-<li data-kind="developer" data-featured><a href="quantum-system.html#readme">
-<span class="sample-type">Developer README<small>Quantum System</small></span>
-<span class="sample-title"><strong>Run the research release checks</strong><span>Identify the revision, run the checks in order and report the first failure.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
-<li data-kind="qa" data-featured><a href="web-qa.html#qa">
-<span class="sample-type">Test procedure<small>Web Application</small></span>
-<span class="sample-title"><strong>Reproduce a failed request using the keyboard</strong><span>Use a six-record fixture to distinguish an empty result from a failed page load.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
-<li data-kind="diagrams" data-featured><a href="mladis-system.html#fig-erd-inventory">
-<span class="sample-type">Entity relationship diagram<small>MLADIS System</small></span>
-<span class="sample-title"><strong>Trace a reservation to its physical inventory</strong><span>Inspect the inventory model behind individual and combined listings.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
-<li data-kind="guides"><a href="mladis-portal.html#entry">
-<span class="sample-type">Operator guide<small>MLADIS Portal</small></span>
-<span class="sample-title"><strong>Create a request on a guest’s behalf</strong><span>Check availability, handle a stale result and verify exactly what was saved.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
-<li data-kind="procedures"><a href="mladis-system.html#archive-check">
-<span class="sample-type">Recovery procedure<small>MLADIS System</small></span>
-<span class="sample-title"><strong>Verify a work order archive</strong><span>Check the version index, snapshot and photos before accepting the release.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
-<li data-kind="developer"><a href="quantum-system.html#contract">
-<span class="sample-type">Data contract<small>Quantum System</small></span>
-<span class="sample-title"><strong>Identify a matched routing observation</strong><span>Separate the six comparison coordinates from the model identifier.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
-<li data-kind="qa"><a href="web-qa.html#access">
-<span class="sample-type">Accessibility report<small>Web Application</small></span>
-<span class="sample-title"><strong>Check the recovered table, not the loading screen</strong><span>Compare two builds across four states and identify the remaining test gaps.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
-<li data-kind="diagrams"><a href="quantum-portal.html#fig-dashboard-mvc">
-<span class="sample-type">MVC diagram<small>Quantum Portal</small></span>
-<span class="sample-title"><strong>Follow a replay control through the dashboard</strong><span>See why a route map and a cumulative summary have different scopes.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
-<li data-kind="guides"><a href="quantum-portal.html#guide">
-<span class="sample-type">Research guide<small>Quantum Portal</small></span>
-<span class="sample-title"><strong>Compare two policies over the same 10,000 decisions</strong><span>Use all eight routes to interpret concentration alongside reward.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
-<li data-kind="developer"><a href="quantum-portal.html#query">
-<span class="sample-type">Troubleshooting note<small>Quantum Portal</small></span>
-<span class="sample-title"><strong>Restore a blank comparison without changing the data</strong><span>Follow the missing group key that hid three panels in the analysis portal.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
-<li data-kind="diagrams"><a href="web-qa.html#fig-lineage">
-<span class="sample-type">Data flow<small>Web Application</small></span>
-<span class="sample-title"><strong>Trace a displayed number back to its source</strong><span>Distinguish live queries, daily summaries, cached peaks and counters.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
-<li data-kind="qa"><a href="quantum-system.html#verify">
-<span class="sample-type">Regression test<small>Quantum System</small></span>
-<span class="sample-title"><strong>Detect a missing result in a full set of 7,200 rows</strong><span>Catch a duplicated policy that a row-count check would miss.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
-<li data-kind="procedures"><a href="mladis-system.html#software-order">
-<span class="sample-type">Change control<small>MLADIS System</small></span>
-<span class="sample-title"><strong>Track a software change from intake to closeout</strong><span>Keep one feature order, separate the jobs and preserve estimate revisions.</span></span><span class="sample-arrow" aria-hidden="true">→</span></a></li>
-</ul></section>
-<div class="wrap" id="library"><div class="library-head"><h2>Project maps</h2><p>Choose a system, then select a component on its map. Each chapter links back to the methods behind the work.</p></div>
-<a class="guide-link" href="mladis-system.html"><img src="figures/transactions.svg" alt=""><div><p class="eyebrow">01 / MLADIS System</p><h3>Domain architecture, ERDs and evidence</h3><p>Compare the proposed transaction model with the implemented inventory, billing and service relationships.</p><b>Open system map →</b></div></a>
-<a class="guide-link" href="mladis-portal.html"><img src="figures/entry.svg" alt=""><div><p class="eyebrow">02 / MLADIS Portal</p><h3>Reservation entry and operator workflows</h3><p>Trace a staff request from calendar validation to the guest directory, reservation panels and reconciliation.</p><b>Open system map →</b></div></a>
-<a class="guide-link" href="quantum-system.html"><img src="figures/pipeline-full.svg" alt=""><div><p class="eyebrow">03 / Quantum System</p><h3>Experiment lineage and release contracts</h3><p>Follow an evaluator to the recorded model state. Test the matched comparison contract against 7,200 outcomes.</p><b>Open system map →</b></div></a>
-<a class="guide-link" href="quantum-portal.html"><img src="figures/dashboard-mvc.svg" alt=""><div><p class="eyebrow">04 / Quantum Portal</p><h3>Dashboard design and recorded comparisons</h3><p>See how a replay selection changes what is shown. Inspect route choices at three points in one matched run.</p><b>Open system map →</b></div></a>
-<a class="guide-link" href="web-qa.html"><img src="figures/lineage.svg" alt=""><div><p class="eyebrow">05 / Web Application</p><h3>Data lineage, accessibility and release QA</h3><p>Review an anonymized application from record associations to a keyboard retry that scanned the wrong state.</p><b>Open system map →</b></div></a></div>
+<div class="wrap" id="library"><div class="library-head"><h2>Project maps</h2><p>Open a project and select a component to see its diagrams, procedures and test results.</p></div>
+<a class="guide-link" href="mladis-system.html"><img src="figures/transactions.svg" alt=""><div><p class="eyebrow">01 / MLADIS System</p><h3>Platform architecture &amp; data models</h3><p>Compare the proposed transaction model with the implemented inventory, billing and service relationships.</p><b>Open system map →</b></div></a>
+<a class="guide-link" href="mladis-portal.html"><img src="figures/entry.svg" alt=""><div><p class="eyebrow">02 / MLADIS Portal</p><h3>Reservation operations guide</h3><p>Follow a staff booking from the availability check to the guest record. Reconcile a filtered export with the work order list.</p><b>Open system map →</b></div></a>
+<a class="guide-link" href="quantum-system.html"><img src="figures/pipeline-full.svg" alt=""><div><p class="eyebrow">03 / Quantum System</p><h3>Experiment pipelines &amp; release checks</h3><p>Trace a chart to the experiment that produced it. Validate the six model IDs in each of 1,200 matched conditions.</p><b>Open system map →</b></div></a>
+<a class="guide-link" href="quantum-portal.html"><img src="figures/dashboard-mvc.svg" alt=""><div><p class="eyebrow">04 / Quantum Portal</p><h3>Routing dashboard user guide</h3><p>Use a replay to compare route choices at 1,000, 5,000 and 10,000 decisions. Diagnose a blank chart without rerunning the experiment.</p><b>Open system map →</b></div></a>
+<a class="guide-link" href="web-qa.html"><img src="figures/lineage.svg" alt=""><div><p class="eyebrow">05 / Web Application</p><h3>Accessibility testing &amp; release QA</h3><p>Inspect a test report that separates successful keyboard recovery from unresolved accessibility issues.</p><b>Open system map →</b></div></a></div>
 <dialog id="viewer" aria-labelledby="figure-title"><div class="tools"><strong id="figure-title"></strong><button data-step="-1" aria-label="Zoom out">−</button><button data-step="1" aria-label="Zoom in">+</button><button id="fit">Fit</button><a id="original" target="_blank" rel="noopener">Open SVG</a><button id="close" autofocus>Close</button></div><div class="pan" tabindex="0" role="region" aria-label="Diagram, scroll to pan"><img alt="" draggable="false"></div></dialog>
-</main><footer class="footer"><div class="wrap"><strong>Piter Garcia</strong>Technical documentation &amp; strategy</div></footer>
+</main><footer class="footer"><div class="wrap"><strong>Piter Garcia</strong>Technical writing portfolio</div></footer>
 <script src="viewer.js"></script>
 <script src="examples.js"></script>
 <script>
@@ -310,9 +311,9 @@ function markMethod(){
   const sampleNav = document.querySelector('.mast a[href="#samples"]');
   if (atSamples) sampleNav.setAttribute('aria-current','location');
   else sampleNav.removeAttribute('aria-current');
-  const home = document.querySelector('.mast .nav a:first-child');
-  if (atSamples) home.removeAttribute('aria-current');
-  else home.setAttribute('aria-current','page');
+  const methodsNav = document.querySelector('.mast a[href="#methods"]');
+  if (current > 0 && sections[current].id !== 'library') methodsNav.setAttribute('aria-current','location');
+  else methodsNav.removeAttribute('aria-current');
   links.forEach((link,i) => i===current ? link.setAttribute('aria-current','location') : link.removeAttribute('aria-current'));
 }
 addEventListener('scroll',markMethod,{passive:true});

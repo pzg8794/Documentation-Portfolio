@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:,">
-<title>MLADIS operations portal — Piter Garcia</title>
+<title>Reservation operations guide | MLADIS Portal — Piter Garcia</title>
+<meta name="description" content="Check availability, create a request on a guest’s behalf and verify that the save created an inquiry without confirming a stay or charging the guest.">
 <link rel="stylesheet" href="portfolio-v1.css">
 <link rel="stylesheet" href="portfolio-navigation.css">
 <link rel="stylesheet" href="samples.css">
@@ -15,9 +16,9 @@
 <body class="project-page portfolio-overview"><a class="skip" href="#main">Skip to content</a>
 <div class="draftbar"><div class="wrap"><span>DOCUMENTATION PORTFOLIO · PITER GARCIA</span><span>Read-only samples · No sign-in</span></div></div>
 <header class="mast"><div class="wrap"><a class="brand" href="index.html"><span class="monogram" aria-hidden="true">PG</span><span><strong>Piter Garcia</strong><small>Documentation portfolio</small></span></a>
-<nav class="nav" aria-label="Projects"><a href="index.html">Methods</a><a href="index.html#samples">Samples</a><a href="mladis-system.html">MLADIS System</a><a aria-current="page" href="mladis-portal.html">MLADIS Portal</a><a href="quantum-system.html">Quantum System</a><a href="quantum-portal.html">Quantum Portal</a><a href="web-qa.html">Web Application</a></nav></div></header>
+<nav class="nav" aria-label="Projects"><a href="index.html#samples">Samples</a><a href="index.html#methods">Methods</a><a href="mladis-system.html">MLADIS System</a><a aria-current="page" href="mladis-portal.html">MLADIS Portal</a><a href="quantum-system.html">Quantum System</a><a href="quantum-portal.html">Quantum Portal</a><a href="web-qa.html">Web Application</a></nav></div></header>
 <main id="main" class="wrap manual">
-<header class="intro"><div><p class="eyebrow">02 / MLADIS Portal</p><h1>MLADIS operations portal</h1></div><p>Follow a staff reservation request from the availability check to the guest record. See which views share data, when a selection becomes stale, and what a successful save actually creates.</p></header>
+<header class="intro"><div><p class="eyebrow">02 / MLADIS Portal</p><h1>Reservation operations guide</h1></div><p>Check availability, create a request on a guest’s behalf and verify that the save created an inquiry without confirming a stay or charging the guest.</p></header>
 <div class="atlas " id="map">
 <div class="map-head"><h2>System map</h2><p>Select a component to explore it</p></div>
 <svg class="map" role="group" aria-label="MLADIS Portal diagram" width="839pt" height="175pt"
@@ -201,7 +202,7 @@
 <aside class="call"><strong>Recorded acceptance.</strong> 15 entry tests passed. The wider suite recorded 378 passes and two opt-in skips. Staff browser tests ran separately at 1440, 834 and 390 pixels. Repeat-click prevention and redirect behavior are not a persistent exactly-once guarantee.</aside>
 <article class="card excerpt" id="entry-tests">
 <p class="eyebrow">Release notes · Local booking build</p>
-<h3>Can staff save on behalf of a guest?</h3>
+<h3>Acceptance tests for staff-created requests</h3>
 <p><b>December 15, 2026.</b> Start as a regular staff member with a blank guest form. Enter a party over capacity: the values should stay in place and the error summary should receive focus. Correct the party size, then block the dates after checking availability. The server must refuse the stale selection.</p>
 <p>With an available stay, save the request and reload the selected record. Check the guest, the staff actor and the new inquiry count separately. A redirect alone cannot prove who owns the inquiry or whether the reload created a duplicate.</p>
 <p><b>Result:</b> all 15 new backend tests passed. The default booking suite recorded 378 passes and two opt-in skips. Both browser suites ran separately and passed against Django and React with isolated data at 1,440, 834 and 390 px.</p>
@@ -237,13 +238,13 @@
 </section>
 <section class="chapter" tabindex="-1" id="export"><div class="marker"><small>06 / Work orders</small><a href="#map">Map ↑</a></div>
 <h2>Work orders: reconcile a filtered export</h2>
-<article class="card excerpt"><p class="eyebrow">Worked example · Synthetic ledger</p><h3>Why did twelve orders produce two CSV rows?</h3>
+<article class="card excerpt"><p class="eyebrow">Worked example · Synthetic ledger</p><h3>Export all open work orders to CSV</h3>
 <p>Start with three drafts, six scheduled orders, two completed orders and one archived order. Keep the same property and date filters throughout.</p>
 <div class="steps"><div><strong>12</strong>Filtered ledger</div><div><strong>9</strong>Open orders</div><div><strong>8</strong>First page</div><div><strong>2</strong>Checked rows on page one</div></div>
 <p><b>To export nine:</b> clear the two selections, leave Open active and export all matches. Verify nine distinct order IDs, including the one on page two. If the file contains eight, compare its IDs against the first page before reporting a pagination defect.</p>
 <details><summary>Reconcile status, cost and trend discrepancies</summary><ul><li>Pending means Draft, so this example returns three. Open also includes Logged, Scheduled and In progress. Overdue means still open more than seven days after reporting.</li><li>Group costs by report month and currency. A December report paid in January belongs in December. Do not combine currencies into one total.</li><li>The 14-day trend groups orders by reported day and current state. Closing an old order can change a previous day’s grouping. It is not a daily snapshot.</li></ul></details></article>
 <figure class="plate" id="fig-work-orders-frontend"><a class="enlarge" href="figures/work-orders-frontend.svg" aria-label="Inspect Work order projections"><img loading="lazy" src="figures/work-orders-frontend.svg" alt="Work order projections"><span>Inspect diagram</span></a><figcaption><small>Design contract</small><h3>Work order projections</h3><p>A snapshot supplies rows and metrics. The selected object drives the detail panel, report preview and timeline. The table does not decide whether a report is ready.</p></figcaption></figure><div class="grid2"><article class="card"><p class="eyebrow">Export guide</p><h3>Prepare a list of open orders</h3><ol><li>Apply the filters for the ledger you need. The summary metrics reflect these filters.</li><li>Choose <b>Open</b> for Draft, Logged, Scheduled and In progress orders. Choose <b>Pending</b> only if you want drafts.</li><li>To export a subset, check the rows you need and export the selection. For the entire filtered tab, clear the selection and export all matches.</li><li>Open the CSV. Count data rows without the header and compare them with the intended set, including matches on later pages.</li></ol></article>
-<article class="card"><p class="eyebrow">Troubleshooting · Same example</p><h3>What does the row count tell you?</h3>
+<article class="card"><p class="eyebrow">Troubleshooting · Same example</p><h3>Diagnose an incomplete export by row count</h3>
 <p>Exclude the header. Use the same property, date range and Open tab as in the example above.</p>
 <dl><dt><b>2 rows</b> · Selection</dt><dd>Check whether the two marked orders are the ones in the file. Clear the selection before exporting all matches.</dd>
 <dt><b>8 rows</b> · Page limit</dt><dd>Look for the ninth order on page two. If it is missing from the file, compare the exported IDs with the first page.</dd>

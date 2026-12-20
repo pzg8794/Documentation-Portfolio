@@ -49,7 +49,7 @@
 /* Interactive versions of the inventory rule and recorded P165 comparison. */
 .maps-link{font-size:14px;font-weight:650;color:#145c5b;text-underline-offset:4px;padding:6px 4px}
 .methods-list{display:flex;flex-direction:column}
-.methods-list a{flex:1}
+.methods-list a{flex:1 0 auto}
 .method-figure.inspect{cursor:zoom-in}
 .method-figure.inspect span,.inspect[data-figure]{display:flex;align-items:center;gap:9px}
 .inspect::after{content:"";width:15px;height:15px;flex:none;background:linear-gradient(currentColor,currentColor) center / 9px 1.5px no-repeat,linear-gradient(currentColor,currentColor) center / 1.5px 9px no-repeat;border:1.5px solid;border-radius:50%}
