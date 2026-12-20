@@ -8,12 +8,13 @@
 <link rel="stylesheet" href="portfolio-v1.css">
 <link rel="stylesheet" href="portfolio-navigation.css">
 <link rel="stylesheet" href="samples.css">
+<link rel="stylesheet" href="methods.css">
 <script src="reader.js" defer></script>
 </head>
 <body class="project-page portfolio-overview"><a class="skip" href="#main">Skip to content</a>
 <div class="draftbar"><div class="wrap"><span>DOCUMENTATION PORTFOLIO · PITER GARCIA</span><span>Read-only samples · No sign-in</span></div></div>
 <header class="mast"><div class="wrap"><a class="brand" href="index.html"><span class="monogram" aria-hidden="true">PG</span><span><strong>Piter Garcia</strong><small>Documentation portfolio</small></span></a>
-<nav class="nav" aria-label="Projects"><a href="index.html">Overview</a><a href="mladis-system.html">MLADIS System</a><a aria-current="page" href="mladis-portal.html">MLADIS Portal</a><a href="quantum-system.html">Quantum System</a><a href="quantum-portal.html">Quantum Portal</a><a href="web-qa.html">Web Application</a></nav></div></header>
+<nav class="nav" aria-label="Projects"><a href="index.html">Methods</a><a href="mladis-system.html">MLADIS System</a><a aria-current="page" href="mladis-portal.html">MLADIS Portal</a><a href="quantum-system.html">Quantum System</a><a href="quantum-portal.html">Quantum Portal</a><a href="web-qa.html">Web Application</a></nav></div></header>
 <main id="main" class="wrap manual">
 <header class="intro"><div><p class="eyebrow">02 / MLADIS Portal</p><h1>MLADIS operations portal</h1></div><p>Follow a staff reservation request from the availability check to the guest record. See which views share data, when a selection becomes stale, and what a successful save actually creates.</p></header>
 <div class="atlas " id="map">
@@ -189,6 +190,7 @@
 <div class="table-wrap" tabindex="0" role="region" aria-label="Overlapping dates reference"><table><thead><tr><th scope="col">Overlapping dates</th><th scope="col">A</th><th scope="col">B</th><th scope="col">A+B</th></tr></thead><tbody><tr><th scope="row">Neither occupied</th><td>Available</td><td>Available</td><td>Available</td></tr><tr><th scope="row">A occupied</th><td>Blocked</td><td>Available</td><td>Blocked</td></tr><tr><th scope="row">B occupied</th><td>Available</td><td>Blocked</td><td>Blocked</td></tr><tr><th scope="row">Combined stay</th><td>Blocked</td><td>Blocked</td><td>Blocked</td></tr></tbody></table></div><p class="scope">Illustrative inventory check. Assume no other blocks or restrictions. The calendar rechecks live availability when the request is created.</p>
 <a class="jump" href="mladis-system.html#booking">Inspect the inventory ERD →</a>
 <aside class="call"><strong>Calendar QA.</strong> In the recorded Rooms and Nights review, 24 frontend tests passed. The resize check covered 320–1440 CSS pixels. Reaching the last date disabled forward navigation. This was a navigation check, not a booking transaction.</aside>
+<nav class="method-return" aria-label="Methods for availability"><span>Methods</span><a href="index.html#oop">OOP ↗</a></nav>
 </section>
 <section class="chapter" tabindex="-1" id="entry"><div class="marker"><small>02 / Reservation entry</small><a href="#map">Map ↑</a></div>
 <h2>Create a reservation request</h2>
@@ -196,6 +198,7 @@
 <figure class="plate" id="fig-entry"><a class="enlarge" href="figures/entry.svg" aria-label="Inspect Staff reservation entry"><img loading="lazy" src="figures/entry.svg" alt="Staff reservation entry"><span>Inspect diagram</span></a><figcaption><small>Implementation mapping</small><h3>Staff reservation entry</h3><p>The staff form inherits booking validation. The staff service reuses request creation, pricing and inventory checks, then records actor provenance. On the client, the draft carries the entered values across validation errors.</p></figcaption></figure>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Event reference"><table><thead><tr><th scope="col">Event</th><th scope="col">Expected interface</th><th scope="col">Persistence boundary</th></tr></thead><tbody><tr><th scope="row">Change dates or property</th><td>Clear the previous check. Ignore an older result arriving late.</td><td>No reservation written.</td></tr><tr><th scope="row">Submit invalid fields</th><td>Keep values and focus the error summary.</td><td>No success state.</td></tr><tr><th scope="row">Inventory changes</th><td>Recheck on the server before creation.</td><td>A previous availability result is not a guarantee.</td></tr><tr><th scope="row">Save succeeds</th><td>Open the selected request with its reference.</td><td>New inquiry only. No charge, hold, invoice, email or confirmation.</td></tr><tr><th scope="row">Reload the result</th><td>Show the selected request again.</td><td>Redirect prevents an ordinary refresh from reposting the form.</td></tr></tbody></table></div>
 <aside class="call"><strong>Recorded acceptance.</strong> 15 entry tests passed. The wider suite recorded 378 passes and two opt-in skips. Staff browser tests ran separately at 1440, 834 and 390 pixels. Repeat-click prevention and redirect behavior are not a persistent exactly-once guarantee.</aside>
+<nav class="method-return" aria-label="Methods for entry"><span>Methods</span><a href="index.html#oop">OOP ↗</a><a href="index.html#sdlc">SDLC ↗</a></nav>
 </section>
 <section class="chapter" tabindex="-1" id="guest"><div class="marker"><small>03 / Guest directory</small><a href="#map">Map ↑</a></div>
 <h2>Guest directory: distinguish a person from a stay</h2>
@@ -205,6 +208,7 @@
 <figure class="plate" id="fig-guests-frontend"><a class="enlarge" href="figures/guests-frontend.svg" aria-label="Inspect Guest workspace classes"><img loading="lazy" src="figures/guests-frontend.svg" alt="Guest workspace classes"><span>Inspect diagram</span></a><figcaption><small>Design contract</small><h3>Guest workspace classes</h3><p>The frontend separates the guest model from its display components. Inspect how objects become summary metrics and detail views.</p></figcaption></figure>
 <aside class="call"><strong>Avoid double counting.</strong> A stay with two payments and three messages can yield six rows in a direct join. Group each child collection by stay first. Count distinct stays and sum payments at their original transaction grain.</aside>
 <p>The shared directory is a read model. A visible contact does not grant permission to message them. Edit authority and marketing consent remain separate checks.</p>
+<nav class="method-return" aria-label="Methods for guest"><span>Methods</span><a href="index.html#oop">OOP ↗</a><a href="index.html#mvc">MVC ↗</a></nav>
 </section>
 <section class="chapter" tabindex="-1" id="reservation"><div class="marker"><small>04 / Reservation view</small><a href="#map">Map ↑</a></div>
 <h2>Reservation workspace: one selection, several views</h2>
@@ -212,6 +216,7 @@
 <figure class="plate" id="fig-reservations-frontend"><a class="enlarge" href="figures/reservations-frontend.svg" aria-label="Inspect Reservation view and service classes"><img loading="lazy" src="figures/reservations-frontend.svg" alt="Reservation view and service classes"><span>Inspect diagram</span></a><figcaption><small>Design contract</small><h3>Reservation view and service classes</h3><p>Follow the page to its service, repository and snapshot. Then follow the selected reservation into the guest, message and deposit components.</p></figcaption></figure>
 <a class="jump" href="mladis-system.html#booking">Compare the server-side aggregate →</a>
 <aside class="call"><strong>Regression check.</strong> Select A, switch to B, then let the delayed response for A finish. Check the visible reference and each child panel. A mixed view fails even if all panels contain valid records.</aside>
+<nav class="method-return" aria-label="Methods for reservation"><span>Methods</span><a href="index.html#mvc">MVC ↗</a></nav>
 </section>
 <section class="chapter" tabindex="-1" id="receipts"><div class="marker"><small>05 / Payments &amp; holds</small><a href="#map">Map ↑</a></div>
 <h2>Read a payment without confusing it with a hold</h2>
@@ -219,6 +224,7 @@
 <figure class="plate" id="fig-relationships"><a class="enlarge" href="relationships.svg" aria-label="Inspect Guest, stay and financial summaries"><img loading="lazy" src="relationships.svg" alt="Guest, stay and financial summaries"><span>Inspect diagram</span></a><figcaption><small>Relationship excerpt</small><h3>Guest, stay and financial summaries</h3><p>The guest and the stay can both reference the same financial history. Do not sum the two views together.</p></figcaption></figure>
 <aside class="call"><strong>When two screens disagree.</strong> Check source, revision and reporting interval before editing a record. A verified read model can lag the transactional store. An invoice archive alone is not evidence that both views are current.</aside>
 <a class="jump" href="mladis-system.html#finance">Compare hold and payment diagrams →</a>
+<nav class="method-return" aria-label="Methods for receipts"><span>Methods</span><a href="index.html#oop">OOP ↗</a><a href="index.html#mvc">MVC ↗</a></nav>
 </section>
 <section class="chapter" tabindex="-1" id="export"><div class="marker"><small>06 / Work orders</small><a href="#map">Map ↑</a></div>
 <h2>Work orders: reconcile a filtered export</h2>
@@ -230,9 +236,10 @@
 <figure class="plate" id="fig-work-orders-frontend"><a class="enlarge" href="figures/work-orders-frontend.svg" aria-label="Inspect Work order projections"><img loading="lazy" src="figures/work-orders-frontend.svg" alt="Work order projections"><span>Inspect diagram</span></a><figcaption><small>Design contract</small><h3>Work order projections</h3><p>A snapshot supplies rows and metrics. The selected object drives the detail panel, report preview and timeline. The table does not decide whether a report is ready.</p></figcaption></figure><div class="grid2"><article class="card"><p class="eyebrow">Export guide</p><h3>Prepare a list of open orders</h3><ol><li>Apply the filters for the ledger you need. The summary metrics reflect these filters.</li><li>Choose <b>Open</b> for Draft, Logged, Scheduled and In progress orders. Choose <b>Pending</b> only if you want drafts.</li><li>To export a subset, check the rows you need and export the selection. For the entire filtered tab, clear the selection and export all matches.</li><li>Open the CSV. Count data rows without the header and compare them with the intended set, including matches on later pages.</li></ol></article>
 <article class="card"><p class="eyebrow">Strategy</p><h3>Show where the counts diverge</h3><p>I use a worked example to distinguish what the summary counts from what the file contains. These figures are illustrative.</p><div class="table-wrap"><table><thead><tr><th>Scope</th><th>Example</th></tr></thead><tbody><tr><td>Filtered ledger</td><td>14 orders across all states</td></tr><tr><td>Open tab</td><td>10 matches across two pages</td></tr><tr><td>Selected rows</td><td>3 orders for follow-up</td></tr></tbody></table></div><p><b>Expected:</b> the selection produces three data rows. Exporting all open matches produces ten, even though the first page shows only eight.</p></article></div>
 <a class="jump" href="mladis-system.html#maintenance">Review closeout and archive controls →</a>
+<nav class="method-return" aria-label="Methods for export"><span>Methods</span><a href="index.html#crisp-dm">CRISP-DM ↗</a><a href="index.html#sdlc">SDLC ↗</a></nav>
 </section>
 <div class="references"><h3>Source notes</h3><p>Operations workspace records · Guest and reservation class models · Calendar checks · Work order projection rules.</p></div>
-<div class="actions"><a class="btn" href="index.html">← Overview</a><a class="btn primary" href="quantum-system.html">Quantum System →</a></div>
+<div class="actions"><a class="btn" href="index.html">← Methods</a><a class="btn primary" href="quantum-system.html">Quantum System →</a></div>
 </div></div>
 <dialog id="viewer" aria-labelledby="figure-title"><div class="tools"><strong id="figure-title"></strong><button data-step="-1" aria-label="Zoom out">−</button><button data-step="1" aria-label="Zoom in">+</button><button id="fit">Fit</button><a id="original" target="_blank" rel="noopener">Open SVG</a><button id="close" autofocus>Close</button></div><div class="pan" tabindex="0" role="region" aria-label="Diagram, scroll to pan"><img alt="" draggable="false"></div></dialog>
 </main><footer class="footer"><div class="wrap"><strong>Piter Garcia</strong>Technical documentation &amp; strategy</div></footer></body></html>

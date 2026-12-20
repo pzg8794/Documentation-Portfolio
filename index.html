@@ -8,26 +8,127 @@
 <link rel="stylesheet" href="portfolio-v1.css">
 <link rel="stylesheet" href="portfolio-navigation.css">
 <link rel="stylesheet" href="samples.css">
+<link rel="stylesheet" href="methods.css">
 <script>const pages={"maintenance":"mladis-system.html","export":"mladis-portal.html","readme":"quantum-system.html","guide":"quantum-portal.html","qa":"web-qa.html"};function routeSample(){const key=location.hash.slice(1);if(Object.hasOwn(pages,key))location.replace(pages[key]+"#"+key)}routeSample();addEventListener("hashchange",routeSample)</script>
 </head>
 <body class="project-page portfolio-overview"><a class="skip" href="#main">Skip to content</a>
 <div class="draftbar"><div class="wrap"><span>DOCUMENTATION PORTFOLIO · PITER GARCIA</span><span>Read-only samples · No sign-in</span></div></div>
 <header class="mast"><div class="wrap"><a class="brand" href="index.html"><span class="monogram" aria-hidden="true">PG</span><span><strong>Piter Garcia</strong><small>Documentation portfolio</small></span></a>
-<nav class="nav" aria-label="Projects"><a href="index.html" aria-current="page">Overview</a><a href="mladis-system.html">MLADIS System</a><a href="mladis-portal.html">MLADIS Portal</a><a href="quantum-system.html">Quantum System</a><a href="quantum-portal.html">Quantum Portal</a><a href="web-qa.html">Web Application</a></nav></div></header>
+<nav class="nav" aria-label="Projects"><a href="index.html" aria-current="page">Methods</a><a href="mladis-system.html">MLADIS System</a><a href="mladis-portal.html">MLADIS Portal</a><a href="quantum-system.html">Quantum System</a><a href="quantum-portal.html">Quantum Portal</a><a href="web-qa.html">Web Application</a></nav></div></header>
 <main id="main"><section class="hero"><div class="wrap"><div class="hero-copy">
 <p class="eyebrow">Piter Garcia / Technical documentation</p>
-<h1>Systems &amp;<br><span>architecture.</span></h1>
-<p class="lead">I document how systems fit together, where their data comes from, and what to check when the results look wrong.</p>
-<div class="actions"><a class="btn primary" href="mladis-system.html">Explore MLADIS →</a><a class="btn" href="#library">Browse guides</a></div></div>
-<div class="hero-visual"><p class="eyebrow">Project index</p><h3>Documentation by project</h3>
-<a href="mladis-system.html"><span>01</span><span><strong>MLADIS System</strong><small>Domain architecture, ERDs and evidence</small></span>→</a>
-<a href="mladis-portal.html"><span>02</span><span><strong>MLADIS Portal</strong><small>Reservation entry and operator workflows</small></span>→</a>
-<a href="quantum-system.html"><span>03</span><span><strong>Quantum System</strong><small>Experiment lineage and release contracts</small></span>→</a>
-<a href="quantum-portal.html"><span>04</span><span><strong>Quantum Portal</strong><small>Dashboard design and recorded comparisons</small></span>→</a>
-<a href="web-qa.html"><span>05</span><span><strong>Web Application</strong><small>Data lineage, accessibility and release QA</small></span>→</a></div></div></section>
-<div class="wrap" id="library"><div class="library-head"><h2>Architecture guides</h2><p>Each guide opens with a clickable map. Select a component to inspect the diagrams, contracts and test evidence.</p></div>
+<h1>Methods &amp;<br><span>strategies.</span></h1>
+<p class="lead">I document the decisions behind the systems I build, from how MLADIS learns from its records to how we compare routing policies in quantum networks.</p>
+<p class="principle">The principle behind my Puzzle Plan: understand the context before judging the result.</p>
+<div class="actions"><a class="btn primary" href="#pyramid">Explore Pyramid →</a><a class="btn" href="#library">Five project maps</a></div></div>
+<nav class="hero-visual methods-list" aria-label="Method index"><p class="eyebrow">Select a method</p>
+<a href="#pyramid"><span>01</span><span><strong>Pyramid</strong><small>Data mining</small></span>→</a>
+<a href="#crisp-dm"><span>02</span><span><strong>CRISP-DM</strong><small>Analytical design</small></span>→</a>
+<a href="#oop"><span>03</span><span><strong>OOP</strong><small>Object-oriented design</small></span>→</a>
+<a href="#mvc"><span>04</span><span><strong>MVC</strong><small>Model–view–controller</small></span>→</a>
+<a href="#sdlc"><span>05</span><span><strong>SDLC</strong><small>Software development life cycle</small></span>→</a>
+<a href="#quantum"><span>06</span><span><strong>Quantum evaluation</strong><small>Experimental strategy</small></span>→</a>
+<a href="#puzzle-plan"><span>07</span><span><strong>Puzzle Plan</strong><small>Evidence strategy</small></span>→</a>
+</nav></div></section>
+<div class="wrap book methods-book" id="methods">
+<nav class="contents" aria-label="Jump between methods">
+<a href="#pyramid"><span>01</span>Pyramid</a>
+<a href="#crisp-dm"><span>02</span>CRISP-DM</a>
+<a href="#oop"><span>03</span>OOP</a>
+<a href="#mvc"><span>04</span>MVC</a>
+<a href="#sdlc"><span>05</span>SDLC</a>
+<a href="#quantum"><span>06</span>Quantum evaluation</a>
+<a href="#puzzle-plan"><span>07</span>Puzzle Plan</a>
+<a href="#library">Project maps ↓</a></nav>
+<div class="chapters">
+<section tabindex="-1" class="chapter method" id="pyramid">
+<div class="marker"><small>01 / Pyramid · Data mining</small><a href="#main">Index ↑</a></div>
+<h2>What should a system remember?</h2>
+<div class="method-pair"><div><p>I developed Pyramid to turn records into reusable knowledge without losing the evidence behind them. In MLADIS, a guest’s question about parking illustrates why that distinction matters.</p><p>Collect the original question, clean sensitive text and prepare the link to the right property. Repeated questions can teach the system <em>when</em> to offer parking information. Only the current property record can tell it <em>what</em> to say.</p></div>
+<nav class="stages" aria-label="Pyramid stages, from source to use"><small>Explore a stage · start at the base ↑</small>
+<a href="mladis-system.html#stage-use"><strong>05 Use</strong><span>Serve the view</span></a>
+<a href="mladis-system.html#stage-learn"><strong>04 Learn</strong><span>Derive a signal</span></a>
+<a href="mladis-system.html#stage-prepare"><strong>03 Prepare</strong><span>Link the records</span></a>
+<a href="mladis-system.html#stage-clean"><strong>02 Clean</strong><span>Validate and redact</span></a>
+<a href="mladis-system.html#stage-collect"><strong>01 Collect</strong><span>Preserve the source</span></a>
+</nav></div>
+<p class="takeaway">Pyramid tells me whether I’m looking at a source record, a derived signal or a view prepared for a specific task. OOP identifies the object responsible for it. MVC determines how the interface receives it. Taking action still requires separate authorization.</p>
+
+<nav class="evidence-links" aria-label="Pyramid examples"><a href="mladis-system.html#fig-pyramid">Lifecycle diagram →</a><a href="mladis-system.html#fig-history">Historical lookup →</a><a href="mladis-system.html#fairagent">FairAgent decision rules →</a></nav>
+</section>
+<section tabindex="-1" class="chapter method" id="crisp-dm">
+<div class="marker"><small>02 / CRISP-DM · Analytical design</small><a href="#main">Index ↑</a></div>
+<h2>Which records can answer the question?</h2>
+<div class="method-pair"><div><p>In a hospital infection analysis, I flagged reported standardized infection ratios above 1.0. More than half the hospitals lacked a reported ratio. Treating a blank as zero would put those hospitals in the same group as hospitals reporting no infections.</p><p>That finding sent me back from a classification rule to data understanding. I could describe the hospitals with reported ratios. I could not rank every hospital’s need for help from that field.</p></div>
+<a class="method-figure" href="quantum-system.html#fig-prepared-data"><img src="figures/prepared-data.svg" alt="Pipeline membership is checked before a prepared revision reaches the analysis views."><span>Dataset preparation →</span></a></div>
+<p class="takeaway">In the Quantum System, I apply the same check before comparing policies. A missing policy run invalidates the pair. The portal must distinguish an incomplete comparison from a measured zero.</p>
+<details><summary>Trace the six CRISP-DM phases in a routing comparison</summary>
+<ol><li><b>Business understanding:</b> Decide whether to advance a controller for further testing.</li>
+<li><b>Data understanding:</b> Identify the evaluator, disruption rule, allocator and run history.</li>
+<li><b>Preparation:</b> Match conditions and check for duplicates before any join.</li>
+<li><b>Modeling:</b> Compare the route selectors under the same conditions.</li>
+<li><b>Evaluation:</b> Inspect both reward and route balance. Return to the history if only endpoints are available.</li>
+<li><b>Deployment:</b> Publish the verified comparison with its scope. This releases evidence, not a live controller.</li></ol></details>
+<nav class="evidence-links" aria-label="CRISP-DM examples"><a href="quantum-system.html#verify">Missing-pair test →</a><a href="web-qa.html#lineage">Web review plan →</a></nav>
+</section>
+<section tabindex="-1" class="chapter method" id="oop">
+<div class="marker"><small>03 / OOP · Object-oriented design</small><a href="#main">Index ↑</a></div>
+<h2>What belongs to a booking?</h2>
+<div class="method-pair"><div><p>A guest can return. A stay ends. If the guest and the stay share one identity, updating a second reservation risks rewriting the history of the first.</p><p>In the MLADIS domain model, a property and a session are both bookable resources. A reservation refers to its resource. Finance owns the transaction, and a service order has its own history. I document those responsibilities before drawing the database relationships.</p></div>
+<a class="method-figure" href="mladis-system.html#fig-erd-inventory"><img src="figures/erd-inventory.svg" alt="Inventory and reservation relationships in the MLADIS booking model."><span>Booking ERD →</span></a></div>
+<p class="takeaway">Test the boundary with two listings for one physical unit. The listings can differ, but overlapping stays still compete for the same resource.</p>
+
+<nav class="evidence-links" aria-label="OOP examples"><a href="mladis-portal.html#availability">Inventory conflict →</a><a href="mladis-system.html#finance">Transaction model →</a></nav>
+</section>
+<section tabindex="-1" class="chapter method" id="mvc">
+<div class="marker"><small>04 / MVC · Model–view–controller</small><a href="#main">Index ↑</a></div>
+<h2>Why do two views show different numbers?</h2>
+<div class="method-pair"><div><p>At checkpoint 5 in the Quantum Portal, the route map shows position 5. The concentration summary covers positions 1 through 5. Both can be correct.</p><p>I document the controller event, the data selected by the model and the scope shown by each view. Moving the replay control changes the selection. It must leave the original run intact.</p></div>
+<a class="method-figure" href="quantum-portal.html#fig-dashboard-mvc"><img src="figures/dashboard-mvc.svg" alt="Replay controls update the query; views present selected and cumulative evidence."><span>Controller diagram →</span></a></div>
+<p class="takeaway">In the MLADIS Portal, the same question applies to identity: after an operator switches reservations, which detail panels still refer to the previous stay?</p>
+
+<nav class="evidence-links" aria-label="MVC examples"><a href="quantum-portal.html#query">Query scope →</a><a href="mladis-portal.html#reservation">Reservation views →</a></nav>
+</section>
+<section tabindex="-1" class="chapter method" id="sdlc">
+<div class="marker"><small>05 / SDLC · Software development life cycle</small><a href="#main">Index ↑</a></div>
+<h2>When has a retry actually succeeded?</h2>
+<div class="method-pair"><div><p>A keyboard recovery test started its accessibility scan the moment an error disappeared. The alert was also absent while the table was loading. The test could pass without inspecting a single recovered row.</p><p>I write the acceptance condition in terms of the user’s task: retry with the keyboard, confirm the expected records are back and check focus. That gives the developer a failure to reproduce and the reviewer a specific state to inspect.</p></div>
+<a class="method-figure" href="web-qa.html#fig-release"><img src="figures/release.svg" alt="Release review distinguishes source inspection, runtime testing and acceptance."><span>Release checks →</span></a></div>
+<p class="takeaway">A component test with simulated responses can establish how the interface reacts. I record integration and screen-reader verification separately.</p>
+<details><summary>Another release check: saving an edit</summary><p>In a separate form test, I checked that invalid inputs blocked submission, repeated clicks could not duplicate an in-flight save, and a failed request preserved the draft for a keyboard retry. The regression checks used simulated responses.</p></details>
+<nav class="evidence-links" aria-label="SDLC examples"><a href="web-qa.html#access">Recovery evidence →</a><a href="web-qa.html#qa">Test procedure →</a></nav>
+</section>
+<section tabindex="-1" class="chapter method" id="quantum">
+<div class="marker"><small>06 / Quantum evaluation · Experimental strategy</small><a href="#main">Index ↑</a></div>
+<h2>Does a better reward mean better service?</h2>
+<div class="method-pair"><div><p>In our threat-aware quantum routing framework, I separate the choice of route from the allocation of resources along it. I compare policies under matched budgets and disruption rules, distinguishing fixed disruptions from those that respond to routing decisions.</p><p>My capstone extends that work by asking how rewards and route choices are distributed. In one recorded 10,000-frame comparison, iCEpochGreedy earned more reward per frame than iCPursuit but chose the same route 9,810 times. Neither reward nor route balance counts requests that never got service.</p></div>
+<a class="method-figure" href="quantum-system.html#fig-comparison"><img src="figures/comparison.svg" alt="Six policy results for each of 1,200 matched conditions in the P165 release."><span>Comparison design →</span></a></div>
+<p class="takeaway">The framework documents three different questions: what a policy did, what a different assignment might have achieved on saved outcomes, and how an estimator predicts fidelity on fixed routes.</p>
+
+<nav class="evidence-links" aria-label="Quantum evaluation examples"><a href="quantum-system.html#mediation">Mediation strategies →</a><a href="quantum-portal.html#guide">Recorded decisions →</a><a href="quantum-system.html#kernel">Kernel evaluation →</a></nav>
+</section>
+<section tabindex="-1" class="chapter method" id="puzzle-plan">
+<div class="marker"><small>07 / Puzzle Plan · Evidence strategy</small><a href="#main">Index ↑</a></div>
+<h2>What can one artifact establish twice?</h2>
+<div class="method-pair"><div><p>My Puzzle Plan connects work across computing and education. I preserve the original source, plan how the work fits across terms, and identify the question each portfolio needs to answer before reusing an artifact.</p><p>In a Minecraft programming unit, a student could understand a loop and still struggle with the interface. For Computer Science and Inclusion, I used the planning sheet and rubric to show how I designed for different ways of expressing reasoning. For Digitally-Rich Teaching, I examined what the tool lets a teacher observe.</p></div>
+<ol class="pieces" aria-label="Six pieces of the Puzzle Plan"><li>Collect and prepare sources</li><li>Plan the curriculum</li><li>Sequence work across terms</li><li>Connect disciplines</li><li>Reuse work in context</li><li>Organize portfolio evidence</li></ol></div>
+<p class="takeaway">The lesson plan documents the assessment design. A claim about its effectiveness would need evidence from students’ work.</p>
+<details><summary>Apply the same distinction to a seminar forecast</summary><p>In an eight-week seminar prototype, the weekly floor is 20 attendances. In the synthetic example, week 3 misses the floor. Week 4 models a recovery. I keep the missed target visible alongside the forecast so a proposed intervention never reads as an observed result.</p></details>
+<nav class="evidence-links" aria-label="Puzzle Plan examples"><a href="mladis-system.html#portfolio">Portfolio object model →</a><a href="mladis-system.html#education">Learning evidence →</a><a href="quantum-system.html#products">Research evidence families →</a></nav>
+</section>
+</div></div>
+<div class="wrap" id="library"><div class="library-head"><h2>Project maps</h2><p>Choose a system, then select a component on its map. Each chapter links back to the methods behind the work.</p></div>
 <a class="guide-link" href="mladis-system.html"><img src="figures/transactions.svg" alt=""><div><p class="eyebrow">01 / MLADIS System</p><h3>Domain architecture, ERDs and evidence</h3><p>Compare the proposed transaction model with the implemented inventory, billing and service relationships.</p><b>Open system map →</b></div></a>
 <a class="guide-link" href="mladis-portal.html"><img src="figures/entry.svg" alt=""><div><p class="eyebrow">02 / MLADIS Portal</p><h3>Reservation entry and operator workflows</h3><p>Trace a staff request from calendar validation to the guest directory, reservation panels and reconciliation.</p><b>Open system map →</b></div></a>
 <a class="guide-link" href="quantum-system.html"><img src="figures/pipeline-full.svg" alt=""><div><p class="eyebrow">03 / Quantum System</p><h3>Experiment lineage and release contracts</h3><p>Follow an evaluator to the recorded model state. Test the matched comparison contract against 7,200 outcomes.</p><b>Open system map →</b></div></a>
 <a class="guide-link" href="quantum-portal.html"><img src="figures/dashboard-mvc.svg" alt=""><div><p class="eyebrow">04 / Quantum Portal</p><h3>Dashboard design and recorded comparisons</h3><p>See how a replay selection changes what is shown. Inspect route choices at three points in one matched run.</p><b>Open system map →</b></div></a>
-<a class="guide-link" href="web-qa.html"><img src="figures/lineage.svg" alt=""><div><p class="eyebrow">05 / Web Application</p><h3>Data lineage, accessibility and release QA</h3><p>Review an anonymized application from record associations to a keyboard retry that scanned the wrong state.</p><b>Open system map →</b></div></a></div></main><footer class="footer"><div class="wrap"><strong>Piter Garcia</strong>Technical documentation &amp; strategy</div></footer></body></html>
+<a class="guide-link" href="web-qa.html"><img src="figures/lineage.svg" alt=""><div><p class="eyebrow">05 / Web Application</p><h3>Data lineage, accessibility and release QA</h3><p>Review an anonymized application from record associations to a keyboard retry that scanned the wrong state.</p><b>Open system map →</b></div></a></div></main><footer class="footer"><div class="wrap"><strong>Piter Garcia</strong>Technical documentation &amp; strategy</div></footer><script>
+const links = [...document.querySelectorAll('.methods-book .contents a')];
+const sections = links.map(link => document.querySelector(link.hash));
+function markMethod(){
+  const current = sections.findLastIndex(section => section.getBoundingClientRect().top < innerHeight * .36);
+  links.forEach((link,i) => i===current ? link.setAttribute('aria-current','location') : link.removeAttribute('aria-current'));
+}
+addEventListener('scroll',markMethod,{passive:true});
+markMethod();
+</script></body></html>

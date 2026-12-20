@@ -8,12 +8,13 @@
 <link rel="stylesheet" href="portfolio-v1.css">
 <link rel="stylesheet" href="portfolio-navigation.css">
 <link rel="stylesheet" href="samples.css">
+<link rel="stylesheet" href="methods.css">
 <script src="reader.js" defer></script>
 </head>
 <body class="project-page portfolio-overview"><a class="skip" href="#main">Skip to content</a>
 <div class="draftbar"><div class="wrap"><span>DOCUMENTATION PORTFOLIO · PITER GARCIA</span><span>Read-only samples · No sign-in</span></div></div>
 <header class="mast"><div class="wrap"><a class="brand" href="index.html"><span class="monogram" aria-hidden="true">PG</span><span><strong>Piter Garcia</strong><small>Documentation portfolio</small></span></a>
-<nav class="nav" aria-label="Projects"><a href="index.html">Overview</a><a href="mladis-system.html">MLADIS System</a><a href="mladis-portal.html">MLADIS Portal</a><a href="quantum-system.html">Quantum System</a><a aria-current="page" href="quantum-portal.html">Quantum Portal</a><a href="web-qa.html">Web Application</a></nav></div></header>
+<nav class="nav" aria-label="Projects"><a href="index.html">Methods</a><a href="mladis-system.html">MLADIS System</a><a href="mladis-portal.html">MLADIS Portal</a><a href="quantum-system.html">Quantum System</a><a aria-current="page" href="quantum-portal.html">Quantum Portal</a><a href="web-qa.html">Web Application</a></nav></div></header>
 <main id="main" class="wrap manual">
 <header class="intro"><div><p class="eyebrow">04 / Quantum Portal</p><h1>Quantum analysis portal</h1></div><p>Inspect a recorded routing decision from two perspectives: the reward a policy earned and how it distributed choices across eight routes. The dashboard reads prepared evidence without changing the experiment.</p></header>
 <div class="atlas " id="map">
@@ -163,12 +164,14 @@
 <section class="chapter" tabindex="-1" id="source"><div class="marker"><small>01 / Prepared data</small><a href="#map">Map ↑</a></div>
 <h2>What reaches the browser?</h2>
 <p>Preparation establishes the source population upstream. The browser opens a versioned product and applies its own settings. Switching charts should change the question, not silently replace the dataset.</p><figure class="plate" id="fig-data-flow"><a class="enlarge" href="figures/data-flow.svg" aria-label="Inspect From retained evidence to a dashboard"><img loading="lazy" src="figures/data-flow.svg" alt="From retained evidence to a dashboard"><span>Inspect diagram</span></a><figcaption><small>Source and read boundaries</small><h3>From retained evidence to a dashboard</h3><p>The loader locates original objects. The inventory checks membership. Preparation publishes the dataset. The client reads its pinned revision; models and views stay downstream.</p></figcaption></figure><a class="jump" href="quantum-system.html#prepare">Inspect the preparation contract →</a>
+<nav class="method-return" aria-label="Methods for source"><span>Methods</span><a href="index.html#crisp-dm">CRISP-DM ↗</a></nav>
 </section>
 <section class="chapter" tabindex="-1" id="query"><div class="marker"><small>02 / Query</small><a href="#map">Map ↑</a></div>
 <h2>Apply a selection without inventing a cohort</h2>
 <p>Read the dataset identity and applied filters together. A request for grouped results should show the replay groups that actually exist in each comparison column.</p>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Recorded membership reference"><table><thead><tr><th scope="col">Recorded membership</th><th scope="col">Display</th><th scope="col">Incorrect behavior</th></tr></thead><tbody><tr><th scope="row">T only</th><td>T</td><td>Inventing a combined group</td></tr><tr><th scope="row">Tb only</th><td>Tb</td><td>Leaving a valid panel blank</td></tr><tr><th scope="row">Separate T and Tb</th><td>Two groups</td><td>Averaging without an agreed rule</td></tr><tr><th scope="row">Recorded combined group</th><td>Combined group</td><td>Splitting a summary into invented individual values</td></tr></tbody></table></div>
 <aside class="call"><strong>Resolved display defect.</strong> A grouped view looked only for a combined key. The source contained Tb alone. Selecting Tb exposed the data. Reading the actual group keys restored three panels across 1,800 recorded P100 outcomes. That repair changed display logic, not the science.</aside><p class="scope">This P100 regression case is separate from the P165 comparison below.</p>
+<nav class="method-return" aria-label="Methods for query"><span>Methods</span><a href="index.html#mvc">MVC ↗</a></nav>
 </section>
 <section class="chapter" tabindex="-1" id="model"><div class="marker"><small>03 / Analysis model</small><a href="#map">Map ↑</a></div>
 <h2>Read the denominator</h2>
@@ -176,6 +179,7 @@
 <p>Keep unused routes in the vector. A single route carrying all selections gives 12.5%; equal use gives 100%. With no selections the ratio is undefined.</p>
 <figure class="plate" id="fig-dashboard"><a class="enlarge" href="dashboard.svg" aria-label="Inspect Query, calculation and presentation"><img loading="lazy" src="dashboard.svg" alt="Query, calculation and presentation"><span>Inspect diagram</span></a><figcaption><small>Dashboard data-flow excerpt</small><h3>Query, calculation and presentation</h3><p>The query fixes the population. The model computes supported measures. The view exposes values and definitions without changing the underlying records.</p></figcaption></figure>
 <aside class="call"><strong>Why two measures?</strong> Reward describes an objective. Route balance describes the distribution of choices. Neither measures whether every eligible request received service.</aside>
+<nav class="method-return" aria-label="Methods for model"><span>Methods</span><a href="index.html#quantum">Quantum evaluation ↗</a><a href="index.html#mvc">MVC ↗</a></nav>
 </section>
 <section class="chapter" tabindex="-1" id="guide"><div class="marker"><small>04 / Comparison</small><a href="#map">Map ↑</a></div>
 <h2>Inspect the matched histories</h2>
@@ -191,14 +195,16 @@
 <div class="grid2"><article class="card"><p class="eyebrow">User guide</p><h3>Make a controlled comparison</h3><ol><li>Start with all 10,000 frames above. Check that each column totals 10,000.</li><li>Compare reward per frame, then compare route balance. Keep all eight routes, including any with zero selections.</li><li>Expand the first 1,000 frames. Compare the second route’s share, not its raw count, across the two intervals.</li><li>For other replays, verify that matched route histories exist before comparing balance. The outcome CSV alone cannot supply it.</li></ol></article>
 <article class="card"><p class="eyebrow">Strategy</p><h3>Explain the limit of each metric</h3><p>Reward per frame measures utility under the experiment’s reward definition. A higher Jain index indicates a more even distribution of route selections. Neither tells you how many eligible requests went unserved.</p><h4>How to report a trade-off</h4><p>If the higher-reward policy has the lower index, describe the result as higher reward with less even route selection for that filter set. Avoid calling either policy universally better.</p><p>I put the filters before the interpretation so another reader can reconstruct the comparison. To evaluate access to service, they would need a separate count of eligible requests and their outcomes.</p></article></div>
 
+<nav class="method-return" aria-label="Methods for guide"><span>Methods</span><a href="index.html#quantum">Quantum evaluation ↗</a></nav>
 </section>
 <section class="chapter" tabindex="-1" id="controller"><div class="marker"><small>05 / Controller</small><a href="#map">Map ↑</a></div>
 <h2>Replay and controller behavior</h2>
 <figure class="plate" id="fig-dashboard-mvc"><a class="enlarge" href="figures/dashboard-mvc.svg" aria-label="Inspect Dashboard controller and views"><img loading="lazy" src="figures/dashboard-mvc.svg" alt="Dashboard controller and views"><span>Inspect diagram</span></a><figcaption><small>MVC design</small><h3>Dashboard controller and views</h3><p>User actions return to the controller. The query applies settings to a shared source. The model computes transient results, and the view renders them.</p></figcaption></figure><article class="card excerpt"><p class="eyebrow">Reader documentation · Playback excerpt</p><h3>Why does the chart differ from the current frame?</h3><p>In <strong>Follow checkpoint</strong>, the route maps and learning curves play the selected position; route concentration, baseline metrics and constituent targets summarize positions 1–N.</p><p>At checkpoint 5, compare the map with position 5, and the concentration summary with positions 1 through 5.</p></article>
 <p class="scope">The playback example describes the checkpoint view. The frame intervals above are prefixes within one run.</p>
+<nav class="method-return" aria-label="Methods for controller"><span>Methods</span><a href="index.html#mvc">MVC ↗</a></nav>
 </section>
 <div class="references"><h3>Source notes</h3><p>Dashboard analysis design · Prepared-data flow · Recorded replay panel correction · P165 native histories.</p></div>
-<div class="actions"><a class="btn" href="index.html">← Overview</a><a class="btn primary" href="web-qa.html">Web Application →</a></div>
+<div class="actions"><a class="btn" href="index.html">← Methods</a><a class="btn primary" href="web-qa.html">Web Application →</a></div>
 </div></div>
 <dialog id="viewer" aria-labelledby="figure-title"><div class="tools"><strong id="figure-title"></strong><button data-step="-1" aria-label="Zoom out">−</button><button data-step="1" aria-label="Zoom in">+</button><button id="fit">Fit</button><a id="original" target="_blank" rel="noopener">Open SVG</a><button id="close" autofocus>Close</button></div><div class="pan" tabindex="0" role="region" aria-label="Diagram, scroll to pan"><img alt="" draggable="false"></div></dialog>
 </main><footer class="footer"><div class="wrap"><strong>Piter Garcia</strong>Technical documentation &amp; strategy</div></footer></body></html>
