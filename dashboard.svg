@@ -1,0 +1,53 @@
+<svg width="350pt" height="320pt"
+ viewBox="0.00 0.00 350.00 320.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 307.08)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-12.96,12.96 -12.96,-307.08 337.16,-307.08 337.16,12.96 -12.96,12.96"/>
+<!-- CLIENT -->
+<g id="node1" class="node">
+<title>CLIENT</title>
+<path fill="#eef9f6" stroke="#117e79" d="M277.59,-294.12C277.59,-294.12 46.6,-294.12 46.6,-294.12 40.6,-294.12 34.6,-288.12 34.6,-282.12 34.6,-282.12 34.6,-252.84 34.6,-252.84 34.6,-246.84 40.6,-240.84 46.6,-240.84 46.6,-240.84 277.59,-240.84 277.59,-240.84 283.59,-240.84 289.59,-246.84 289.59,-252.84 289.59,-252.84 289.59,-282.12 289.59,-282.12 289.59,-288.12 283.59,-294.12 277.59,-294.12"/>
+<text xml:space="preserve" text-anchor="middle" x="162.1" y="-271.98" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">PreparedDatasetClient.open</text>
+<text xml:space="preserve" text-anchor="middle" x="162.1" y="-253.98" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">shared immutable prepared object</text>
+</g>
+<!-- SETTINGS -->
+<g id="node2" class="node">
+<title>SETTINGS</title>
+<path fill="#eef9f6" stroke="#117e79" d="M312.2,-213.84C312.2,-213.84 12,-213.84 12,-213.84 6,-213.84 0,-207.84 0,-201.84 0,-201.84 0,-172.56 0,-172.56 0,-166.56 6,-160.56 12,-160.56 12,-160.56 312.2,-160.56 312.2,-160.56 318.2,-160.56 324.2,-166.56 324.2,-172.56 324.2,-172.56 324.2,-201.84 324.2,-201.84 324.2,-207.84 318.2,-213.84 312.2,-213.84"/>
+<text xml:space="preserve" text-anchor="middle" x="162.1" y="-191.7" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">AnalysisSettings + DatasetQuery</text>
+<text xml:space="preserve" text-anchor="middle" x="162.1" y="-173.7" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">applied source selection and revision checks</text>
+</g>
+<!-- CLIENT&#45;&gt;SETTINGS -->
+<g id="edge1" class="edge">
+<title>CLIENT&#45;&gt;SETTINGS</title>
+<path fill="none" stroke="#117e79" d="M162.1,-240.41C162.1,-234.6 162.1,-228.36 162.1,-222.28"/>
+<polygon fill="#117e79" stroke="#117e79" points="164.55,-222.67 162.1,-215.67 159.65,-222.67 164.55,-222.67"/>
+</g>
+<!-- MODEL -->
+<g id="node3" class="node">
+<title>MODEL</title>
+<path fill="#eef9f6" stroke="#117e79" d="M298.84,-133.56C298.84,-133.56 25.36,-133.56 25.36,-133.56 19.36,-133.56 13.36,-127.56 13.36,-121.56 13.36,-121.56 13.36,-92.28 13.36,-92.28 13.36,-86.28 19.36,-80.28 25.36,-80.28 25.36,-80.28 298.84,-80.28 298.84,-80.28 304.84,-80.28 310.84,-86.28 310.84,-92.28 310.84,-92.28 310.84,-121.56 310.84,-121.56 310.84,-127.56 304.84,-133.56 298.84,-133.56"/>
+<text xml:space="preserve" text-anchor="middle" x="162.1" y="-111.42" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">Domain Model / transient AnalysisObject</text>
+<text xml:space="preserve" text-anchor="middle" x="162.1" y="-93.42" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">calculate the declared measurements</text>
+</g>
+<!-- SETTINGS&#45;&gt;MODEL -->
+<g id="edge2" class="edge">
+<title>SETTINGS&#45;&gt;MODEL</title>
+<path fill="none" stroke="#117e79" d="M162.1,-160.13C162.1,-154.32 162.1,-148.08 162.1,-142"/>
+<polygon fill="#117e79" stroke="#117e79" points="164.55,-142.39 162.1,-135.39 159.65,-142.39 164.55,-142.39"/>
+</g>
+<!-- VIEW -->
+<g id="node4" class="node">
+<title>VIEW</title>
+<path fill="#eef9f6" stroke="#117e79" d="M293.85,-53.28C293.85,-53.28 30.35,-53.28 30.35,-53.28 24.35,-53.28 18.35,-47.28 18.35,-41.28 18.35,-41.28 18.35,-12 18.35,-12 18.35,-6 24.35,0 30.35,0 30.35,0 293.85,0 293.85,0 299.85,0 305.85,-6 305.85,-12 305.85,-12 305.85,-41.28 305.85,-41.28 305.85,-47.28 299.85,-53.28 293.85,-53.28"/>
+<text xml:space="preserve" text-anchor="middle" x="162.1" y="-31.14" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">Independent AnalysisExplorer / View</text>
+<text xml:space="preserve" text-anchor="middle" x="162.1" y="-13.14" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">charts, definitions and source inspector</text>
+</g>
+<!-- MODEL&#45;&gt;VIEW -->
+<g id="edge3" class="edge">
+<title>MODEL&#45;&gt;VIEW</title>
+<path fill="none" stroke="#117e79" d="M162.1,-79.85C162.1,-74.04 162.1,-67.8 162.1,-61.72"/>
+<polygon fill="#117e79" stroke="#117e79" points="164.55,-62.11 162.1,-55.11 159.65,-62.11 164.55,-62.11"/>
+</g>
+</g>
+</svg>

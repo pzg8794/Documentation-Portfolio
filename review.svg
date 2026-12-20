@@ -1,0 +1,101 @@
+<svg width="745pt" height="830pt"
+ viewBox="0.00 0.00 745.00 830.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(28.8 801.68)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-28.8,28.8 -28.8,-801.68 716.12,-801.68 716.12,28.8 -28.8,28.8"/>
+<text xml:space="preserve" text-anchor="middle" x="343.66" y="-752.68" font-family="Helvetica,sans-Serif" font-size="18.00">CRISP&#45;DM lens for descriptive analytics | documentation / review map</text>
+<text xml:space="preserve" text-anchor="middle" x="343.66" y="-731.08" font-family="Helvetica,sans-Serif" font-size="18.00">A proposed review structure, not evidence the team adopted CRISP&#45;DM or runs ML.</text>
+<!-- business -->
+<g id="node1" class="node">
+<title>business</title>
+<path fill="#fff2cf" stroke="#416783" d="M427.97,-721.68C427.97,-721.68 232.17,-721.68 232.17,-721.68 226.17,-721.68 220.17,-715.68 220.17,-709.68 220.17,-709.68 220.17,-673.2 220.17,-673.2 220.17,-667.2 226.17,-661.2 232.17,-661.2 232.17,-661.2 427.97,-661.2 427.97,-661.2 433.97,-661.2 439.97,-667.2 439.97,-673.2 439.97,-673.2 439.97,-709.68 439.97,-709.68 439.97,-715.68 433.97,-721.68 427.97,-721.68"/>
+<text xml:space="preserve" text-anchor="middle" x="330.07" y="-702.24" font-family="Helvetica,sans-Serif" font-size="12.00">1. Business understanding</text>
+<text xml:space="preserve" text-anchor="middle" x="330.07" y="-687.84" font-family="Helvetica,sans-Serif" font-size="12.00">Decision / audience / metric meaning</text>
+<text xml:space="preserve" text-anchor="middle" x="330.07" y="-673.44" font-family="Helvetica,sans-Serif" font-size="12.00">Owner&#45;approved definitions pending</text>
+</g>
+<!-- understand -->
+<g id="node2" class="node">
+<title>understand</title>
+<path fill="#eaf3fb" stroke="#416783" d="M354.33,-595.2C354.33,-595.2 135.82,-595.2 135.82,-595.2 129.82,-595.2 123.82,-589.2 123.82,-583.2 123.82,-583.2 123.82,-546.72 123.82,-546.72 123.82,-540.72 129.82,-534.72 135.82,-534.72 135.82,-534.72 354.33,-534.72 354.33,-534.72 360.33,-534.72 366.33,-540.72 366.33,-546.72 366.33,-546.72 366.33,-583.2 366.33,-583.2 366.33,-589.2 360.33,-595.2 354.33,-595.2"/>
+<text xml:space="preserve" text-anchor="middle" x="245.07" y="-575.76" font-family="Helvetica,sans-Serif" font-size="12.00">2. Data understanding</text>
+<text xml:space="preserve" text-anchor="middle" x="245.07" y="-561.36" font-family="Helvetica,sans-Serif" font-size="12.00">Entities + provenance + dictionaries</text>
+<text xml:space="preserve" text-anchor="middle" x="245.07" y="-546.96" font-family="Helvetica,sans-Serif" font-size="12.00">Live / source / cache boundaries mapped</text>
+</g>
+<!-- business&#45;&gt;understand -->
+<g id="edge1" class="edge">
+<title>business&#45;&gt;understand</title>
+<path fill="none" stroke="#526879" d="M309.93,-660.94C298.05,-643.55 282.92,-621.39 270.26,-602.85"/>
+<polygon fill="#526879" stroke="#526879" points="272.62,-601.64 266.22,-596.93 268.28,-604.6 272.62,-601.64"/>
+<text xml:space="preserve" text-anchor="middle" x="324.04" y="-625.2" font-family="Helvetica,sans-Serif" font-size="10.00">define question</text>
+</g>
+<!-- prepare -->
+<g id="node3" class="node">
+<title>prepare</title>
+<path fill="#fff2cf" stroke="#416783" d="M353.31,-468.72C353.31,-468.72 140.83,-468.72 140.83,-468.72 134.83,-468.72 128.83,-462.72 128.83,-456.72 128.83,-456.72 128.83,-420.24 128.83,-420.24 128.83,-414.24 134.83,-408.24 140.83,-408.24 140.83,-408.24 353.31,-408.24 353.31,-408.24 359.31,-408.24 365.31,-414.24 365.31,-420.24 365.31,-420.24 365.31,-456.72 365.31,-456.72 365.31,-462.72 359.31,-468.72 353.31,-468.72"/>
+<text xml:space="preserve" text-anchor="middle" x="247.07" y="-449.28" font-family="Helvetica,sans-Serif" font-size="12.00">3. Data preparation</text>
+<text xml:space="preserve" text-anchor="middle" x="247.07" y="-434.88" font-family="Helvetica,sans-Serif" font-size="12.00">Filters / cohorts / UTC and DB timezone</text>
+<text xml:space="preserve" text-anchor="middle" x="247.07" y="-420.48" font-family="Helvetica,sans-Serif" font-size="12.00">Refresh, duplicate and failure semantics</text>
+</g>
+<!-- understand&#45;&gt;prepare -->
+<g id="edge2" class="edge">
+<title>understand&#45;&gt;prepare</title>
+<path fill="none" stroke="#526879" d="M245.55,-534.46C245.82,-517.53 246.16,-496.08 246.46,-477.86"/>
+<polygon fill="#526879" stroke="#526879" points="249.07,-478.25 246.57,-470.71 243.82,-478.17 249.07,-478.25"/>
+<text xml:space="preserve" text-anchor="middle" x="292.83" y="-498.72" font-family="Helvetica,sans-Serif" font-size="10.00">identify usable inputs</text>
+</g>
+<!-- analysis -->
+<g id="node4" class="node">
+<title>analysis</title>
+<path fill="#eaf3fb" stroke="#416783" d="M344.99,-342.24C344.99,-342.24 155.16,-342.24 155.16,-342.24 149.16,-342.24 143.16,-336.24 143.16,-330.24 143.16,-330.24 143.16,-293.76 143.16,-293.76 143.16,-287.76 149.16,-281.76 155.16,-281.76 155.16,-281.76 344.99,-281.76 344.99,-281.76 350.99,-281.76 356.99,-287.76 356.99,-293.76 356.99,-293.76 356.99,-330.24 356.99,-330.24 356.99,-336.24 350.99,-342.24 344.99,-342.24"/>
+<text xml:space="preserve" text-anchor="middle" x="250.07" y="-322.8" font-family="Helvetica,sans-Serif" font-size="12.00">4. Modeling / analysis</text>
+<text xml:space="preserve" text-anchor="middle" x="250.07" y="-308.4" font-family="Helvetica,sans-Serif" font-size="12.00">Descriptive SQL aggregates</text>
+<text xml:space="preserve" text-anchor="middle" x="250.07" y="-294" font-family="Helvetica,sans-Serif" font-size="12.00">No predictive training pipeline found</text>
+</g>
+<!-- prepare&#45;&gt;analysis -->
+<g id="edge3" class="edge">
+<title>prepare&#45;&gt;analysis</title>
+<path fill="none" stroke="#526879" d="M247.78,-407.98C248.19,-391.05 248.71,-369.6 249.15,-351.38"/>
+<polygon fill="#526879" stroke="#526879" points="251.76,-351.79 249.32,-344.23 246.51,-351.67 251.76,-351.79"/>
+<text xml:space="preserve" text-anchor="middle" x="306.47" y="-372.24" font-family="Helvetica,sans-Serif" font-size="10.00">document transformations</text>
+</g>
+<!-- evaluate -->
+<g id="node5" class="node">
+<title>evaluate</title>
+<path fill="#eeeeee" stroke="#416783" d="M352.63,-215.76C352.63,-215.76 159.52,-215.76 159.52,-215.76 153.52,-215.76 147.52,-209.76 147.52,-203.76 147.52,-203.76 147.52,-152.88 147.52,-152.88 147.52,-146.88 153.52,-140.88 159.52,-140.88 159.52,-140.88 352.63,-140.88 352.63,-140.88 358.63,-140.88 364.63,-146.88 364.63,-152.88 364.63,-152.88 364.63,-203.76 364.63,-203.76 364.63,-209.76 358.63,-215.76 352.63,-215.76"/>
+<text xml:space="preserve" text-anchor="middle" x="256.07" y="-196.32" font-family="Helvetica,sans-Serif" font-size="12.00">5. Evaluation</text>
+<text xml:space="preserve" text-anchor="middle" x="256.07" y="-181.92" font-family="Helvetica,sans-Serif" font-size="12.00">Expected&#45;result metric fixtures</text>
+<text xml:space="preserve" text-anchor="middle" x="256.07" y="-167.52" font-family="Helvetica,sans-Serif" font-size="12.00">Concurrency / error / freshness tests</text>
+<text xml:space="preserve" text-anchor="middle" x="256.07" y="-153.12" font-family="Helvetica,sans-Serif" font-size="12.00">Not performed in this review</text>
+</g>
+<!-- analysis&#45;&gt;evaluate -->
+<g id="edge4" class="edge">
+<title>analysis&#45;&gt;evaluate</title>
+<path fill="none" stroke="#526879" d="M251.42,-281.45C252.18,-264.77 253.14,-243.56 254,-224.81"/>
+<polygon fill="#526879" stroke="#526879" points="256.62,-224.95 254.34,-217.34 251.38,-224.71 256.62,-224.95"/>
+<text xml:space="preserve" text-anchor="middle" x="314.78" y="-245.76" font-family="Helvetica,sans-Serif" font-size="10.00">compare expected behavior</text>
+</g>
+<!-- deploy -->
+<g id="node6" class="node">
+<title>deploy</title>
+<path fill="#eeeeee" stroke="#416783" d="M436.98,-74.88C436.98,-74.88 233.16,-74.88 233.16,-74.88 227.16,-74.88 221.16,-68.88 221.16,-62.88 221.16,-62.88 221.16,-12 221.16,-12 221.16,-6 227.16,0 233.16,0 233.16,0 436.98,0 436.98,0 442.98,0 448.98,-6 448.98,-12 448.98,-12 448.98,-62.88 448.98,-62.88 448.98,-68.88 442.98,-74.88 436.98,-74.88"/>
+<text xml:space="preserve" text-anchor="middle" x="335.07" y="-55.44" font-family="Helvetica,sans-Serif" font-size="12.00">6. Deployment + feedback</text>
+<text xml:space="preserve" text-anchor="middle" x="335.07" y="-41.04" font-family="Helvetica,sans-Serif" font-size="12.00">Approved migration / image / schedule</text>
+<text xml:space="preserve" text-anchor="middle" x="335.07" y="-26.64" font-family="Helvetica,sans-Serif" font-size="12.00">Live behavior and monitoring receipts</text>
+
+</g>
+<!-- evaluate&#45;&gt;deploy -->
+<g id="edge5" class="edge">
+<title>evaluate&#45;&gt;deploy</title>
+<path fill="none" stroke="#526879" stroke-dasharray="5,2" d="M274.26,-140.52C280.6,-128.12 287.91,-114.29 295.01,-101.88 298.59,-95.62 302.5,-89.11 306.42,-82.74"/>
+<polygon fill="#526879" stroke="#526879" points="308.48,-84.39 310.21,-76.63 304.03,-81.62 308.48,-84.39"/>
+<text xml:space="preserve" text-anchor="middle" x="342.54" y="-104.88" font-family="Helvetica,sans-Serif" font-size="10.00">only after acceptance</text>
+</g>
+<!-- deploy&#45;&gt;business -->
+<g id="edge6" class="edge">
+<title>deploy&#45;&gt;business</title>
+<path fill="none" stroke="#526879" stroke-dasharray="5,2" d="M374.8,-75.35C381.99,-83.53 388.86,-92.56 394.07,-101.88 411.07,-132.25 415.07,-142.52 415.07,-177.32 415.07,-565.96 415.07,-565.96 415.07,-565.96 415.07,-600.17 392.91,-631.89 371.22,-654.76"/>
+<polygon fill="#526879" stroke="#526879" points="369.57,-652.69 366.2,-659.88 373.32,-656.37 369.57,-652.69"/>
+<text xml:space="preserve" text-anchor="middle" x="489.29" y="-372.24" font-family="Helvetica,sans-Serif" font-size="10.00">feedback / changed requirements</text>
+</g>
+</g>
+</svg>

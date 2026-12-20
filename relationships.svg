@@ -1,0 +1,66 @@
+<svg width="463pt" height="219pt"
+ viewBox="0.00 0.00 463.00 219.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 205.76)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-12.96,12.96 -12.96,-205.76 450.44,-205.76 450.44,12.96 -12.96,12.96"/>
+<!-- Guest -->
+<g id="node1" class="node">
+<title>Guest</title>
+<path fill="#eef9f6" stroke="#117e79" d="M252.15,-192.8C252.15,-192.8 208.77,-192.8 208.77,-192.8 202.77,-192.8 196.77,-186.8 196.77,-180.8 196.77,-180.8 196.77,-168.8 196.77,-168.8 196.77,-162.8 202.77,-156.8 208.77,-156.8 208.77,-156.8 252.15,-156.8 252.15,-156.8 258.15,-156.8 264.15,-162.8 264.15,-168.8 264.15,-168.8 264.15,-180.8 264.15,-180.8 264.15,-186.8 258.15,-192.8 252.15,-192.8"/>
+<text xml:space="preserve" text-anchor="middle" x="230.46" y="-170.3" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">Guest</text>
+</g>
+<!-- Reservation -->
+<g id="node2" class="node">
+<title>Reservation</title>
+<path fill="#eef9f6" stroke="#117e79" d="M281.16,-114.4C281.16,-114.4 197.76,-114.4 197.76,-114.4 191.76,-114.4 185.76,-108.4 185.76,-102.4 185.76,-102.4 185.76,-90.4 185.76,-90.4 185.76,-84.4 191.76,-78.4 197.76,-78.4 197.76,-78.4 281.16,-78.4 281.16,-78.4 287.16,-78.4 293.16,-84.4 293.16,-90.4 293.16,-90.4 293.16,-102.4 293.16,-102.4 293.16,-108.4 287.16,-114.4 281.16,-114.4"/>
+<text xml:space="preserve" text-anchor="middle" x="239.46" y="-91.9" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">Reservation</text>
+</g>
+<!-- Guest&#45;&gt;Reservation -->
+<g id="edge1" class="edge">
+<title>Guest&#45;&gt;Reservation</title>
+<path fill="none" stroke="#117e79" d="M229.69,-156.48C229.57,-147.98 229.8,-137.61 231.09,-128.4 231.35,-126.56 231.68,-124.68 232.06,-122.79"/>
+<polygon fill="#117e79" stroke="#117e79" points="234.42,-123.47 233.64,-116.09 229.65,-122.34 234.42,-123.47"/>
+<text xml:space="preserve" text-anchor="middle" x="278.78" y="-132" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#172c46">1 : N &#160;books stays</text>
+</g>
+<!-- PaymentTransaction -->
+<g id="node3" class="node">
+<title>PaymentTransaction</title>
+<path fill="#eef9f6" stroke="#117e79" d="M152.92,-36C152.92,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 152.92,0 152.92,0 158.92,0 164.92,-6 164.92,-12 164.92,-12 164.92,-24 164.92,-24 164.92,-30 158.92,-36 152.92,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="82.46" y="-13.5" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">PaymentTransaction</text>
+</g>
+<!-- Guest&#45;&gt;PaymentTransaction -->
+<g id="edge2" class="edge">
+<title>Guest&#45;&gt;PaymentTransaction</title>
+<path fill="none" stroke="#117e79" d="M196.43,-172.94C156.18,-169.88 90.75,-158.01 59.75,-114.4 44.9,-93.51 55.36,-64.21 66.51,-43.61"/>
+<polygon fill="#117e79" stroke="#117e79" points="68.51,-45.05 69.85,-37.75 64.25,-42.62 68.51,-45.05"/>
+<text xml:space="preserve" text-anchor="middle" x="118.11" y="-92.8" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#172c46">1 : N &#160;payment history</text>
+</g>
+<!-- DepositHold -->
+<g id="node4" class="node">
+<title>DepositHold</title>
+<path fill="#eef9f6" stroke="#117e79" d="M296,-36C296,-36 210.93,-36 210.93,-36 204.93,-36 198.93,-30 198.93,-24 198.93,-24 198.93,-12 198.93,-12 198.93,-6 204.93,0 210.93,0 210.93,0 296,0 296,0 302,0 308,-6 308,-12 308,-12 308,-24 308,-24 308,-30 302,-36 296,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="253.46" y="-13.5" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">DepositHold</text>
+</g>
+<!-- Guest&#45;&gt;DepositHold -->
+<g id="edge3" class="edge">
+<title>Guest&#45;&gt;DepositHold</title>
+<path fill="none" stroke="#117e79" d="M264.25,-172.51C285.84,-169.71 312.34,-162.2 326.46,-142.8 350.73,-109.45 349.22,-84.39 326.46,-50 323.4,-45.37 319.49,-41.43 315.08,-38.08"/>
+<polygon fill="#117e79" stroke="#117e79" points="316.74,-36.24 309.55,-34.41 314.03,-40.32 316.74,-36.24"/>
+<text xml:space="preserve" text-anchor="middle" x="390.79" y="-92.8" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#172c46">1 : N &#160;hold history</text>
+</g>
+<!-- Reservation&#45;&gt;PaymentTransaction -->
+<g id="edge4" class="edge">
+<title>Reservation&#45;&gt;PaymentTransaction</title>
+<path fill="none" stroke="#117e79" d="M185.37,-81.43C157.17,-74.03 127.94,-66.11 125.08,-64.4 115.82,-58.83 107.29,-50.69 100.33,-42.83"/>
+<polygon fill="#117e79" stroke="#117e79" points="102.24,-41.29 95.85,-37.51 98.49,-44.45 102.24,-41.29"/>
+<text xml:space="preserve" text-anchor="middle" x="179.77" y="-53.6" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#172c46">1 : N &#160;stay payments</text>
+</g>
+<!-- Reservation&#45;&gt;DepositHold -->
+<g id="edge5" class="edge">
+<title>Reservation&#45;&gt;DepositHold</title>
+<path fill="none" stroke="#117e79" d="M238.31,-77.98C238.13,-69.46 238.49,-59.1 240.42,-50 240.85,-48 241.4,-45.97 242.04,-43.95"/>
+<polygon fill="#117e79" stroke="#117e79" points="244.2,-45.17 244.31,-37.75 239.6,-43.49 244.2,-45.17"/>
+<text xml:space="preserve" text-anchor="middle" x="283.44" y="-53.6" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#172c46">1 : N &#160;stay holds</text>
+</g>
+</g>
+</svg>

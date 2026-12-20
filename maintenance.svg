@@ -1,0 +1,41 @@
+<svg width="762pt" height="97pt"
+ viewBox="0.00 0.00 762.00 97.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 84.24)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-12.96,12.96 -12.96,-84.24 748.88,-84.24 748.88,12.96 -12.96,12.96"/>
+<!-- BookableItem -->
+<g id="node1" class="node">
+<title>BookableItem</title>
+<path fill="#eef9f6" stroke="#117e79" d="M107.08,-53.64C107.08,-53.64 12,-53.64 12,-53.64 6,-53.64 0,-47.64 0,-41.64 0,-41.64 0,-29.64 0,-29.64 0,-23.64 6,-17.64 12,-17.64 12,-17.64 107.08,-17.64 107.08,-17.64 113.08,-17.64 119.08,-23.64 119.08,-29.64 119.08,-29.64 119.08,-41.64 119.08,-41.64 119.08,-47.64 113.08,-53.64 107.08,-53.64"/>
+<text xml:space="preserve" text-anchor="middle" x="59.54" y="-31.14" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">BookableItem</text>
+</g>
+<!-- MaintenanceEvent -->
+<g id="node2" class="node">
+<title>MaintenanceEvent</title>
+<path fill="#eef9f6" stroke="#117e79" d="M421.05,-71.28C421.05,-71.28 181.75,-71.28 181.75,-71.28 175.75,-71.28 169.75,-65.28 169.75,-59.28 169.75,-59.28 169.75,-12 169.75,-12 169.75,-6 175.75,0 181.75,0 181.75,0 421.05,0 421.05,0 427.05,0 433.05,-6 433.05,-12 433.05,-12 433.05,-59.28 433.05,-59.28 433.05,-65.28 427.05,-71.28 421.05,-71.28"/>
+<text xml:space="preserve" text-anchor="middle" x="301.4" y="-49.14" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">MaintenanceEvent</text>
+<text xml:space="preserve" text-anchor="middle" x="301.4" y="-31.14" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">title · cost_amount · cost_currency</text>
+<text xml:space="preserve" text-anchor="middle" x="301.4" y="-13.14" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">reported_at or started_at</text>
+</g>
+<!-- BookableItem&#45;&gt;MaintenanceEvent -->
+<g id="edge1" class="edge">
+<title>BookableItem&#45;&gt;MaintenanceEvent</title>
+<path fill="none" stroke="#117e79" d="M119.52,-35.64C132.51,-35.64 146.81,-35.64 161.49,-35.64"/>
+<polygon fill="#117e79" stroke="#117e79" points="161.16,-38.09 168.16,-35.64 161.16,-33.19 161.16,-38.09"/>
+<text xml:space="preserve" text-anchor="middle" x="144.42" y="-39.24" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#172c46">item</text>
+</g>
+<!-- MaintenancePhoto -->
+<g id="node3" class="node">
+<title>MaintenancePhoto</title>
+<path fill="#eef9f6" stroke="#117e79" d="M723.92,-53.64C723.92,-53.64 595.47,-53.64 595.47,-53.64 589.47,-53.64 583.47,-47.64 583.47,-41.64 583.47,-41.64 583.47,-29.64 583.47,-29.64 583.47,-23.64 589.47,-17.64 595.47,-17.64 595.47,-17.64 723.92,-17.64 723.92,-17.64 729.92,-17.64 735.92,-23.64 735.92,-29.64 735.92,-29.64 735.92,-41.64 735.92,-41.64 735.92,-47.64 729.92,-53.64 723.92,-53.64"/>
+<text xml:space="preserve" text-anchor="middle" x="659.69" y="-31.14" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">MaintenancePhoto</text>
+</g>
+<!-- MaintenanceEvent&#45;&gt;MaintenancePhoto -->
+<g id="edge2" class="edge">
+<title>MaintenanceEvent&#45;&gt;MaintenancePhoto</title>
+<path fill="none" stroke="#117e79" d="M433.3,-35.64C480.57,-35.64 532.62,-35.64 574.79,-35.64"/>
+<polygon fill="#117e79" stroke="#117e79" points="574.57,-38.09 581.57,-35.64 574.57,-33.19 574.57,-38.09"/>
+<text xml:space="preserve" text-anchor="middle" x="508.26" y="-39.24" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#172c46">1+ photos outside draft</text>
+</g>
+</g>
+</svg>

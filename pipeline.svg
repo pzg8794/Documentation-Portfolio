@@ -1,0 +1,80 @@
+<svg width="708pt" height="418pt"
+ viewBox="0.00 0.00 708.00 418.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 405.36)">
+<title>G</title>
+<polygon fill="white" stroke="none" points="-12.96,12.96 -12.96,-405.36 695.08,-405.36 695.08,12.96 -12.96,12.96"/>
+<!-- PIPE -->
+<g id="node1" class="node">
+<title>PIPE</title>
+<path fill="#eef9f6" stroke="#117e79" d="M457.09,-392.4C457.09,-392.4 227.77,-392.4 227.77,-392.4 221.77,-392.4 215.77,-386.4 215.77,-380.4 215.77,-380.4 215.77,-333.12 215.77,-333.12 215.77,-327.12 221.77,-321.12 227.77,-321.12 227.77,-321.12 457.09,-321.12 457.09,-321.12 463.09,-321.12 469.09,-327.12 469.09,-333.12 469.09,-333.12 469.09,-380.4 469.09,-380.4 469.09,-386.4 463.09,-392.4 457.09,-392.4"/>
+<text xml:space="preserve" text-anchor="middle" x="342.43" y="-370.26" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">Pipeline</text>
+<text xml:space="preserve" text-anchor="middle" x="342.43" y="-352.26" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">exact assigned evaluator versions</text>
+<text xml:space="preserve" text-anchor="middle" x="342.43" y="-334.26" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">one or multiple allocators</text>
+</g>
+<!-- ALLOC -->
+<g id="node2" class="node">
+<title>ALLOC</title>
+<path fill="#eef9f6" stroke="#117e79" d="M510.85,-294.12C510.85,-294.12 174.01,-294.12 174.01,-294.12 168.01,-294.12 162.01,-288.12 162.01,-282.12 162.01,-282.12 162.01,-252.84 162.01,-252.84 162.01,-246.84 168.01,-240.84 174.01,-240.84 174.01,-240.84 510.85,-240.84 510.85,-240.84 516.85,-240.84 522.85,-246.84 522.85,-252.84 522.85,-252.84 522.85,-282.12 522.85,-282.12 522.85,-288.12 516.85,-294.12 510.85,-294.12"/>
+<text xml:space="preserve" text-anchor="middle" x="342.43" y="-271.98" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">Allocator grouping</text>
+<text xml:space="preserve" text-anchor="middle" x="342.43" y="-253.98" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">Default / Dynamic / Random / ThompsonSampling</text>
+</g>
+<!-- PIPE&#45;&gt;ALLOC -->
+<g id="edge1" class="edge">
+<title>PIPE&#45;&gt;ALLOC</title>
+<path fill="none" stroke="#117e79" d="M342.43,-320.76C342.43,-314.9 342.43,-308.82 342.43,-302.97"/>
+<polygon fill="#117e79" stroke="#117e79" points="344.88,-303.13 342.43,-296.13 339.98,-303.13 344.88,-303.13"/>
+</g>
+<!-- EVAL -->
+<g id="node3" class="node">
+<title>EVAL</title>
+<path fill="#eef9f6" stroke="#117e79" d="M298.85,-213.84C298.85,-213.84 62.01,-213.84 62.01,-213.84 56.01,-213.84 50.01,-207.84 50.01,-201.84 50.01,-201.84 50.01,-172.56 50.01,-172.56 50.01,-166.56 56.01,-160.56 62.01,-160.56 62.01,-160.56 298.85,-160.56 298.85,-160.56 304.85,-160.56 310.85,-166.56 310.85,-172.56 310.85,-172.56 310.85,-201.84 310.85,-201.84 310.85,-207.84 304.85,-213.84 298.85,-213.84"/>
+<text xml:space="preserve" text-anchor="middle" x="180.43" y="-191.7" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">Saved MultiRunEvaluator</text>
+<text xml:space="preserve" text-anchor="middle" x="180.43" y="-173.7" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">exact identity and original schedule</text>
+</g>
+<!-- ALLOC&#45;&gt;EVAL -->
+<g id="edge2" class="edge">
+<title>ALLOC&#45;&gt;EVAL</title>
+<path fill="none" stroke="#117e79" d="M288.48,-240.41C273.53,-233.19 257.19,-225.29 241.85,-217.88"/>
+<polygon fill="#117e79" stroke="#117e79" points="243.14,-215.78 235.77,-214.94 241.01,-220.2 243.14,-215.78"/>
+</g>
+<!-- LOG -->
+<g id="node6" class="node">
+<title>LOG</title>
+<path fill="#eef9f6" stroke="#117e79" d="M670.12,-213.84C670.12,-213.84 340.74,-213.84 340.74,-213.84 334.74,-213.84 328.74,-207.84 328.74,-201.84 328.74,-201.84 328.74,-172.56 328.74,-172.56 328.74,-166.56 334.74,-160.56 340.74,-160.56 340.74,-160.56 670.12,-160.56 670.12,-160.56 676.12,-160.56 682.12,-166.56 682.12,-172.56 682.12,-172.56 682.12,-201.84 682.12,-201.84 682.12,-207.84 676.12,-213.84 670.12,-213.84"/>
+<text xml:space="preserve" text-anchor="middle" x="505.43" y="-191.7" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">Allocator log, when present</text>
+<text xml:space="preserve" text-anchor="middle" x="505.43" y="-173.7" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">optional — not a substitute for runner/model state</text>
+</g>
+<!-- ALLOC&#45;&gt;LOG -->
+<g id="edge5" class="edge">
+<title>ALLOC&#45;&gt;LOG</title>
+<path fill="none" stroke="#117e79" stroke-dasharray="5,2" d="M396.7,-240.41C411.75,-233.19 428.19,-225.29 443.62,-217.88"/>
+<polygon fill="#117e79" stroke="#117e79" points="444.5,-220.18 449.75,-214.94 442.37,-215.76 444.5,-220.18"/>
+</g>
+<!-- RUNNER -->
+<g id="node4" class="node">
+<title>RUNNER</title>
+<path fill="#eef9f6" stroke="#117e79" d="M348.85,-133.56C348.85,-133.56 12,-133.56 12,-133.56 6,-133.56 0,-127.56 0,-121.56 0,-121.56 0,-92.28 0,-92.28 0,-86.28 6,-80.28 12,-80.28 12,-80.28 348.85,-80.28 348.85,-80.28 354.85,-80.28 360.85,-86.28 360.85,-92.28 360.85,-92.28 360.85,-121.56 360.85,-121.56 360.85,-127.56 354.85,-133.56 348.85,-133.56"/>
+<text xml:space="preserve" text-anchor="middle" x="180.43" y="-111.42" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">Linked experiment runners</text>
+<text xml:space="preserve" text-anchor="middle" x="180.43" y="-93.42" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">compatible producer keys and original timestamps</text>
+</g>
+<!-- EVAL&#45;&gt;RUNNER -->
+<g id="edge3" class="edge">
+<title>EVAL&#45;&gt;RUNNER</title>
+<path fill="none" stroke="#117e79" d="M180.43,-160.13C180.43,-154.32 180.43,-148.08 180.43,-142"/>
+<polygon fill="#117e79" stroke="#117e79" points="182.88,-142.39 180.43,-135.39 177.98,-142.39 182.88,-142.39"/>
+</g>
+<!-- MODEL -->
+<g id="node5" class="node">
+<title>MODEL</title>
+<path fill="#eef9f6" stroke="#117e79" d="M304.26,-53.28C304.26,-53.28 56.59,-53.28 56.59,-53.28 50.59,-53.28 44.59,-47.28 44.59,-41.28 44.59,-41.28 44.59,-12 44.59,-12 44.59,-6 50.59,0 56.59,0 56.59,0 304.26,0 304.26,0 310.26,0 316.26,-6 316.26,-12 316.26,-12 316.26,-41.28 316.26,-41.28 316.26,-47.28 310.26,-53.28 304.26,-53.28"/>
+<text xml:space="preserve" text-anchor="middle" x="180.43" y="-31.14" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">Linked model state / outcomes</text>
+<text xml:space="preserve" text-anchor="middle" x="180.43" y="-13.14" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#172c46">original policy, threat and run identity</text>
+</g>
+<!-- RUNNER&#45;&gt;MODEL -->
+<g id="edge4" class="edge">
+<title>RUNNER&#45;&gt;MODEL</title>
+<path fill="none" stroke="#117e79" d="M180.43,-79.85C180.43,-74.04 180.43,-67.8 180.43,-61.72"/>
+<polygon fill="#117e79" stroke="#117e79" points="182.88,-62.11 180.43,-55.11 177.98,-62.11 182.88,-62.11"/>
+</g>
+</g>
+</svg>
