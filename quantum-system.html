@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Quantum System · Release validation — Piter Garcia</title>
+<link rel="stylesheet" href="portfolio-v1.css">
+<link rel="stylesheet" href="portfolio-navigation.css">
+<link rel="stylesheet" href="samples.css">
+</head>
+<body class="project-page portfolio-overview"><a class="skip" href="#main">Skip to content</a>
+<div class="draftbar"><div class="wrap"><span>DOCUMENTATION PORTFOLIO · PITER GARCIA</span><span>Read-only samples · No sign-in</span></div></div>
+<header class="mast"><div class="wrap"><a class="brand" href="index.html"><span class="monogram" aria-hidden="true">PG</span><span><strong>Piter Garcia</strong><small>Documentation portfolio</small></span></a>
+<nav class="nav" aria-label="Projects"><a href="index.html">Overview</a><a href="mladis-system.html">MLADIS System</a><a href="mladis-portal.html">MLADIS Portal</a><a aria-current="page" href="quantum-system.html">Quantum System</a><a href="quantum-portal.html">Quantum Portal</a><a href="web-qa.html">Web Application</a></nav></div></header>
+<main id="main">
+<section class="section" id="readme"><div class="wrap">
+<div class="section-head"><div><p class="eyebrow">03 / Quantum System · Developer README</p><h1>Check a release before publishing</h1></div><p>Check a saved release of the public exhibit before citing it. These checks inspect published artifacts; they do not rerun the simulation.</p></div>
+<div class="grid2 excerpt"><article class="card"><p class="eyebrow">My approach</p><p>I start with a failure that a row count cannot detect. The release checks then trace each policy result to a specific condition and history.</p></article><article class="card"><p class="eyebrow">Observed results</p><p>The saved release passed checks covering 7,200 outcomes, 120 filter cohorts and five matched histories.</p></article></div>
+<article class="card excerpt"><p class="eyebrow">Developer reference · Release acceptance</p><h3>When 7,200 rows are still wrong</h3>
+<p>Duplicate one policy’s row and omit another in the same condition. The total stays at 7,200. Even the condition still contains six rows. Only a check of policy identities exposes the substitution.</p>
+<pre>node tests/verify_latest.mjs</pre>
+<p><b>Expected:</b> 7,200 outcomes, 120 filter cohorts and five matched histories. The verifier checks the source digest, route balance, rendered controls and public export boundaries. This is a saved-data check, not a new experiment.</p>
+<details open><summary>Data contract · How to isolate a mismatch</summary>
+<div class="table-wrap"><table><thead><tr><th>Check</th><th>Invariant</th><th>On failure</th></tr></thead><tbody>
+<tr><td>Source</td><td>Dataset revision and schema match the release.</td><td>Compare the manifest with the loaded product before debugging a chart.</td></tr>
+<tr><td>Pairing</td><td>Group by allocator, replay, scale, threat, position and frames. Each group contains each of the six models exactly once.</td><td>Report missing and repeated model IDs with the group key. Never pair across groups.</td></tr>
+<tr><td>History</td><td>For each recorded policy, the final cumulative reward agrees with its matched outcome.</td><td>Check frame count and source identity. Do not infer a trajectory from a scalar.</td></tr>
+<tr><td>Balance</td><td>Eight equally used routes score 100%. One used route out of eight scores 12.5%. No selections gives no value.</td><td>Keep unused routes in the denominator. Distinguish an empty history from a concentrated one.</td></tr></tbody></table></div></details></article>
+<figure class="proof"><a href="pipeline.svg" target="_blank" rel="noopener"><img src="pipeline.svg" alt="Experiment hierarchy: Follow the evaluator to the runner and model. An allocator log alone cannot establish which outcomes belong to a run."></a><figcaption><p class="eyebrow">Pipeline hierarchy excerpt</p><h3>Experiment hierarchy</h3><p>Follow the evaluator to the runner and model. An allocator log alone cannot establish which outcomes belong to a run.</p><a href="pipeline.svg" target="_blank" rel="noopener">Open full diagram ↗</a></figcaption></figure>
+<article class="card excerpt"><p class="eyebrow">Release documentation · Source inventory excerpt</p><h3>Which export should I check?</h3><dl><dt><strong>Routing P165</strong> · <code>data/latest-findings.json</code>, <code>data/latest-outcomes.csv</code></dt><dd>7,200 outcomes, six policies including Oracle, 1,200 matched condition cells; five saved 10,000-frame policy trajectories in one matched Adaptive case</dd><dt><strong>Historical routing comparisons</strong> · <code>data/comparison-catalog.json</code></dt><dd>14 captured profiles and 36,885 scientific rows; different workloads, retained separately</dd></dl></article>
+<div class="grid2"><article class="card"><p class="eyebrow">Developer README</p><h3>Run the repository checks</h3><p>Start with Git, Python 3 and Node.js. From the root of a clean local checkout, run each command in order. Stop at the first failed check.</p><pre>git rev-parse HEAD
+python3 tests/verify_research.py
+python3 tests/verify_poster.py
+node tests/verify_mediation.mjs</pre><p>Save the commit hash with the check results. Preview the site with <code>python3 -m http.server 8000 --bind 127.0.0.1</code> and open <code>http://127.0.0.1:8000/#evidence</code>. Stop the server with Ctrl+C.</p></article>
+<article class="card"><p class="eyebrow">Strategy</p><h3>Define what a passing check proves</h3><p>I separate the research export, poster and mediation checks because a valid dataset can still be misrepresented in another artifact. A check applies to the revision you ran, not a newer live deployment.</p><h4>If a comparison is incomplete</h4><p>Match both observations on their experimental conditions. If either member is absent, mark the pair unavailable and report the number excluded. Substituting zero would create a measured difference where none was observed.</p><p><b>Issue report:</b> include the commit, failing command, first failed assertion and affected artifact. Keep the original export intact.</p></article></div>
+<div class="actions"><a class="btn" href="index.html">← Overview</a><a class="btn" href="#main" onclick="window.print();return false">Print this sample</a><a class="btn primary" href="quantum-portal.html">Quantum Portal →</a></div></div></section>
+</main><footer class="footer"><div class="wrap"><strong>Piter Garcia</strong>Technical documentation &amp; strategy</div></footer></body></html>

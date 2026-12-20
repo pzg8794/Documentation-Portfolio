@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>MLADIS System · Maintenance and recovery — Piter Garcia</title>
+<link rel="stylesheet" href="portfolio-v1.css">
+<link rel="stylesheet" href="portfolio-navigation.css">
+<link rel="stylesheet" href="samples.css">
+</head>
+<body class="project-page portfolio-overview"><a class="skip" href="#main">Skip to content</a>
+<div class="draftbar"><div class="wrap"><span>DOCUMENTATION PORTFOLIO · PITER GARCIA</span><span>Read-only samples · No sign-in</span></div></div>
+<header class="mast"><div class="wrap"><a class="brand" href="index.html"><span class="monogram" aria-hidden="true">PG</span><span><strong>Piter Garcia</strong><small>Documentation portfolio</small></span></a>
+<nav class="nav" aria-label="Projects"><a href="index.html">Overview</a><a aria-current="page" href="mladis-system.html">MLADIS System</a><a href="mladis-portal.html">MLADIS Portal</a><a href="quantum-system.html">Quantum System</a><a href="quantum-portal.html">Quantum Portal</a><a href="web-qa.html">Web Application</a></nav></div></header>
+<main id="main">
+<section class="section" id="maintenance"><div class="wrap">
+<div class="section-head"><div><p class="eyebrow">01 / MLADIS System · Operations SOP</p><h1>Close a maintenance order without losing its history</h1></div><p>Use one order for a feature and separate jobs for the work it requires. This example uses fictional tasks and amounts.</p></div>
+<div class="grid2 excerpt"><article class="card"><p class="eyebrow">My approach</p><p>I separate the work performed from the evidence that proves it. A payment update can change the current record without rewriting the repair history.</p></article><article class="card"><p class="eyebrow">Observed results</p><p>61 isolated checks passed across maintenance and related workspaces. Release transitions used isolated transport; these tests did not establish production recovery.</p></article></div>
+<article class="card excerpt"><p class="eyebrow">Operator reference · Evidence and revision control</p><h3>Can I close this order?</h3>
+<p>A repair is finished, but the receipt arrives tomorrow. Complete the work record now if it has a description and photo. Leave the payment status unchanged until the required reference is available.</p>
+<div class="table-wrap"><table><thead><tr><th>Transition</th><th>Required evidence</th><th>What to verify</th></tr></thead><tbody>
+<tr><td>Draft → Logged</td><td>At least one photo. JPEG, PNG or WebP; 10 MB per file, up to 10 per save.</td><td>Reopen the order and inspect the attachment. If evidence is missing, keep the draft.</td></tr>
+<tr><td>First completion</td><td>Description and photo</td><td>Confirm the first archived release, <code>v001</code>. A saved form alone does not confirm publication.</td></tr>
+<tr><td>Record payment</td><td>Receipt or invoice reference for paid or reimbursed work</td><td>Check the updated record. A billing edit must not move the original release.</td></tr>
+<tr><td>Reopen → Complete again</td><td>Evidence for the new completion</td><td>Expect <code>v002</code> and retain <code>v001</code>. Archiving alone creates no completion.</td></tr></tbody></table></div>
+<details><summary>Recovery procedure · A release is missing or fails verification</summary><ol><li>Keep the pending record and media. Check the failure report, access and order identity before retrying. Do not create a second order.</li><li>Open the version index. Compare the snapshot’s byte length and SHA-256 digest with the index, then verify each photo against its own digest.</li><li>Stop on any mismatch. Report the order, version and failed check without attaching private media. Never restore an older snapshot over the current record to make a check pass.</li></ol></details></article>
+<figure class="proof"><a href="maintenance.svg" target="_blank" rel="noopener"><img src="maintenance.svg" alt="Maintenance data model: A maintenance event belongs to an item. Once the event leaves draft, it needs at least one photo."></a><figcaption><p class="eyebrow">Schema excerpt from the maintenance design</p><h3>Maintenance data model</h3><p>A maintenance event belongs to an item. Once the event leaves draft, it needs at least one photo.</p><a href="maintenance.svg" target="_blank" rel="noopener">Open full diagram ↗</a></figcaption></figure>
+<div class="grid2"><article class="card"><p class="eyebrow">Operations SOP</p><h3>From intake to closeout</h3><ol><li>Search for an existing order for the affected feature before opening another. Record the symptom, owner and acceptance test.</li><li>For a faulty export, create separate jobs to reproduce the missing rows, correct the export and check the saved file against the filtered list.</li><li>Record the original labor estimate. If scope changes, append a revision with the reason and the revised estimate. Preserve the earlier entry.</li><li>Reopen the file. Check row identifiers as well as totals. Link the verification note to the job and review unresolved work before closing the order.</li></ol></article>
+<article class="card"><p class="eyebrow">Strategy</p><h3>Keep estimates out of the expense total</h3><p>A revised forecast changes the plan. It does not establish what someone paid. I separate time estimates from expenses so a reviewer can reconstruct both.</p><div class="table-wrap"><table><thead><tr><th>Entry</th><th>Record</th></tr></thead><tbody><tr><td>Initial estimate</td><td>2 hours for repair and testing</td></tr><tr><td>Revision</td><td>3 hours total after adding a filter check</td></tr><tr><td>Expense</td><td>$12 for a test service, backed by a receipt</td></tr></tbody></table></div><p><b>Audit check:</b> the current estimate is three hours, not five. The documented expense is $12. Actual labor remains unknown until recorded.</p></article></div>
+<div class="actions"><a class="btn" href="index.html">← Overview</a><a class="btn" href="#main" onclick="window.print();return false">Print this sample</a><a class="btn primary" href="mladis-portal.html">MLADIS Portal →</a></div></div></section>
+</main><footer class="footer"><div class="wrap"><strong>Piter Garcia</strong>Technical documentation &amp; strategy</div></footer></body></html>

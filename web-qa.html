@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Web Application · Keyboard recovery and accessibility — Piter Garcia</title>
+<link rel="stylesheet" href="portfolio-v1.css">
+<link rel="stylesheet" href="portfolio-navigation.css">
+<link rel="stylesheet" href="samples.css">
+</head>
+<body class="project-page portfolio-overview"><a class="skip" href="#main">Skip to content</a>
+<div class="draftbar"><div class="wrap"><span>DOCUMENTATION PORTFOLIO · PITER GARCIA</span><span>Read-only samples · No sign-in</span></div></div>
+<header class="mast"><div class="wrap"><a class="brand" href="index.html"><span class="monogram" aria-hidden="true">PG</span><span><strong>Piter Garcia</strong><small>Documentation portfolio</small></span></a>
+<nav class="nav" aria-label="Projects"><a href="index.html">Overview</a><a href="mladis-system.html">MLADIS System</a><a href="mladis-portal.html">MLADIS Portal</a><a href="quantum-system.html">Quantum System</a><a href="quantum-portal.html">Quantum Portal</a><a aria-current="page" href="web-qa.html">Web Application</a></nav></div></header>
+<main id="main">
+<section class="section" id="qa"><div class="wrap">
+<div class="section-head"><div><p class="eyebrow">05 / Web application · QA runbook</p><h1>Diagnose a missing results page</h1></div><p>A blank list can mean the search returned no matches, the server failed, or the interface displayed the wrong response. Test each state separately.</p></div>
+<div class="grid2 excerpt"><article class="card"><p class="eyebrow">My approach</p><p>I test what the reader can use after an error. The disappearance of a warning is not evidence that the requested records returned.</p></article><article class="card"><p class="eyebrow">Observed results</p><p>Both builds passed eight recovery and state checks. Contrast findings remained in every state.</p></article></div>
+<article class="card excerpt"><p class="eyebrow">Anonymized test report · Keyboard recovery</p><h3>The error disappeared. Did the data come back?</h3>
+<p>The original test started an accessibility scan as soon as the error alert disappeared. That condition was also true while the table was loading. A scan could finish without ever examining the recovered rows.</p>
+<div class="steps"><div><strong>01</strong>Return an error</div><div><strong>02</strong>Retry by keyboard</div><div><strong>03</strong>Wait for the expected row</div><div><strong>04</strong>Scan the recovered view</div></div>
+<p><b>Acceptance rule:</b> restore a valid synthetic response before activating Retry. Wait for the known fixture row, not a timeout. If the row never appears, record a recovery failure and do not label a loading-state scan as recovered.</p>
+<details open><summary>Read the test report · Two lists, four states</summary>
+<p>Automated contrast findings by affected node, baseline → draft. Both builds passed all eight state and recovery checks.</p>
+<div class="table-wrap"><table><thead><tr><th>View</th><th>Empty</th><th>Populated</th><th>Error</th><th>Recovered</th></tr></thead><tbody><tr><td>List A</td><td>17 → 10</td><td>17 → 11</td><td>18 → 10</td><td>17 → 11</td></tr><tr><td>List B</td><td>21 → 17</td><td>22 → 18</td><td>16 → 10</td><td>22 → 18</td></tr></tbody></table></div>
+<p><b>Decision:</b> keep the corrected wait. Contrast findings fell in every state, but each scan still reported a landmark issue. Keep accessibility review open. These local synthetic checks did not test screen-reader announcements or production permissions.</p></details></article>
+<figure class="proof"><a href="review.svg" target="_blank" rel="noopener"><img src="review.svg" alt="CRISP-DM review map: Before diagnosing an empty result, check how the team defines the metric, filters the records and tests for failure."></a><figcaption><p class="eyebrow">Anonymized review proposal, not a deployment record</p><h3>CRISP-DM review map</h3><p>Before diagnosing an empty result, check how the team defines the metric, filters the records and tests for failure.</p><a href="review.svg" target="_blank" rel="noopener">Open full diagram ↗</a></figcaption></figure>
+<div class="grid2"><article class="card"><p class="eyebrow">QA runbook</p><h3>Reproduce with synthetic data</h3><ol><li>Use a read-only test environment preloaded with six distinct labels, A–F, sorted alphabetically in groups of three. Expect A–C on page one and D–F on page two.</li><li>Tab to <b>Next</b> and press Enter. Compare the requested page, the returned labels and the visible rows. Check that keyboard focus remains visible.</li><li>Repeat with a simulated error on the second request. Restore the successful response and retry without changing the filter.</li></ol><p><b>Pass:</b> the error is distinguishable from an empty search. Retry shows D–F exactly once. Returning to page one restores A–C.</p></article>
+<article class="card"><p class="eyebrow">Strategy</p><h3>Separate retrieval from rendering</h3><p>I use a known sequence so a tester can detect duplicates and omissions even when the row count looks right.</p><div class="table-wrap"><table><thead><tr><th>Observation</th><th>Next check</th></tr></thead><tbody><tr><td>No second request</td><td>Compare keyboard and pointer activation.</td></tr><tr><td>Correct response, stale rows</td><td>Inspect how the view applies the response.</td></tr><tr><td>Failed request, “No results”</td><td>Check whether the error handler clears the list.</td></tr></tbody></table></div><p><b>Handoff:</b> record the build, input method, response status and expected versus observed labels. Omit account details and raw request headers.</p></article></div>
+<div class="actions"><a class="btn" href="index.html">← Overview</a><a class="btn" href="#main" onclick="window.print();return false">Print this sample</a><a class="btn primary" href="#main">Back to top →</a></div></div></section>
+</main><footer class="footer"><div class="wrap"><strong>Piter Garcia</strong>Technical documentation &amp; strategy</div></footer></body></html>
