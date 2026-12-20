@@ -1,0 +1,73 @@
+<svg width="518pt" height="308pt"
+ viewBox="0.00 0.00 518.00 308.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(8.64 299.32)">
+<title>architecture</title>
+<g id="edge1" class="edge">
+<title>a&#45;&gt;e</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M99,-253.47C126.79,-242.91 162.13,-229.48 191.2,-218.44"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="191.79,-220.64 197.06,-216.21 190.18,-216.39 191.79,-220.64"/>
+</g>
+<g id="edge2" class="edge">
+<title>b&#45;&gt;e</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M192.22,-253.47C201.48,-243.86 213.04,-231.86 223.06,-221.45"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="224.58,-223.16 227.45,-216.9 221.3,-220 224.58,-223.16"/>
+</g>
+<g id="edge3" class="edge">
+<title>c&#45;&gt;e</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M299.85,-253.47C290.58,-243.86 279.03,-231.86 269.01,-221.45"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="270.77,-220 264.62,-216.9 267.49,-223.16 270.77,-220"/>
+</g>
+<g id="edge4" class="edge">
+<title>d&#45;&gt;e</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M414.62,-256.22C383.09,-245.26 340.04,-230.29 305.34,-218.22"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="306.29,-216.14 299.4,-216.16 304.79,-220.44 306.29,-216.14"/>
+</g>
+<g id="edge5" class="edge">
+<title>e&#45;&gt;f</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M246.03,-177.97C246.03,-165.54 246.03,-148.67 246.03,-134.67"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="248.31,-134.77 246.03,-128.27 243.76,-134.77 248.31,-134.77"/>
+<text xml:space="preserve" text-anchor="middle" x="306.74" y="-148.44" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">10 positions per cohort</text>
+</g>
+<g id="edge6" class="edge">
+<title>f&#45;&gt;g</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M246.03,-88.85C246.03,-76.42 246.03,-59.55 246.03,-45.55"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="248.31,-45.65 246.03,-39.15 243.76,-45.65 248.31,-45.65"/>
+<text xml:space="preserve" text-anchor="middle" x="331.58" y="-59.32" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">5 policies + Oracle per condition</text>
+</g>
+<g id="node1" class="node">
+<title>a</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M92.07,-290.68C92.07,-290.68 12,-290.68 12,-290.68 6,-290.68 0,-284.68 0,-278.68 0,-278.68 0,-265.96 0,-265.96 0,-259.96 6,-253.96 12,-253.96 12,-253.96 92.07,-253.96 92.07,-253.96 98.07,-253.96 104.07,-259.96 104.07,-265.96 104.07,-265.96 104.07,-278.68 104.07,-278.68 104.07,-284.68 98.07,-290.68 92.07,-290.68"/>
+<text xml:space="preserve" text-anchor="middle" x="52.03" y="-267.82" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">4 allocators</text>
+</g>
+<g id="node2" class="node">
+<title>b</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M207.15,-290.68C207.15,-290.68 142.92,-290.68 142.92,-290.68 136.92,-290.68 130.92,-284.68 130.92,-278.68 130.92,-278.68 130.92,-265.96 130.92,-265.96 130.92,-259.96 136.92,-253.96 142.92,-253.96 142.92,-253.96 207.15,-253.96 207.15,-253.96 213.15,-253.96 219.15,-259.96 219.15,-265.96 219.15,-265.96 219.15,-278.68 219.15,-278.68 219.15,-284.68 213.15,-290.68 207.15,-290.68"/>
+<text xml:space="preserve" text-anchor="middle" x="175.03" y="-267.82" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">2 replays</text>
+</g>
+<g id="node3" class="node">
+<title>c</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M375.82,-290.68C375.82,-290.68 258.24,-290.68 258.24,-290.68 252.24,-290.68 246.24,-284.68 246.24,-278.68 246.24,-278.68 246.24,-265.96 246.24,-265.96 246.24,-259.96 252.24,-253.96 258.24,-253.96 258.24,-253.96 375.82,-253.96 375.82,-253.96 381.82,-253.96 387.82,-259.96 387.82,-265.96 387.82,-265.96 387.82,-278.68 387.82,-278.68 387.82,-284.68 381.82,-290.68 375.82,-290.68"/>
+<text xml:space="preserve" text-anchor="middle" x="317.03" y="-267.82" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">3 capacity scales</text>
+</g>
+<g id="node4" class="node">
+<title>d</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M488.9,-290.68C488.9,-290.68 427.17,-290.68 427.17,-290.68 421.17,-290.68 415.17,-284.68 415.17,-278.68 415.17,-278.68 415.17,-265.96 415.17,-265.96 415.17,-259.96 421.17,-253.96 427.17,-253.96 427.17,-253.96 488.9,-253.96 488.9,-253.96 494.9,-253.96 500.9,-259.96 500.9,-265.96 500.9,-265.96 500.9,-278.68 500.9,-278.68 500.9,-284.68 494.9,-290.68 488.9,-290.68"/>
+<text xml:space="preserve" text-anchor="middle" x="458.03" y="-267.82" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">5 threats</text>
+</g>
+<g id="node5" class="node">
+<title>e</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M286.91,-214.96C286.91,-214.96 205.16,-214.96 205.16,-214.96 199.16,-214.96 193.16,-208.96 193.16,-202.96 193.16,-202.96 193.16,-190.24 193.16,-190.24 193.16,-184.24 199.16,-178.24 205.16,-178.24 205.16,-178.24 286.91,-178.24 286.91,-178.24 292.91,-178.24 298.91,-184.24 298.91,-190.24 298.91,-190.24 298.91,-202.96 298.91,-202.96 298.91,-208.96 292.91,-214.96 286.91,-214.96"/>
+<text xml:space="preserve" text-anchor="middle" x="246.03" y="-192.1" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">120 cohorts</text>
+</g>
+<g id="node6" class="node">
+<title>f</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M302.34,-125.84C302.34,-125.84 189.73,-125.84 189.73,-125.84 183.73,-125.84 177.73,-119.84 177.73,-113.84 177.73,-113.84 177.73,-101.12 177.73,-101.12 177.73,-95.12 183.73,-89.12 189.73,-89.12 189.73,-89.12 302.34,-89.12 302.34,-89.12 308.34,-89.12 314.34,-95.12 314.34,-101.12 314.34,-101.12 314.34,-113.84 314.34,-113.84 314.34,-119.84 308.34,-125.84 302.34,-125.84"/>
+<text xml:space="preserve" text-anchor="middle" x="246.03" y="-102.98" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">1,200 conditions</text>
+</g>
+<g id="node7" class="node">
+<title>g</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M301.08,-36.72C301.08,-36.72 190.99,-36.72 190.99,-36.72 184.99,-36.72 178.99,-30.72 178.99,-24.72 178.99,-24.72 178.99,-12 178.99,-12 178.99,-6 184.99,0 190.99,0 190.99,0 301.08,0 301.08,0 307.08,0 313.08,-6 313.08,-12 313.08,-12 313.08,-24.72 313.08,-24.72 313.08,-30.72 307.08,-36.72 301.08,-36.72"/>
+<text xml:space="preserve" text-anchor="middle" x="246.03" y="-13.86" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">7,200 outcomes</text>
+</g>
+</g>
+</svg>

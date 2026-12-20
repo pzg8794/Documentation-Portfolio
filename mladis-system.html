@@ -4,19 +4,253 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:,">
-<title>MLADIS System · Maintenance and recovery — Piter Garcia</title>
+<title>MLADIS platform architecture — Piter Garcia</title>
 <link rel="stylesheet" href="portfolio-v1.css">
 <link rel="stylesheet" href="portfolio-navigation.css">
 <link rel="stylesheet" href="samples.css">
+<script src="reader.js" defer></script>
 </head>
 <body class="project-page portfolio-overview"><a class="skip" href="#main">Skip to content</a>
 <div class="draftbar"><div class="wrap"><span>DOCUMENTATION PORTFOLIO · PITER GARCIA</span><span>Read-only samples · No sign-in</span></div></div>
 <header class="mast"><div class="wrap"><a class="brand" href="index.html"><span class="monogram" aria-hidden="true">PG</span><span><strong>Piter Garcia</strong><small>Documentation portfolio</small></span></a>
 <nav class="nav" aria-label="Projects"><a href="index.html">Overview</a><a aria-current="page" href="mladis-system.html">MLADIS System</a><a href="mladis-portal.html">MLADIS Portal</a><a href="quantum-system.html">Quantum System</a><a href="quantum-portal.html">Quantum Portal</a><a href="web-qa.html">Web Application</a></nav></div></header>
-<main id="main">
-<section class="section" id="maintenance"><div class="wrap">
-<div class="section-head"><div><p class="eyebrow">01 / MLADIS System · Operations SOP</p><h1>Close a maintenance order without losing its history</h1></div><p>Use one order for a feature and separate jobs for the work it requires. This example uses fictional tasks and amounts.</p></div>
-<div class="grid2 excerpt"><article class="card"><p class="eyebrow">My approach</p><p>I separate the work performed from the evidence that proves it. A payment update can change the current record without rewriting the repair history.</p></article><article class="card"><p class="eyebrow">Observed results</p><p>61 isolated checks passed across maintenance and related workspaces. Release transitions used isolated transport; these tests did not establish production recovery.</p></article></div>
+<main id="main" class="wrap manual">
+<header class="intro"><div><p class="eyebrow">01 / MLADIS System</p><h1>MLADIS platform architecture</h1></div><p>A reservation is one expression of a larger system. Follow a booking into the financial records it generates, the evidence it leaves behind, and the decisions an agent can help explain.</p></header>
+<div class="atlas domains" id="map">
+<div class="map-head"><h2>System map</h2><p>Select a component to explore it</p></div>
+<svg class="map" role="group" aria-label="MLADIS System diagram" width="513pt" height="318pt"
+ viewBox="0.00 0.00 513.00 318.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g class="graph" transform="scale(1 1) rotate(0) translate(8.64 309.52)">
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M281.43,-169.2C290.79,-159.52 301.83,-148.1 311.76,-137.84"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="313.26,-139.56 316.14,-133.3 309.99,-136.39 313.26,-139.56"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M237.43,-169.2C227.96,-159.52 216.78,-148.1 206.72,-137.84"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="208.45,-136.35 202.28,-133.3 205.2,-139.53 208.45,-136.35"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M317.43,-84.48C307.96,-74.8 296.78,-63.38 286.72,-53.12"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="288.45,-51.63 282.28,-48.58 285.2,-54.81 288.45,-51.63"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M200.43,-84.48C209.79,-74.8 220.83,-63.38 230.76,-53.12"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="232.26,-54.84 235.14,-48.58 228.99,-51.67 232.26,-54.84"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M408.61,-253.59C394.47,-223.99 369.81,-172.39 354.11,-139.52"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="356.19,-138.59 351.33,-133.71 352.08,-140.55 356.19,-138.59"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M248.67,-253.92C250.29,-244.96 252.18,-234.52 253.93,-224.88"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="256.16,-225.33 255.08,-218.53 251.69,-224.52 256.16,-225.33"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M197.11,-253.7C175.58,-243.34 149.99,-231.03 127.62,-220.28"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="128.71,-218.28 121.87,-217.51 126.74,-222.38 128.71,-218.28"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M124.16,-253.7C147.77,-243.25 175.88,-230.82 200.35,-220"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="201.06,-222.17 206.09,-217.46 199.22,-218.01 201.06,-222.17"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M72.57,-253.92C72.57,-244.96 72.57,-234.52 72.57,-224.88"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="74.84,-225.06 72.57,-218.56 70.29,-225.06 74.84,-225.06"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M101.81,-168.98C114.56,-159.03 129.61,-147.28 143,-136.84"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="144.2,-138.78 147.93,-132.99 141.4,-135.2 144.2,-138.78"/>
+</g>
+<g class="node">
+<g><a href="#booking" aria-label="Open Booking">
+<path fill="#17344e" stroke="#17344e" stroke-width="1.2" d="M338.19,-216.16C338.19,-216.16 180.94,-216.16 180.94,-216.16 174.94,-216.16 168.94,-210.16 168.94,-204.16 168.94,-204.16 168.94,-181.44 168.94,-181.44 168.94,-175.44 174.94,-169.44 180.94,-169.44 180.94,-169.44 338.19,-169.44 338.19,-169.44 344.19,-169.44 350.19,-175.44 350.19,-181.44 350.19,-181.44 350.19,-204.16 350.19,-204.16 350.19,-210.16 344.19,-216.16 338.19,-216.16"/>
+<text xml:space="preserve" text-anchor="start" x="229.57" y="-194.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="white">Booking</text>
+<text xml:space="preserve" text-anchor="start" x="182.62" y="-181.1" font-family="Helvetica,sans-Serif" font-size="13.00" fill="white">Inventory · stays · service</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#finance" aria-label="Open Finance">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M409.16,-131.44C409.16,-131.44 269.97,-131.44 269.97,-131.44 263.97,-131.44 257.97,-125.44 257.97,-119.44 257.97,-119.44 257.97,-96.72 257.97,-96.72 257.97,-90.72 263.97,-84.72 269.97,-84.72 269.97,-84.72 409.16,-84.72 409.16,-84.72 415.16,-84.72 421.16,-90.72 421.16,-96.72 421.16,-96.72 421.16,-119.44 421.16,-119.44 421.16,-125.44 415.16,-131.44 409.16,-131.44"/>
+<text xml:space="preserve" text-anchor="start" x="311.23" y="-109.58" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Finance</text>
+<text xml:space="preserve" text-anchor="start" x="271.65" y="-96.38" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Transactions · invoices</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#pyramid" aria-label="Open Pyramid">
+<path fill="#edf3fa" stroke="#7997b7" stroke-width="1.2" d="M317.33,-46.72C317.33,-46.72 199.81,-46.72 199.81,-46.72 193.81,-46.72 187.81,-40.72 187.81,-34.72 187.81,-34.72 187.81,-12 187.81,-12 187.81,-6 193.81,0 199.81,0 199.81,0 317.33,0 317.33,0 323.33,0 329.33,-6 329.33,-12 329.33,-12 329.33,-34.72 329.33,-34.72 329.33,-40.72 323.33,-46.72 317.33,-46.72"/>
+<text xml:space="preserve" text-anchor="start" x="228.97" y="-24.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Pyramid</text>
+<text xml:space="preserve" text-anchor="start" x="201.49" y="-11.66" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Evidence · retrieval</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#fairagent" aria-label="Open FairAgent">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M218.9,-131.44C218.9,-131.44 138.23,-131.44 138.23,-131.44 132.23,-131.44 126.23,-125.44 126.23,-119.44 126.23,-119.44 126.23,-96.72 126.23,-96.72 126.23,-90.72 132.23,-84.72 138.23,-84.72 138.23,-84.72 218.9,-84.72 218.9,-84.72 224.9,-84.72 230.9,-90.72 230.9,-96.72 230.9,-96.72 230.9,-119.44 230.9,-119.44 230.9,-125.44 224.9,-131.44 218.9,-131.44"/>
+<text xml:space="preserve" text-anchor="start" x="143.56" y="-109.58" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">FairAgent</text>
+<text xml:space="preserve" text-anchor="start" x="139.91" y="-96.38" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Policy · audit</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#research" aria-label="Open Research">
+<path fill="#edf3fa" stroke="#7997b7" stroke-width="1.2" d="M483.74,-300.88C483.74,-300.88 355.39,-300.88 355.39,-300.88 349.39,-300.88 343.39,-294.88 343.39,-288.88 343.39,-288.88 343.39,-266.16 343.39,-266.16 343.39,-260.16 349.39,-254.16 355.39,-254.16 355.39,-254.16 483.74,-254.16 483.74,-254.16 489.74,-254.16 495.74,-260.16 495.74,-266.16 495.74,-266.16 495.74,-288.88 495.74,-288.88 495.74,-294.88 489.74,-300.88 483.74,-300.88"/>
+<text xml:space="preserve" text-anchor="start" x="385.8" y="-279.02" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Research</text>
+<text xml:space="preserve" text-anchor="start" x="357.07" y="-265.82" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Experiments · results</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#education" aria-label="Open Education">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M304.79,-300.88C304.79,-300.88 184.35,-300.88 184.35,-300.88 178.35,-300.88 172.35,-294.88 172.35,-288.88 172.35,-288.88 172.35,-266.16 172.35,-266.16 172.35,-260.16 178.35,-254.16 184.35,-254.16 184.35,-254.16 304.79,-254.16 304.79,-254.16 310.79,-254.16 316.79,-260.16 316.79,-266.16 316.79,-266.16 316.79,-288.88 316.79,-288.88 316.79,-294.88 310.79,-300.88 304.79,-300.88"/>
+<text xml:space="preserve" text-anchor="start" x="208.32" y="-279.02" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Education</text>
+<text xml:space="preserve" text-anchor="start" x="186.03" y="-265.82" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Learning · evidence</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#fitness" aria-label="Open Fitness">
+<path fill="#edf3fa" stroke="#7997b7" stroke-width="1.2" d="M133.13,-300.88C133.13,-300.88 12,-300.88 12,-300.88 6,-300.88 0,-294.88 0,-288.88 0,-288.88 0,-266.16 0,-266.16 0,-260.16 6,-254.16 12,-254.16 12,-254.16 133.13,-254.16 133.13,-254.16 139.13,-254.16 145.13,-260.16 145.13,-266.16 145.13,-266.16 145.13,-288.88 145.13,-288.88 145.13,-294.88 139.13,-300.88 133.13,-300.88"/>
+<text xml:space="preserve" text-anchor="start" x="46.31" y="-279.02" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Fitness</text>
+<text xml:space="preserve" text-anchor="start" x="13.68" y="-265.82" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Sessions · progress</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#portfolio" aria-label="Open Portfolio">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M130.24,-216.16C130.24,-216.16 14.9,-216.16 14.9,-216.16 8.9,-216.16 2.9,-210.16 2.9,-204.16 2.9,-204.16 2.9,-181.44 2.9,-181.44 2.9,-175.44 8.9,-169.44 14.9,-169.44 14.9,-169.44 130.24,-169.44 130.24,-169.44 136.24,-169.44 142.24,-175.44 142.24,-181.44 142.24,-181.44 142.24,-204.16 142.24,-204.16 142.24,-210.16 136.24,-216.16 130.24,-216.16"/>
+<text xml:space="preserve" text-anchor="start" x="41.74" y="-194.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Portfolio</text>
+<text xml:space="preserve" text-anchor="start" x="16.58" y="-181.1" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Artifacts · narrative</text>
+</a>
+</g>
+</g>
+</g>
+</svg>
+
+<svg class="phone" role="group" aria-label="MLADIS System diagram" width="348pt" height="278pt"
+ viewBox="0.00 0.00 348.00 278.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g class="graph" transform="scale(1 1) rotate(0) translate(8.64 269.52)">
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M74.61,-149.2C69.25,-140.13 62.62,-128.92 56.75,-118.99"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="58.86,-118.09 53.6,-113.66 54.95,-120.41 58.86,-118.09"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M61.14,-74.48C71.47,-64.97 84.35,-53.11 95.52,-42.83"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="96.89,-44.66 100.13,-38.59 93.81,-41.32 96.89,-44.66"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M149.06,-74.48C144.5,-65.5 138.86,-54.42 133.84,-44.56"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="135.99,-43.75 131.01,-38.99 131.93,-45.82 135.99,-43.75"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M85.02,-223.92C85.02,-215.2 85.02,-204.51 85.02,-194.87"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="87.3,-195.14 85.02,-188.64 82.75,-195.14 87.3,-195.14"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M282.02,-223.92C282.02,-215.2 282.02,-204.51 282.02,-194.87"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="284.3,-195.14 282.02,-188.64 279.75,-195.14 284.3,-195.14"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M282.02,-149.02C282.02,-123.22 282.02,-75.27 282.02,-45.46"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="284.3,-45.6 282.02,-39.1 279.75,-45.6 284.3,-45.6"/>
+</g>
+<g class="node">
+<g><a href="#booking" aria-label="Open Booking">
+<path fill="#17344e" stroke="#17344e" stroke-width="1.2" d="M116.7,-186.16C116.7,-186.16 53.34,-186.16 53.34,-186.16 47.34,-186.16 41.34,-180.16 41.34,-174.16 41.34,-174.16 41.34,-161.44 41.34,-161.44 41.34,-155.44 47.34,-149.44 53.34,-149.44 53.34,-149.44 116.7,-149.44 116.7,-149.44 122.7,-149.44 128.7,-155.44 128.7,-161.44 128.7,-161.44 128.7,-174.16 128.7,-174.16 128.7,-180.16 122.7,-186.16 116.7,-186.16"/>
+<text xml:space="preserve" text-anchor="start" x="55.02" y="-164.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="white">Booking</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#finance" aria-label="Open Finance">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M72.04,-111.44C72.04,-111.44 12,-111.44 12,-111.44 6,-111.44 0,-105.44 0,-99.44 0,-99.44 0,-86.72 0,-86.72 0,-80.72 6,-74.72 12,-74.72 12,-74.72 72.04,-74.72 72.04,-74.72 78.04,-74.72 84.04,-80.72 84.04,-86.72 84.04,-86.72 84.04,-99.44 84.04,-99.44 84.04,-105.44 78.04,-111.44 72.04,-111.44"/>
+<text xml:space="preserve" text-anchor="start" x="13.68" y="-89.58" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Finance</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#pyramid" aria-label="Open Pyramid">
+<path fill="#edf3fa" stroke="#7997b7" stroke-width="1.2" d="M152.3,-36.72C152.3,-36.72 89.74,-36.72 89.74,-36.72 83.74,-36.72 77.74,-30.72 77.74,-24.72 77.74,-24.72 77.74,-12 77.74,-12 77.74,-6 83.74,0 89.74,0 89.74,0 152.3,0 152.3,0 158.3,0 164.3,-6 164.3,-12 164.3,-12 164.3,-24.72 164.3,-24.72 164.3,-30.72 158.3,-36.72 152.3,-36.72"/>
+<text xml:space="preserve" text-anchor="start" x="91.42" y="-14.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Pyramid</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#fairagent" aria-label="Open FairAgent">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M318.7,-36.72C318.7,-36.72 245.34,-36.72 245.34,-36.72 239.34,-36.72 233.34,-30.72 233.34,-24.72 233.34,-24.72 233.34,-12 233.34,-12 233.34,-6 239.34,0 245.34,0 245.34,0 318.7,0 318.7,0 324.7,0 330.7,-6 330.7,-12 330.7,-12 330.7,-24.72 330.7,-24.72 330.7,-30.72 324.7,-36.72 318.7,-36.72"/>
+<text xml:space="preserve" text-anchor="start" x="247.02" y="-14.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">FairAgent</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#research" aria-label="Open Research">
+<path fill="#edf3fa" stroke="#7997b7" stroke-width="1.2" d="M193.47,-111.44C193.47,-111.44 122.57,-111.44 122.57,-111.44 116.57,-111.44 110.57,-105.44 110.57,-99.44 110.57,-99.44 110.57,-86.72 110.57,-86.72 110.57,-80.72 116.57,-74.72 122.57,-74.72 122.57,-74.72 193.47,-74.72 193.47,-74.72 199.47,-74.72 205.47,-80.72 205.47,-86.72 205.47,-86.72 205.47,-99.44 205.47,-99.44 205.47,-105.44 199.47,-111.44 193.47,-111.44"/>
+<text xml:space="preserve" text-anchor="start" x="124.25" y="-89.58" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Research</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#education" aria-label="Open Education">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M122.95,-260.88C122.95,-260.88 47.09,-260.88 47.09,-260.88 41.09,-260.88 35.09,-254.88 35.09,-248.88 35.09,-248.88 35.09,-236.16 35.09,-236.16 35.09,-230.16 41.09,-224.16 47.09,-224.16 47.09,-224.16 122.95,-224.16 122.95,-224.16 128.95,-224.16 134.95,-230.16 134.95,-236.16 134.95,-236.16 134.95,-248.88 134.95,-248.88 134.95,-254.88 128.95,-260.88 122.95,-260.88"/>
+<text xml:space="preserve" text-anchor="start" x="48.77" y="-239.02" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Education</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#fitness" aria-label="Open Fitness">
+<path fill="#edf3fa" stroke="#7997b7" stroke-width="1.2" d="M309.96,-260.88C309.96,-260.88 254.08,-260.88 254.08,-260.88 248.08,-260.88 242.08,-254.88 242.08,-248.88 242.08,-248.88 242.08,-236.16 242.08,-236.16 242.08,-230.16 248.08,-224.16 254.08,-224.16 254.08,-224.16 309.96,-224.16 309.96,-224.16 315.96,-224.16 321.96,-230.16 321.96,-236.16 321.96,-236.16 321.96,-248.88 321.96,-248.88 321.96,-254.88 315.96,-260.88 309.96,-260.88"/>
+<text xml:space="preserve" text-anchor="start" x="255.76" y="-239.02" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Fitness</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#portfolio" aria-label="Open Portfolio">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M314.53,-186.16C314.53,-186.16 249.51,-186.16 249.51,-186.16 243.51,-186.16 237.51,-180.16 237.51,-174.16 237.51,-174.16 237.51,-161.44 237.51,-161.44 237.51,-155.44 243.51,-149.44 249.51,-149.44 249.51,-149.44 314.53,-149.44 314.53,-149.44 320.53,-149.44 326.53,-155.44 326.53,-161.44 326.53,-161.44 326.53,-174.16 326.53,-174.16 326.53,-180.16 320.53,-186.16 314.53,-186.16"/>
+<text xml:space="preserve" text-anchor="start" x="251.19" y="-164.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Portfolio</text>
+</a>
+</g>
+</g>
+</g>
+</svg>
+
+<p class="legend">Selected dependencies in the MLADIS domain model. Arrows point to capabilities a domain uses.</p></div>
+<details class="directory"><summary>Diagram index · 12 figures</summary><div><a href="#fig-erd-inventory">Inventory and reservation ERD</a>
+<a href="#fig-reservations-backend">Reservation aggregate</a>
+<a href="#fig-guests-backend">Guest identity and history</a>
+<a href="#fig-erd-service">Service, communication and evidence ERD</a>
+<a href="#fig-work-orders-backend">Work order aggregate</a>
+<a href="#fig-transactions">Transaction model</a>
+<a href="#fig-erd-billing">Billing and authorization ERD</a>
+<a href="#fig-payments">Payment events and reconciliation</a>
+<a href="#fig-deposit-holds">Deposit authorization lifecycle</a>
+<a href="#fig-pyramid">Information lifecycle</a>
+<a href="#fig-history">Historical lookup and rehydration</a>
+<a href="#fig-knowledge">Authority of a booking answer</a></div></details>
+<div class="book">
+<nav aria-label="On this page" class="contents"><a href="#map">↑ System map</a>
+<a href="#booking"><span>01</span>Booking</a>
+<a href="#finance"><span>02</span>Finance</a>
+<a href="#pyramid"><span>03</span>Pyramid</a>
+<a href="#fairagent"><span>04</span>FairAgent</a>
+<a href="#research"><span>05</span>Research</a>
+<a href="#education"><span>06</span>Education</a>
+<a href="#fitness"><span>07</span>Fitness</a>
+<a href="#portfolio"><span>08</span>Portfolio</a>
+<button type="button" class="print">Print guide</button></nav>
+<div class="chapters">
+<section class="chapter" tabindex="-1" id="booking"><div class="marker"><small>01 / Booking</small><a href="#map">Map ↑</a></div>
+<h2>Booking: one inventory, multiple offers</h2>
+<p>MLADIS calls a reusable domain capability a <b>neuron</b>. Booking owns resources, requests, reservations, availability, maintenance and policy. A vacation stay is a specialization of a reservation. That keeps a scheduling rule reusable without forcing a future appointment to inherit property-specific behavior.</p>
+<details class="vocabulary"><summary>Booking domain structure · architecture decision 0001</summary><p><b>Uses:</b> <a href="#finance">Finance</a> · <a href="#pyramid">Pyramid</a> · <a href="#fairagent">FairAgent</a></p><ul><li><code>Booking.Resource</code> <span>Property · Service · Session · Space</span></li><li><code>Booking.Request</code> <span>GuestRequest · ClientRequest · StudentRequest · ResearchRequest</span></li><li><code>Booking.Reservation</code> <span>StayReservation · AppointmentReservation · SessionReservation · ConsultationReservation</span></li><li><code>Booking.Availability</code> <span>Window · Block · Override · Calendar</span></li><li><code>Booking.Maintenance</code> <span>Cleaning · Repair · Inspection · Readiness</span></li><li><code>Booking.Policy</code> <span>Cancellation · Deposit · Access · Pricing</span></li></ul></details>
+<figure class="plate" id="fig-erd-inventory"><a class="enlarge" href="figures/erd-inventory.svg" aria-label="Inspect Inventory and reservation ERD"><img loading="lazy" src="figures/erd-inventory.svg" alt="Inventory and reservation ERD"><span>Inspect diagram</span></a><figcaption><small>Implementation · selected Django relationships</small><h3>Inventory and reservation ERD</h3><p>Read from BookableItem to its date blocks, price overrides, gallery and calendar feed. The self-reference identifies the physical components of a combined listing. An inquiry can reference a customer profile, item, coupon and cancellation policy.</p></figcaption></figure>
+<aside class="call"><strong>Inventory invariant.</strong> A combined offer A+B is a third listing, not a third unit. A booking of A rules out A+B for overlapping nights. A booking of A+B consumes both A and B. A base rate is not a live channel quote, and an unknown rate is not zero.</aside>
+<figure class="plate" id="fig-reservations-backend"><a class="enlarge" href="figures/reservations-backend.svg" aria-label="Inspect Reservation aggregate"><img loading="lazy" src="figures/reservations-backend.svg" alt="Reservation aggregate"><span>Inspect diagram</span></a><figcaption><small>Design contract</small><h3>Reservation aggregate</h3><p>The design composes guest, stay and payment-plan objects. Messages and timeline events repeat. The agent assessment is optional. The current record is BookingInquiry; a design class name is not a table name.</p></figcaption></figure>
+<figure class="plate" id="fig-guests-backend"><a class="enlarge" href="figures/guests-backend.svg" aria-label="Inspect Guest identity and history"><img loading="lazy" src="figures/guests-backend.svg" alt="Guest identity and history"><span>Inspect diagram</span></a><figcaption><small>Design contract</small><h3>Guest identity and history</h3><p>Preferences, consent and feedback belong to the guest relationship. Reservations and financial records retain their own state. This separation matters when several stays share one guest.</p></figcaption></figure>
+<a class="jump" href="mladis-portal.html#entry">Trace a staff reservation from form to saved inquiry →</a>
+<h3 id="maintenance">Maintenance within Booking</h3><p>A repair may belong to a property without being caused by a particular stay. The data model requires the item, permits a missing booking and associates every maintenance photo with an event.</p>
+<figure class="plate" id="fig-erd-service"><a class="enlarge" href="figures/erd-service.svg" aria-label="Inspect Service, communication and evidence ERD"><img loading="lazy" src="figures/erd-service.svg" alt="Service, communication and evidence ERD"><span>Inspect diagram</span></a><figcaption><small>Implementation · selected Django relationships</small><h3>Service, communication and evidence ERD</h3><p>Compare the optional booking link on MaintenanceEvent with the required reservation link on ReservationMessage. These are different reasons for keeping a record.</p></figcaption></figure>
+<figure class="plate" id="fig-work-orders-backend"><a class="enlarge" href="figures/work-orders-backend.svg" aria-label="Inspect Work order aggregate"><img loading="lazy" src="figures/work-orders-backend.svg" alt="Work order aggregate"><span>Inspect diagram</span></a><figcaption><small>Design contract</small><h3>Work order aggregate</h3><p>Photo evidence, timeline events and generated report snapshots have separate lifetimes. A new report cannot overwrite the source evidence. The implementation retains MaintenanceEvent and MaintenancePhoto.</p></figcaption></figure>
 <article class="card excerpt"><p class="eyebrow">Operator reference · Evidence and revision control</p><h3>Can I close this order?</h3>
 <p>A repair is finished, but the receipt arrives tomorrow. Complete the work record now if it has a description and photo. Leave the payment status unchanged until the required reference is available.</p>
 <div class="table-wrap"><table><thead><tr><th>Transition</th><th>Required evidence</th><th>What to verify</th></tr></thead><tbody>
@@ -25,8 +259,60 @@
 <tr><td>Record payment</td><td>Receipt or invoice reference for paid or reimbursed work</td><td>Check the updated record. A billing edit must not move the original release.</td></tr>
 <tr><td>Reopen → Complete again</td><td>Evidence for the new completion</td><td>Expect <code>v002</code> and retain <code>v001</code>. Archiving alone creates no completion.</td></tr></tbody></table></div>
 <details><summary>Recovery procedure · A release is missing or fails verification</summary><ol><li>Keep the pending record and media. Check the failure report, access and order identity before retrying. Do not create a second order.</li><li>Open the version index. Compare the snapshot’s byte length and SHA-256 digest with the index, then verify each photo against its own digest.</li><li>Stop on any mismatch. Report the order, version and failed check without attaching private media. Never restore an older snapshot over the current record to make a check pass.</li></ol></details></article>
-<figure class="proof"><a href="maintenance.svg" target="_blank" rel="noopener"><img src="maintenance.svg" alt="Maintenance data model: A maintenance event belongs to an item. Once the event leaves draft, it needs at least one photo."></a><figcaption><p class="eyebrow">Schema excerpt from the maintenance design</p><h3>Maintenance data model</h3><p>A maintenance event belongs to an item. Once the event leaves draft, it needs at least one photo.</p><a href="maintenance.svg" target="_blank" rel="noopener">Open full diagram ↗</a></figcaption></figure>
-<div class="grid2"><article class="card"><p class="eyebrow">Operations SOP</p><h3>From intake to closeout</h3><ol><li>Search for an existing order for the affected feature before opening another. Record the symptom, owner and acceptance test.</li><li>For a faulty export, create separate jobs to reproduce the missing rows, correct the export and check the saved file against the filtered list.</li><li>Record the original labor estimate. If scope changes, append a revision with the reason and the revised estimate. Preserve the earlier entry.</li><li>Reopen the file. Check row identifiers as well as totals. Link the verification note to the job and review unresolved work before closing the order.</li></ol></article>
+<div class="grid2"><article class="card"><p class="eyebrow">Separate example · software work order</p><h3>From intake to closeout</h3><ol><li>Search for an existing order for the affected feature before opening another. Record the symptom, owner and acceptance test.</li><li>For a faulty export, create separate jobs to reproduce the missing rows, correct the export and check the saved file against the filtered list.</li><li>Record the original labor estimate. If scope changes, append a revision with the reason and the revised estimate. Preserve the earlier entry.</li><li>Reopen the file. Check row identifiers as well as totals. Link the verification note to the job and review unresolved work before closing the order.</li></ol></article>
 <article class="card"><p class="eyebrow">Strategy</p><h3>Keep estimates out of the expense total</h3><p>A revised forecast changes the plan. It does not establish what someone paid. I separate time estimates from expenses so a reviewer can reconstruct both.</p><div class="table-wrap"><table><thead><tr><th>Entry</th><th>Record</th></tr></thead><tbody><tr><td>Initial estimate</td><td>2 hours for repair and testing</td></tr><tr><td>Revision</td><td>3 hours total after adding a filter check</td></tr><tr><td>Expense</td><td>$12 for a test service, backed by a receipt</td></tr></tbody></table></div><p><b>Audit check:</b> the current estimate is three hours, not five. The documented expense is $12. Actual labor remains unknown until recorded.</p></article></div>
-<div class="actions"><a class="btn" href="index.html">← Overview</a><a class="btn" href="#main" onclick="window.print();return false">Print this sample</a><a class="btn primary" href="mladis-portal.html">MLADIS Portal →</a></div></div></section>
+
+</section>
+<section class="chapter" tabindex="-1" id="finance"><div class="marker"><small>02 / Finance</small><a href="#map">Map ↑</a></div>
+<h2>Finance: separate money movement from authorization</h2>
+<p>A guest may authorize a hold and later receive a release without any money moving. Calling the release a refund would misstate the transaction. The design keeps the hold lifecycle separate from payment collection and treats an invoice as a document generated from a transaction.</p>
+<details class="vocabulary"><summary>Finance domain structure · architecture decision 0001</summary><p><b>Uses:</b> <a href="#pyramid">Pyramid</a> · <a href="#fairagent">FairAgent</a></p><ul><li><code>Finance.Transaction</code> <span>Payment · Deposit · Refund · Expense · Revenue · Transfer</span></li><li><code>Finance.Invoice</code></li><li><code>Finance.Receipt</code></li><li><code>Finance.Ledger</code></li><li><code>Finance.TaxRecord</code></li><li><code>Finance.Budget</code></li><li><code>Finance.Report</code></li><li><code>Finance.Forecast</code></li></ul><p>The original domain tree describes broad financial categories. The later transaction contract below uses DepositHold for authorization and does not require a separate refund object.</p></details>
+<figure class="plate" id="fig-transactions"><a class="enlarge" href="figures/transactions.svg" aria-label="Inspect Transaction model"><img loading="lazy" src="figures/transactions.svg" alt="Transaction model"><span>Inspect diagram</span></a><figcaption><small>Architecture decision · target model</small><h3>Transaction model</h3><p>Read the open triangles as specialization. A reservation can group payments and holds. The transaction can generate invoices; the invoice does not own the transaction.</p></figcaption></figure>
+<figure class="plate" id="fig-erd-billing"><a class="enlarge" href="figures/erd-billing.svg" aria-label="Inspect Billing and authorization ERD"><img loading="lazy" src="figures/erd-billing.svg" alt="Billing and authorization ERD"><span>Inspect diagram</span></a><figcaption><small>Implementation · selected Django relationships</small><h3>Billing and authorization ERD</h3><p>The implementation has separate inquiry, hold, deposit, invoice and line-item records. A line item requires an invoice. An invoice can exist without a linked inquiry.</p></figcaption></figure>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Domain concept reference"><table><thead><tr><th scope="col">Domain concept</th><th scope="col">Implementation mapping</th><th scope="col">Interpretation</th></tr></thead><tbody><tr><th scope="row">Reservation</th><td>BookingInquiry</td><td>An inquiry is not a confirmation.</td></tr><tr><th scope="row">Payment</th><td>Invoice-backed projection or payment authorization</td><td>Distinguish a provider attempt from a captured amount.</td></tr><tr><th scope="row">Deposit hold</th><td>DamageDeposit or ReservationPaymentHold, according to role</td><td>Release and capture describe the hold, not a second deposit.</td></tr><tr><th scope="row">Invoice</th><td>Invoice and InvoiceLineItem</td><td>Keep document state distinct from provider state.</td></tr></tbody></table></div>
+<figure class="plate" id="fig-payments"><a class="enlarge" href="figures/payments.svg" aria-label="Inspect Payment events and reconciliation"><img loading="lazy" src="figures/payments.svg" alt="Payment events and reconciliation"><span>Inspect diagram</span></a><figcaption><small>Design contract</small><h3>Payment events and reconciliation</h3><p>The service checks provider events against the transaction timeline. A retry can add another event without establishing a second successful payment.</p></figcaption></figure>
+<figure class="plate" id="fig-deposit-holds"><a class="enlarge" href="figures/deposit-holds.svg" aria-label="Inspect Deposit authorization lifecycle"><img loading="lazy" src="figures/deposit-holds.svg" alt="Deposit authorization lifecycle"><span>Inspect diagram</span></a><figcaption><small>Design contract</small><h3>Deposit authorization lifecycle</h3><p>A reservation can have multiple hold attempts. Follow the timeline and status before interpreting a release, capture, expiration or failure.</p></figcaption></figure>
+<aside class="call"><strong>Reading the two models.</strong> The reservation design shows a single optional deposit summary. The hold design can retain several attempts. Neither diagram establishes a one-to-one database constraint.</aside>
+</section>
+<section class="chapter" tabindex="-1" id="pyramid"><div class="marker"><small>03 / Pyramid</small><a href="#map">Map ↑</a></div>
+<h2>Pyramid: evidence, storage and retrieval</h2>
+<p>The transactional store answers “What is true now?” The historical store answers “What evidence did we have then?” Keeping those questions separate lets a staff member review an older stay without rolling the current record back.</p>
+<details class="vocabulary" open><summary>Pyramid domain structure · architecture decision 0001</summary><p><b>Uses:</b> Shared foundation</p><ul><li><code>Pyramid.Memory</code></li><li><code>Pyramid.Index</code></li><li><code>Pyramid.Evidence</code></li><li><code>Pyramid.Dataset</code></li><li><code>Pyramid.Archive</code></li><li><code>Pyramid.Search</code></li></ul></details>
+<figure class="plate" id="fig-pyramid"><a class="enlarge" href="figures/pyramid.svg" aria-label="Inspect Information lifecycle"><img loading="lazy" src="figures/pyramid.svg" alt="Information lifecycle"><span>Inspect diagram</span></a><figcaption><small>Lifecycle contract</small><h3>Information lifecycle</h3><p>Collection retains provenance. Cleaning normalizes and redacts. Preparation resolves relationships. Learning derives aggregate signals. Use supplies context. A separate authorization step governs action.</p></figcaption></figure>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Stage reference"><table><thead><tr><th scope="col">Stage</th><th scope="col">What survives</th><th scope="col">Stop condition</th></tr></thead><tbody><tr><th scope="row">Collect</th><td>Source identity, capture time and scope</td><td>Do not infer an absent relationship.</td></tr><tr><th scope="row">Clean</th><td>Normalized fields and conflicting observations</td><td>Do not silently merge incompatible identities.</td></tr><tr><th scope="row">Prepare</th><td>Guest and reservation candidates linked by evidence</td><td>An unresolved candidate stays out of the active store.</td></tr><tr><th scope="row">Learn</th><td>Anonymized intent and response patterns</td><td>Reject material missing redaction evidence.</td></tr><tr><th scope="row">Use</th><td>Context for an authorized decision</td><td>Historical language cannot override current policy.</td></tr></tbody></table></div>
+<figure class="plate" id="fig-history"><a class="enlarge" href="figures/history.svg" aria-label="Inspect Historical lookup and rehydration"><img loading="lazy" src="figures/history.svg" alt="Historical lookup and rehydration"><span>Inspect diagram</span></a><figcaption><small>Historical data contract</small><h3>Historical lookup and rehydration</h3><p>Look in the operational store first. On a miss, select one guest and year from the index. Verify byte length and digest before returning a temporary context. A failed check stops the lookup.</p></figcaption></figure>
+<h3>Archive and promotion are separate operations</h3><p>List views read metadata rather than scanning document contents. A document index retains its category, version, integrity check, sensitivity, retention class and any superseding record. Retrieval is explicit. Promotion into the active store requires reconciliation, matching against existing records and a stable source key so a retry does not duplicate a record.</p>
+</section>
+<section class="chapter" tabindex="-1" id="fairagent"><div class="marker"><small>04 / FairAgent</small><a href="#map">Map ↑</a></div>
+<h2>FairAgent: what a recommendation can rely on</h2>
+<p>The design separates context, policy, decision, explanation, action and audit. In the booking workflow, learned experience can tell the agent that parking is a frequent question. The current property record must supply the answer.</p>
+<details class="vocabulary" open><summary>FairAgent domain structure · architecture decision 0001</summary><p><b>Uses:</b> <a href="#pyramid">Pyramid</a></p><ul><li><code>FairAgent.Context</code></li><li><code>FairAgent.Policy</code></li><li><code>FairAgent.Decision</code></li><li><code>FairAgent.Explanation</code></li><li><code>FairAgent.Action</code></li><li><code>FairAgent.Audit</code></li></ul></details>
+<figure class="plate" id="fig-knowledge"><a class="enlarge" href="figures/knowledge.svg" aria-label="Inspect Authority of a booking answer"><img loading="lazy" src="figures/knowledge.svg" alt="Authority of a booking answer"><span>Inspect diagram</span></a><figcaption><small>Booking knowledge contract</small><h3>Authority of a booking answer</h3><p>Read the authority chain from the top. Interaction history enters at the last step, only after redaction and aggregation. It can inform phrasing, not set a price or permission.</p></figcaption></figure>
+<aside class="call"><strong>Conflicting evidence.</strong> If a prior message quotes an old parking fee, use the current property rule. If the current rule does not specify a fee, ask for verification instead of reusing the historical amount.</aside>
+<p>The same boundary applies to work orders. An assistant can prepare text from the selected order and its evidence. A human reviews the proposal before saving it. A report preview does not issue a charge.</p>
+</section>
+<section class="chapter" tabindex="-1" id="research"><div class="marker"><small>05 / Research</small><a href="#map">Map ↑</a></div>
+<h2>Research: keep the claim tied to the run</h2>
+<p>The architecture distinguishes a question, project, experiment, dataset, model, result, review and publication. A learning policy is a model; a reward curve is a result. Neither replaces the dataset and conditions needed to reproduce the comparison.</p>
+<details class="vocabulary" open><summary>Research domain structure · architecture decision 0001</summary><p><b>Uses:</b> <a href="#pyramid">Pyramid</a> · <a href="#fairagent">FairAgent</a> · <a href="#finance">Finance</a></p><ul><li><code>Research.Question</code></li><li><code>Research.Project</code></li><li><code>Research.Experiment</code></li><li><code>Research.Dataset</code></li><li><code>Research.Model</code></li><li><code>Research.Result</code></li><li><code>Research.Publication</code></li><li><code>Research.Review</code></li></ul></details><a class="jump" href="quantum-system.html#lineage">Inspect the separate Quantum experiment implementation →</a><p class="scope">This is the domain design. The Quantum case study illustrates the pattern, not a claim that its infrastructure has migrated into MLADIS.</p>
+</section>
+<section class="chapter" tabindex="-1" id="education"><div class="marker"><small>06 / Education</small><a href="#map">Map ↑</a></div>
+<h2>Education: scheduling and evidence</h2>
+<p>In the domain design, Education owns course, lesson, assessment, accommodation and reflection. It can use Booking to schedule an advising session and Portfolio to reference selected work. An attendance or scheduling record does not establish learning.</p>
+<details class="vocabulary" open><summary>Education domain structure · architecture decision 0001</summary><p><b>Uses:</b> <a href="#booking">Booking</a> · <a href="#portfolio">Portfolio</a> · <a href="#pyramid">Pyramid</a> · <a href="#fairagent">FairAgent</a></p><ul><li><code>Education.Course</code></li><li><code>Education.Lesson</code></li><li><code>Education.Assessment</code></li><li><code>Education.Accommodation</code></li><li><code>Education.StudentRecord</code></li><li><code>Education.Reflection</code></li><li><code>Education.PortfolioArtifact</code></li></ul></details><aside class="call"><strong>Design boundary.</strong> A lesson artifact can support a reflection without exposing a student record. These are planned domain relationships, not a deployment claim.</aside>
+</section>
+<section class="chapter" tabindex="-1" id="fitness"><div class="marker"><small>07 / Fitness</small><a href="#map">Map ↑</a></div>
+<h2>Fitness: separate a session from a recommendation</h2>
+<p>The Fitness design distinguishes routine, session, nutrition, progress, condition and recommendation. A coaching session can use Booking for time and Finance for a paid plan. The session history remains separate from any guidance derived from it.</p>
+<details class="vocabulary" open><summary>Fitness domain structure · architecture decision 0001</summary><p><b>Uses:</b> <a href="#booking">Booking</a> · <a href="#finance">Finance</a> · <a href="#portfolio">Portfolio</a> · <a href="#pyramid">Pyramid</a> · <a href="#fairagent">FairAgent</a></p><ul><li><code>Fitness.Routine</code></li><li><code>Fitness.Session</code></li><li><code>Fitness.Nutrition</code></li><li><code>Fitness.Progress</code></li><li><code>Fitness.Condition</code></li><li><code>Fitness.Recommendation</code></li></ul></details><p class="scope">Domain design only. No personal health records or live coaching service are represented here.</p>
+</section>
+<section class="chapter" tabindex="-1" id="portfolio"><div class="marker"><small>08 / Portfolio</small><a href="#map">Map ↑</a></div>
+<h2>Portfolio: publish evidence selectively</h2>
+<p>The design separates account identity from the projects, experience, credentials, publications and narratives selected for a showcase. A diagram can be published independently of the records it describes.</p>
+<details class="vocabulary" open><summary>Portfolio domain structure · architecture decision 0001</summary><p><b>Uses:</b> <a href="#pyramid">Pyramid</a> · <a href="#fairagent">FairAgent</a></p><ul><li><code>Portfolio.Identity</code></li><li><code>Portfolio.Project</code></li><li><code>Portfolio.Experience</code></li><li><code>Portfolio.Credential</code></li><li><code>Portfolio.Publication</code></li><li><code>Portfolio.Showcase</code></li><li><code>Portfolio.Narrative</code></li></ul></details><aside class="call"><strong>Applied here.</strong> These pages serve local copies of approved figures and bounded examples. The documentation viewer does not query an operational system.</aside>
+</section>
+<div class="references"><h3>Source notes</h3><p>MLADIS architecture decision 0001 · Transaction and WorkOrder contracts · Booking models · Historical Data Pyramid · Maintenance QA.</p></div>
+<div class="actions"><a class="btn" href="index.html">← Overview</a><a class="btn primary" href="mladis-portal.html">MLADIS Portal →</a></div>
+</div></div>
+<dialog id="viewer" aria-labelledby="figure-title"><div class="tools"><strong id="figure-title"></strong><button data-step="-1" aria-label="Zoom out">−</button><button data-step="1" aria-label="Zoom in">+</button><button id="fit">Fit</button><a id="original" target="_blank" rel="noopener">Open SVG</a><button id="close" autofocus>Close</button></div><div class="pan" tabindex="0" role="region" aria-label="Diagram, scroll to pan"><img alt="" draggable="false"></div></dialog>
 </main><footer class="footer"><div class="wrap"><strong>Piter Garcia</strong>Technical documentation &amp; strategy</div></footer></body></html>

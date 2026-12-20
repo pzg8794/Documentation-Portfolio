@@ -1,0 +1,92 @@
+<svg width="410pt" height="473pt"
+ viewBox="0.00 0.00 410.00 473.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(8.64 464.16)">
+<title>architecture</title>
+<g id="edge1" class="edge">
+<title>a&#45;&gt;b</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M237.05,-418.31C237.05,-409.42 237.05,-398.48 237.05,-388.65"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="239.33,-388.77 237.05,-382.27 234.78,-388.77 239.33,-388.77"/>
+</g>
+<g id="edge3" class="edge">
+<title>b&#45;&gt;c</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M220.86,-342.81C208.8,-329.67 192.19,-311.58 178.94,-297.16"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="180.85,-295.87 174.77,-292.62 177.49,-298.94 180.85,-295.87"/>
+<text xml:space="preserve" text-anchor="middle" x="214.17" y="-313.28" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">miss</text>
+</g>
+<g id="edge2" class="edge">
+<title>b&#45;&gt;h</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M253.24,-342.81C265.31,-329.67 281.92,-311.58 295.17,-297.16"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="296.61,-298.94 299.33,-292.62 293.26,-295.87 296.61,-298.94"/>
+<text xml:space="preserve" text-anchor="middle" x="288.18" y="-313.28" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">hit</text>
+</g>
+<g id="edge4" class="edge">
+<title>c&#45;&gt;d</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M157.05,-253.69C157.05,-241.26 157.05,-224.39 157.05,-210.39"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="159.33,-210.49 157.05,-203.99 154.78,-210.49 159.33,-210.49"/>
+<text xml:space="preserve" text-anchor="middle" x="194.41" y="-224.16" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">exact partition</text>
+</g>
+<g id="edge5" class="edge">
+<title>d&#45;&gt;e</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M140.11,-164.35C130.98,-154.74 119.59,-142.74 109.7,-132.33"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="111.51,-130.94 105.39,-127.79 108.21,-134.07 111.51,-130.94"/>
+</g>
+<g id="edge8" class="edge">
+<title>d&#45;&gt;g</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M167.56,-164.48C173.86,-153.53 181.83,-139.08 188.05,-125.84 199.38,-101.74 201.85,-95.45 210.05,-70.12 212.68,-62.03 215.12,-53.07 217.16,-44.97"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="219.35,-45.59 218.69,-38.74 214.93,-44.51 219.35,-45.59"/>
+<text xml:space="preserve" text-anchor="middle" x="233.65" y="-103.88" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">unreadable</text>
+</g>
+<g id="edge6" class="edge">
+<title>e&#45;&gt;f</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M86.61,-88.63C86.42,-78.9 86.27,-66.65 86.37,-55.72 86.4,-52.41 86.45,-48.92 86.5,-45.48"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="88.78,-45.54 86.62,-39 84.23,-45.46 88.78,-45.54"/>
+<text xml:space="preserve" text-anchor="middle" x="105.71" y="-59.32" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">verified</text>
+</g>
+<g id="edge7" class="edge">
+<title>e&#45;&gt;g</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M110.07,-88.56C123.4,-78.48 140.67,-65.9 156.71,-55.72 166.08,-49.78 176.49,-43.79 186.23,-38.45"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="187.23,-40.5 191.86,-35.4 185.06,-36.5 187.23,-40.5"/>
+<text xml:space="preserve" text-anchor="middle" x="182.38" y="-59.32" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">mismatch</text>
+</g>
+<g id="node1" class="node">
+<title>a</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M263.34,-455.52C263.34,-455.52 210.77,-455.52 210.77,-455.52 204.77,-455.52 198.77,-449.52 198.77,-443.52 198.77,-443.52 198.77,-430.8 198.77,-430.8 198.77,-424.8 204.77,-418.8 210.77,-418.8 210.77,-418.8 263.34,-418.8 263.34,-418.8 269.34,-418.8 275.34,-424.8 275.34,-430.8 275.34,-430.8 275.34,-443.52 275.34,-443.52 275.34,-449.52 269.34,-455.52 263.34,-455.52"/>
+<text xml:space="preserve" text-anchor="middle" x="237.05" y="-432.66" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Lookup</text>
+</g>
+<g id="node2" class="node">
+<title>b</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M277.91,-379.8C277.91,-379.8 196.19,-379.8 196.19,-379.8 190.19,-379.8 184.19,-373.8 184.19,-367.8 184.19,-367.8 184.19,-355.08 184.19,-355.08 184.19,-349.08 190.19,-343.08 196.19,-343.08 196.19,-343.08 277.91,-343.08 277.91,-343.08 283.91,-343.08 289.91,-349.08 289.91,-355.08 289.91,-355.08 289.91,-367.8 289.91,-367.8 289.91,-373.8 283.91,-379.8 277.91,-379.8"/>
+<text xml:space="preserve" text-anchor="middle" x="237.05" y="-356.94" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Active store</text>
+</g>
+<g id="node3" class="node">
+<title>c</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M202.08,-290.68C202.08,-290.68 112.03,-290.68 112.03,-290.68 106.03,-290.68 100.03,-284.68 100.03,-278.68 100.03,-278.68 100.03,-265.96 100.03,-265.96 100.03,-259.96 106.03,-253.96 112.03,-253.96 112.03,-253.96 202.08,-253.96 202.08,-253.96 208.08,-253.96 214.08,-259.96 214.08,-265.96 214.08,-265.96 214.08,-278.68 214.08,-278.68 214.08,-284.68 208.08,-290.68 202.08,-290.68"/>
+<text xml:space="preserve" text-anchor="middle" x="157.05" y="-267.82" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">History index</text>
+</g>
+<g id="node4" class="node">
+<title>d</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M228.35,-201.56C228.35,-201.56 85.76,-201.56 85.76,-201.56 79.76,-201.56 73.76,-195.56 73.76,-189.56 73.76,-189.56 73.76,-176.84 73.76,-176.84 73.76,-170.84 79.76,-164.84 85.76,-164.84 85.76,-164.84 228.35,-164.84 228.35,-164.84 234.35,-164.84 240.35,-170.84 240.35,-176.84 240.35,-176.84 240.35,-189.56 240.35,-189.56 240.35,-195.56 234.35,-201.56 228.35,-201.56"/>
+<text xml:space="preserve" text-anchor="middle" x="157.05" y="-178.7" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Guest / year partition</text>
+</g>
+<g id="node5" class="node">
+<title>e</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M162.11,-125.84C162.11,-125.84 12,-125.84 12,-125.84 6,-125.84 0,-119.84 0,-113.84 0,-113.84 0,-101.12 0,-101.12 0,-95.12 6,-89.12 12,-89.12 12,-89.12 162.11,-89.12 162.11,-89.12 168.11,-89.12 174.11,-95.12 174.11,-101.12 174.11,-101.12 174.11,-113.84 174.11,-113.84 174.11,-119.84 168.11,-125.84 162.11,-125.84"/>
+<text xml:space="preserve" text-anchor="middle" x="87.05" y="-102.98" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Check size and digest</text>
+</g>
+<g id="node6" class="node">
+<title>f</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M151.26,-36.72C151.26,-36.72 22.85,-36.72 22.85,-36.72 16.85,-36.72 10.85,-30.72 10.85,-24.72 10.85,-24.72 10.85,-12 10.85,-12 10.85,-6 16.85,0 22.85,0 22.85,0 151.26,0 151.26,0 157.26,0 163.26,-6 163.26,-12 163.26,-12 163.26,-24.72 163.26,-24.72 163.26,-30.72 157.26,-36.72 151.26,-36.72"/>
+<text xml:space="preserve" text-anchor="middle" x="87.05" y="-13.86" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Temporary context</text>
+</g>
+<g id="node7" class="node">
+<title>g</title>
+<path fill="#fff3dd" stroke="#609b99" stroke-width="1.2" d="M240.16,-36.72C240.16,-36.72 205.95,-36.72 205.95,-36.72 199.95,-36.72 193.95,-30.72 193.95,-24.72 193.95,-24.72 193.95,-12 193.95,-12 193.95,-6 199.95,0 205.95,0 205.95,0 240.16,0 240.16,0 246.16,0 252.16,-6 252.16,-12 252.16,-12 252.16,-24.72 252.16,-24.72 252.16,-30.72 246.16,-36.72 240.16,-36.72"/>
+<text xml:space="preserve" text-anchor="middle" x="223.05" y="-13.86" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Stop</text>
+</g>
+<g id="node8" class="node">
+<title>h</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M380.85,-290.68C380.85,-290.68 253.26,-290.68 253.26,-290.68 247.26,-290.68 241.26,-284.68 241.26,-278.68 241.26,-278.68 241.26,-265.96 241.26,-265.96 241.26,-259.96 247.26,-253.96 253.26,-253.96 253.26,-253.96 380.85,-253.96 380.85,-253.96 386.85,-253.96 392.85,-259.96 392.85,-265.96 392.85,-265.96 392.85,-278.68 392.85,-278.68 392.85,-284.68 386.85,-290.68 380.85,-290.68"/>
+<text xml:space="preserve" text-anchor="middle" x="317.05" y="-267.82" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Operational record</text>
+</g>
+</g>
+</svg>

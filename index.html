@@ -8,30 +8,26 @@
 <link rel="stylesheet" href="portfolio-v1.css">
 <link rel="stylesheet" href="portfolio-navigation.css">
 <link rel="stylesheet" href="samples.css">
-<script>const pages={"maintenance":"mladis-system.html","export":"mladis-portal.html","readme":"quantum-system.html","guide":"quantum-portal.html","qa":"web-qa.html"};function routeSample(){const key=location.hash.slice(1);if(Object.hasOwn(pages,key))location.replace(pages[key])}routeSample();addEventListener("hashchange",routeSample)</script>
+<script>const pages={"maintenance":"mladis-system.html","export":"mladis-portal.html","readme":"quantum-system.html","guide":"quantum-portal.html","qa":"web-qa.html"};function routeSample(){const key=location.hash.slice(1);if(Object.hasOwn(pages,key))location.replace(pages[key]+"#"+key)}routeSample();addEventListener("hashchange",routeSample)</script>
 </head>
 <body class="project-page portfolio-overview"><a class="skip" href="#main">Skip to content</a>
 <div class="draftbar"><div class="wrap"><span>DOCUMENTATION PORTFOLIO · PITER GARCIA</span><span>Read-only samples · No sign-in</span></div></div>
 <header class="mast"><div class="wrap"><a class="brand" href="index.html"><span class="monogram" aria-hidden="true">PG</span><span><strong>Piter Garcia</strong><small>Documentation portfolio</small></span></a>
-<nav class="nav" aria-label="Projects"><a href="index.html">Overview</a><a href="mladis-system.html">MLADIS System</a><a href="mladis-portal.html">MLADIS Portal</a><a href="quantum-system.html">Quantum System</a><a href="quantum-portal.html">Quantum Portal</a><a href="web-qa.html">Web Application</a></nav></div></header>
-<nav class="portfolio-sections wrap" aria-label="Document types"><a href="mladis-system.html">Operations SOP</a><a href="mladis-portal.html">Export guide</a><a href="quantum-system.html">Developer README</a><a href="quantum-portal.html">User guide</a><a href="web-qa.html">QA runbook</a></nav>
-<main id="main"><section class="hero"><div class="wrap"><div class="hero-copy"><p class="eyebrow">Documentation Portfolio / Software · Operations · Research</p>
-<h1>Technical Writing<br><span>&amp; Strategy.</span></h1>
-<p class="lead">I write for the moment someone has to make a decision: whether to report a defect, close a work order, publish a result, or question a chart.</p>
-<div class="identity"><strong>Piter Garcia</strong><span>Technical documentation</span></div>
-<div class="actions"><a class="btn primary" href="web-qa.html">Read the runbook →</a><a class="btn" href="quantum-system.html">View the README</a></div></div>
+<nav class="nav" aria-label="Projects"><a href="index.html" aria-current="page">Overview</a><a href="mladis-system.html">MLADIS System</a><a href="mladis-portal.html">MLADIS Portal</a><a href="quantum-system.html">Quantum System</a><a href="quantum-portal.html">Quantum Portal</a><a href="web-qa.html">Web Application</a></nav></div></header>
+<main id="main"><section class="hero"><div class="wrap"><div class="hero-copy">
+<p class="eyebrow">Piter Garcia / Technical documentation</p>
+<h1>Systems &amp;<br><span>architecture.</span></h1>
+<p class="lead">I document how systems fit together, where their data comes from, and what to check when the results look wrong.</p>
+<div class="actions"><a class="btn primary" href="mladis-system.html">Explore MLADIS →</a><a class="btn" href="#library">Browse guides</a></div></div>
 <div class="hero-visual"><p class="eyebrow">Project index</p><h3>Documentation by project</h3>
-<a href="mladis-system.html"><span>01</span><span><strong>MLADIS System</strong><small>Operations SOP</small></span>→</a>
-<a href="mladis-portal.html"><span>02</span><span><strong>MLADIS Portal</strong><small>Export guide</small></span>→</a>
-<a href="quantum-system.html"><span>03</span><span><strong>Quantum System</strong><small>Developer README</small></span>→</a>
-<a href="quantum-portal.html"><span>04</span><span><strong>Quantum Portal</strong><small>User guide</small></span>→</a>
-<a href="web-qa.html"><span>05</span><span><strong>Web Application</strong><small>QA runbook</small></span>→</a></div>
-<div class="hero-band showcase"><div><h3>Inside the documentation</h3><p>Explore five diagrams, from a maintenance record to a research dashboard. Operational examples use fictional data.</p><a href="mladis-system.html">Explore the schema →</a></div><a href="maintenance.svg" target="_blank" rel="noopener"><img src="maintenance.svg" alt="Maintenance schema: item to event to supporting photos"></a></div></div></section>
-<div class="wrap gallery">
-<a class="card" href="mladis-system.html"><p class="eyebrow">01 / MLADIS System</p><img src="maintenance.svg" alt=""><h2>Maintenance and recovery</h2><p>61 isolated checks passed across maintenance and related workspaces. Release transitions used isolated transport; these tests did not establish production recovery.</p><b>Read project →</b></a>
-<a class="card" href="mladis-portal.html"><p class="eyebrow">02 / MLADIS Portal</p><img src="relationships.svg" alt=""><h2>Ledger and CSV exports</h2><p>Worked example: 12 ledger entries, 9 open orders, 8 visible on page one and 2 selected. Each count is correct for a different scope.</p><b>Read project →</b></a>
-<a class="card" href="quantum-system.html"><p class="eyebrow">03 / Quantum System</p><img src="pipeline.svg" alt=""><h2>Release validation</h2><p>The saved release passed checks covering 7,200 outcomes, 120 filter cohorts and five matched histories.</p><b>Read project →</b></a>
-<a class="card" href="quantum-portal.html"><p class="eyebrow">04 / Quantum Portal</p><img src="dashboard.svg" alt=""><h2>Reading a run history</h2><p>In one 10,000-frame case, the higher-reward policy chose one route 98.1% of the time.</p><b>Read project →</b></a>
-<a class="card" href="web-qa.html"><p class="eyebrow">05 / Web Application</p><img src="review.svg" alt=""><h2>Keyboard recovery and accessibility</h2><p>Both builds passed eight recovery and state checks. Contrast findings remained in every state.</p><b>Read project →</b></a>
-</div>
-</main><footer class="footer"><div class="wrap"><strong>Piter Garcia</strong>Technical documentation &amp; strategy</div></footer></body></html>
+<a href="mladis-system.html"><span>01</span><span><strong>MLADIS System</strong><small>Domain architecture, ERDs and evidence</small></span>→</a>
+<a href="mladis-portal.html"><span>02</span><span><strong>MLADIS Portal</strong><small>Reservation entry and operator workflows</small></span>→</a>
+<a href="quantum-system.html"><span>03</span><span><strong>Quantum System</strong><small>Experiment lineage and release contracts</small></span>→</a>
+<a href="quantum-portal.html"><span>04</span><span><strong>Quantum Portal</strong><small>Dashboard design and recorded comparisons</small></span>→</a>
+<a href="web-qa.html"><span>05</span><span><strong>Web Application</strong><small>Data lineage, accessibility and release QA</small></span>→</a></div></div></section>
+<div class="wrap" id="library"><div class="library-head"><h2>Architecture guides</h2><p>Each guide opens with a clickable map. Select a component to inspect the diagrams, contracts and test evidence.</p></div>
+<a class="guide-link" href="mladis-system.html"><img src="figures/transactions.svg" alt=""><div><p class="eyebrow">01 / MLADIS System</p><h3>Domain architecture, ERDs and evidence</h3><p>Compare the proposed transaction model with the implemented inventory, billing and service relationships.</p><b>Open system map →</b></div></a>
+<a class="guide-link" href="mladis-portal.html"><img src="figures/entry.svg" alt=""><div><p class="eyebrow">02 / MLADIS Portal</p><h3>Reservation entry and operator workflows</h3><p>Trace a staff request from calendar validation to the guest directory, reservation panels and reconciliation.</p><b>Open system map →</b></div></a>
+<a class="guide-link" href="quantum-system.html"><img src="figures/pipeline-full.svg" alt=""><div><p class="eyebrow">03 / Quantum System</p><h3>Experiment lineage and release contracts</h3><p>Follow an evaluator to the recorded model state. Test the matched comparison contract against 7,200 outcomes.</p><b>Open system map →</b></div></a>
+<a class="guide-link" href="quantum-portal.html"><img src="figures/dashboard-mvc.svg" alt=""><div><p class="eyebrow">04 / Quantum Portal</p><h3>Dashboard design and recorded comparisons</h3><p>See how a replay selection changes what is shown. Inspect route choices at three points in one matched run.</p><b>Open system map →</b></div></a>
+<a class="guide-link" href="web-qa.html"><img src="figures/lineage.svg" alt=""><div><p class="eyebrow">05 / Web Application</p><h3>Data lineage, accessibility and release QA</h3><p>Review an anonymized application from record associations to a keyboard retry that scanned the wrong state.</p><b>Open system map →</b></div></a></div></main><footer class="footer"><div class="wrap"><strong>Piter Garcia</strong>Technical documentation &amp; strategy</div></footer></body></html>

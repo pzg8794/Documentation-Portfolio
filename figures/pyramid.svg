@@ -1,0 +1,78 @@
+<svg width="1192pt" height="136pt"
+ viewBox="0.00 0.00 1192.00 136.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(8.64 127.36)">
+<title>architecture</title>
+<g id="edge1" class="edge">
+<title>a&#45;&gt;b</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M139.69,-34.36C149.32,-34.36 159.33,-34.36 169.3,-34.36"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="169.27,-36.64 175.77,-34.36 169.27,-32.09 169.27,-36.64"/>
+</g>
+<g id="edge2" class="edge">
+<title>b&#45;&gt;c</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M348.46,-34.36C358.25,-34.36 368.3,-34.36 378.25,-34.36"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="378.2,-36.64 384.7,-34.36 378.2,-32.09 378.2,-36.64"/>
+</g>
+<g id="edge3" class="edge">
+<title>c&#45;&gt;d</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M569.18,-56.72C588.59,-61.53 608.98,-66.57 628.01,-71.28"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="627.38,-73.47 634.23,-72.83 628.47,-69.06 627.38,-73.47"/>
+</g>
+<g id="edge6" class="edge">
+<title>c&#45;&gt;g</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M569.18,-28.08C586.07,-26.91 603.71,-25.68 620.55,-24.51"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="620.53,-26.8 626.86,-24.07 620.22,-22.26 620.53,-26.8"/>
+<text xml:space="preserve" text-anchor="middle" x="598.98" y="-29.96" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">hold</text>
+</g>
+<g id="edge4" class="edge">
+<title>d&#45;&gt;e</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M784.43,-91.36C796.66,-91.36 809.29,-91.36 821.34,-91.36"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="821.18,-93.64 827.68,-91.36 821.18,-89.09 821.18,-93.64"/>
+</g>
+<g id="edge5" class="edge">
+<title>e&#45;&gt;f</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" stroke-dasharray="5,2" d="M947.64,-91.36C970.7,-91.36 997.61,-91.36 1022.43,-91.36"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="1022.37,-93.64 1028.87,-91.36 1022.37,-89.09 1022.37,-93.64"/>
+<text xml:space="preserve" text-anchor="middle" x="989.33" y="-94.96" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">approval</text>
+</g>
+<g id="node1" class="node">
+<title>a</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M127.1,-61.72C127.1,-61.72 12,-61.72 12,-61.72 6,-61.72 0,-55.72 0,-49.72 0,-49.72 0,-19 0,-19 0,-13 6,-7 12,-7 12,-7 127.1,-7 127.1,-7 133.1,-7 139.1,-13 139.1,-19 139.1,-19 139.1,-49.72 139.1,-49.72 139.1,-55.72 133.1,-61.72 127.1,-61.72"/>
+<text xml:space="preserve" text-anchor="middle" x="69.55" y="-38.86" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Collect</text>
+<text xml:space="preserve" text-anchor="middle" x="69.55" y="-20.86" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Source evidence</text>
+</g>
+<g id="node2" class="node">
+<title>b</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M336.02,-61.72C336.02,-61.72 190.1,-61.72 190.1,-61.72 184.1,-61.72 178.1,-55.72 178.1,-49.72 178.1,-49.72 178.1,-19 178.1,-19 178.1,-13 184.1,-7 190.1,-7 190.1,-7 336.02,-7 336.02,-7 342.02,-7 348.02,-13 348.02,-19 348.02,-19 348.02,-49.72 348.02,-49.72 348.02,-55.72 342.02,-61.72 336.02,-61.72"/>
+<text xml:space="preserve" text-anchor="middle" x="263.06" y="-38.86" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Clean</text>
+<text xml:space="preserve" text-anchor="middle" x="263.06" y="-20.86" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Normalize and redact</text>
+</g>
+<g id="node3" class="node">
+<title>c</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M556.63,-61.72C556.63,-61.72 399.02,-61.72 399.02,-61.72 393.02,-61.72 387.02,-55.72 387.02,-49.72 387.02,-49.72 387.02,-19 387.02,-19 387.02,-13 393.02,-7 399.02,-7 399.02,-7 556.63,-7 556.63,-7 562.63,-7 568.63,-13 568.63,-19 568.63,-19 568.63,-49.72 568.63,-49.72 568.63,-55.72 562.63,-61.72 556.63,-61.72"/>
+<text xml:space="preserve" text-anchor="middle" x="477.83" y="-38.86" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Prepare</text>
+<text xml:space="preserve" text-anchor="middle" x="477.83" y="-20.86" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Reconcile relationships</text>
+</g>
+<g id="node4" class="node">
+<title>d</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M771.83,-118.72C771.83,-118.72 648.39,-118.72 648.39,-118.72 642.39,-118.72 636.39,-112.72 636.39,-106.72 636.39,-106.72 636.39,-76 636.39,-76 636.39,-70 642.39,-64 648.39,-64 648.39,-64 771.83,-64 771.83,-64 777.83,-64 783.83,-70 783.83,-76 783.83,-76 783.83,-106.72 783.83,-106.72 783.83,-112.72 777.83,-118.72 771.83,-118.72"/>
+<text xml:space="preserve" text-anchor="middle" x="710.11" y="-95.86" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Learn</text>
+<text xml:space="preserve" text-anchor="middle" x="710.11" y="-77.86" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Aggregate signals</text>
+</g>
+<g id="node5" class="node">
+<title>e</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M935.31,-118.72C935.31,-118.72 841.9,-118.72 841.9,-118.72 835.9,-118.72 829.9,-112.72 829.9,-106.72 829.9,-106.72 829.9,-76 829.9,-76 829.9,-70 835.9,-64 841.9,-64 841.9,-64 935.31,-64 935.31,-64 941.31,-64 947.31,-70 947.31,-76 947.31,-76 947.31,-106.72 947.31,-106.72 947.31,-112.72 941.31,-118.72 935.31,-118.72"/>
+<text xml:space="preserve" text-anchor="middle" x="888.61" y="-95.86" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Use</text>
+<text xml:space="preserve" text-anchor="middle" x="888.61" y="-77.86" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Apply context</text>
+</g>
+<g id="node6" class="node">
+<title>f</title>
+<path fill="#fff3dd" stroke="#609b99" stroke-width="1.2" d="M1162.61,-109.72C1162.61,-109.72 1043.35,-109.72 1043.35,-109.72 1037.35,-109.72 1031.35,-103.72 1031.35,-97.72 1031.35,-97.72 1031.35,-85 1031.35,-85 1031.35,-79 1037.35,-73 1043.35,-73 1043.35,-73 1162.61,-73 1162.61,-73 1168.61,-73 1174.61,-79 1174.61,-85 1174.61,-85 1174.61,-97.72 1174.61,-97.72 1174.61,-103.72 1168.61,-109.72 1162.61,-109.72"/>
+<text xml:space="preserve" text-anchor="middle" x="1102.98" y="-86.86" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Authorized action</text>
+</g>
+<g id="node7" class="node">
+<title>g</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M778.9,-36.72C778.9,-36.72 641.32,-36.72 641.32,-36.72 635.32,-36.72 629.32,-30.72 629.32,-24.72 629.32,-24.72 629.32,-12 629.32,-12 629.32,-6 635.32,0 641.32,0 641.32,0 778.9,0 778.9,0 784.9,0 790.9,-6 790.9,-12 790.9,-12 790.9,-24.72 790.9,-24.72 790.9,-30.72 784.9,-36.72 778.9,-36.72"/>
+<text xml:space="preserve" text-anchor="middle" x="710.11" y="-13.86" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Unresolved conflicts</text>
+</g>
+</g>
+</svg>

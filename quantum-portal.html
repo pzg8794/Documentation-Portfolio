@@ -4,27 +4,201 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:,">
-<title>Quantum Portal · Reading a run history — Piter Garcia</title>
+<title>Quantum analysis portal — Piter Garcia</title>
 <link rel="stylesheet" href="portfolio-v1.css">
 <link rel="stylesheet" href="portfolio-navigation.css">
 <link rel="stylesheet" href="samples.css">
+<script src="reader.js" defer></script>
 </head>
 <body class="project-page portfolio-overview"><a class="skip" href="#main">Skip to content</a>
 <div class="draftbar"><div class="wrap"><span>DOCUMENTATION PORTFOLIO · PITER GARCIA</span><span>Read-only samples · No sign-in</span></div></div>
 <header class="mast"><div class="wrap"><a class="brand" href="index.html"><span class="monogram" aria-hidden="true">PG</span><span><strong>Piter Garcia</strong><small>Documentation portfolio</small></span></a>
 <nav class="nav" aria-label="Projects"><a href="index.html">Overview</a><a href="mladis-system.html">MLADIS System</a><a href="mladis-portal.html">MLADIS Portal</a><a href="quantum-system.html">Quantum System</a><a aria-current="page" href="quantum-portal.html">Quantum Portal</a><a href="web-qa.html">Web Application</a></nav></div></header>
-<main id="main">
-<section class="section" id="guide"><div class="wrap">
-<div class="section-head"><div><p class="eyebrow">04 / Quantum Portal · User guide</p><h1>Compare routing policies under the same conditions</h1></div><p>Use the P165 results explorer to check whether the policy earning more reward also distributes its route selections more evenly.</p></div>
-<div class="grid2 excerpt"><article class="card"><p class="eyebrow">My approach</p><p>I hold the experiment fixed and vary only how much history the reader sees. The route counts make it possible to check the interpretation without opening the research system.</p></article><article class="card"><p class="eyebrow">Observed results</p><p>In one 10,000-frame case, the higher-reward policy chose one route 98.1% of the time.</p></article></div>
+<main id="main" class="wrap manual">
+<header class="intro"><div><p class="eyebrow">04 / Quantum Portal</p><h1>Quantum analysis portal</h1></div><p>Inspect a recorded routing decision from two perspectives: the reward a policy earned and how it distributed choices across eight routes. The dashboard reads prepared evidence without changing the experiment.</p></header>
+<div class="atlas " id="map">
+<div class="map-head"><h2>System map</h2><p>Select a component to explore it</p></div>
+<svg class="map" role="group" aria-label="Quantum Portal diagram" width="834pt" height="138pt"
+ viewBox="0.00 0.00 834.00 138.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g class="graph" transform="scale(1 1) rotate(0) translate(8.64 129.36)">
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M127.96,-97.36C137.78,-97.36 147.93,-97.36 157.75,-97.36"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="157.52,-99.64 164.02,-97.36 157.52,-95.09 157.52,-99.64"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M278.77,-97.36C296.54,-97.36 316.69,-97.36 336.23,-97.36"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="336.17,-99.64 342.67,-97.36 336.17,-95.09 336.17,-99.64"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M507.83,-87.08C544.51,-82.4 588.25,-76.82 626.84,-71.9"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="626.96,-74.18 633.12,-71.1 626.38,-69.66 626.96,-74.18"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M634.9,-48.46C591.75,-43.24 540.76,-37.08 500.1,-32.17"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="500.46,-29.92 493.73,-31.4 499.91,-34.44 500.46,-29.92"/>
+<text xml:space="preserve" text-anchor="middle" x="571.47" y="-49.24" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">change selection</text>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M360.61,-47.04C336.94,-55.72 310.19,-65.52 286.63,-74.16"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="285.87,-72.02 280.55,-76.39 287.43,-76.29 285.87,-72.02"/>
+<text xml:space="preserve" text-anchor="middle" x="311.63" y="-72.76" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">apply</text>
+</g>
+<g class="node">
+<g><a href="#source" aria-label="Open Prepared data">
+<path fill="#17344e" stroke="#17344e" stroke-width="1.2" d="M115.4,-120.72C115.4,-120.72 12,-120.72 12,-120.72 6,-120.72 0,-114.72 0,-108.72 0,-108.72 0,-86 0,-86 0,-80 6,-74 12,-74 12,-74 115.4,-74 115.4,-74 121.4,-74 127.4,-80 127.4,-86 127.4,-86 127.4,-108.72 127.4,-108.72 127.4,-114.72 121.4,-120.72 115.4,-120.72"/>
+<text xml:space="preserve" text-anchor="start" x="13.68" y="-98.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="white">Prepared data</text>
+<text xml:space="preserve" text-anchor="start" x="19.26" y="-85.66" font-family="Helvetica,sans-Serif" font-size="13.00" fill="white">Pinned revision</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#query" aria-label="Open Query">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M266.29,-120.72C266.29,-120.72 178.4,-120.72 178.4,-120.72 172.4,-120.72 166.4,-114.72 166.4,-108.72 166.4,-108.72 166.4,-86 166.4,-86 166.4,-80 172.4,-74 178.4,-74 178.4,-74 266.29,-74 266.29,-74 272.29,-74 278.29,-80 278.29,-86 278.29,-86 278.29,-108.72 278.29,-108.72 278.29,-114.72 272.29,-120.72 266.29,-120.72"/>
+<text xml:space="preserve" text-anchor="start" x="200.67" y="-98.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Query</text>
+<text xml:space="preserve" text-anchor="start" x="180.08" y="-85.66" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Filters · scope</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#model" aria-label="Open Analysis model">
+<path fill="#edf3fa" stroke="#7997b7" stroke-width="1.2" d="M495.44,-120.72C495.44,-120.72 356.97,-120.72 356.97,-120.72 350.97,-120.72 344.97,-114.72 344.97,-108.72 344.97,-108.72 344.97,-86 344.97,-86 344.97,-80 350.97,-74 356.97,-74 356.97,-74 495.44,-74 495.44,-74 501.44,-74 507.44,-80 507.44,-86 507.44,-86 507.44,-108.72 507.44,-108.72 507.44,-114.72 501.44,-120.72 495.44,-120.72"/>
+<text xml:space="preserve" text-anchor="start" x="371.19" y="-98.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Analysis model</text>
+<text xml:space="preserve" text-anchor="start" x="358.65" y="-85.66" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Metrics · denominators</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#guide" aria-label="Open Comparison">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M804.77,-82.72C804.77,-82.72 647.5,-82.72 647.5,-82.72 641.5,-82.72 635.5,-76.72 635.5,-70.72 635.5,-70.72 635.5,-48 635.5,-48 635.5,-42 641.5,-36 647.5,-36 647.5,-36 804.77,-36 804.77,-36 810.77,-36 816.77,-42 816.77,-48 816.77,-48 816.77,-70.72 816.77,-70.72 816.77,-76.72 810.77,-82.72 804.77,-82.72"/>
+<text xml:space="preserve" text-anchor="start" x="682.38" y="-60.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Comparison</text>
+<text xml:space="preserve" text-anchor="start" x="649.18" y="-47.66" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Two policies · eight routes</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#controller" aria-label="Open Controller">
+<path fill="#edf3fa" stroke="#7997b7" stroke-width="1.2" d="M479.55,-46.72C479.55,-46.72 372.86,-46.72 372.86,-46.72 366.86,-46.72 360.86,-40.72 360.86,-34.72 360.86,-34.72 360.86,-12 360.86,-12 360.86,-6 366.86,0 372.86,0 372.86,0 479.55,0 479.55,0 485.55,0 491.55,-6 491.55,-12 491.55,-12 491.55,-34.72 491.55,-34.72 491.55,-40.72 485.55,-46.72 479.55,-46.72"/>
+<text xml:space="preserve" text-anchor="start" x="390.37" y="-24.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Controller</text>
+<text xml:space="preserve" text-anchor="start" x="374.54" y="-11.66" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Selection · replay</text>
+</a>
+</g>
+</g>
+</g>
+</svg>
+
+<svg class="phone" role="group" aria-label="Quantum Portal diagram" width="172pt" height="353pt"
+ viewBox="0.00 0.00 172.00 353.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g class="graph" transform="scale(1 1) rotate(0) translate(8.64 344.24)">
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M68.7,-298.64C68.7,-289.92 68.7,-279.23 68.7,-269.59"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="70.97,-269.86 68.7,-263.36 66.42,-269.86 70.97,-269.86"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M68.7,-223.92C68.7,-215.2 68.7,-204.51 68.7,-194.87"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="70.97,-195.14 68.7,-188.64 66.42,-195.14 70.97,-195.14"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M68.7,-149.2C68.7,-140.48 68.7,-129.79 68.7,-120.15"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="70.97,-120.42 68.7,-113.92 66.42,-120.42 70.97,-120.42"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M68.7,-74.48C68.7,-65.76 68.7,-55.07 68.7,-45.43"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="70.97,-45.7 68.7,-39.2 66.42,-45.7 70.97,-45.7"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M101.36,-37.11C115.41,-46.44 130.65,-59.19 139.7,-74.72 156.59,-103.73 148.25,-115.96 150.7,-149.44 151.89,-165.72 158.36,-171.75 150.7,-186.16 142.17,-202.21 126.69,-214.45 111.45,-223.28"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="110.76,-221.07 106.16,-226.19 112.95,-225.06 110.76,-221.07"/>
+</g>
+<g class="node">
+<g><a href="#source" aria-label="Open Prepared data">
+<path fill="#17344e" stroke="#17344e" stroke-width="1.2" d="M120.4,-335.6C120.4,-335.6 17,-335.6 17,-335.6 11,-335.6 5,-329.6 5,-323.6 5,-323.6 5,-310.88 5,-310.88 5,-304.88 11,-298.88 17,-298.88 17,-298.88 120.4,-298.88 120.4,-298.88 126.4,-298.88 132.4,-304.88 132.4,-310.88 132.4,-310.88 132.4,-323.6 132.4,-323.6 132.4,-329.6 126.4,-335.6 120.4,-335.6"/>
+<text xml:space="preserve" text-anchor="start" x="18.68" y="-313.74" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="white">Prepared data</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#query" aria-label="Open Query">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M92.06,-260.88C92.06,-260.88 45.34,-260.88 45.34,-260.88 39.34,-260.88 33.34,-254.88 33.34,-248.88 33.34,-248.88 33.34,-236.16 33.34,-236.16 33.34,-230.16 39.34,-224.16 45.34,-224.16 45.34,-224.16 92.06,-224.16 92.06,-224.16 98.06,-224.16 104.06,-230.16 104.06,-236.16 104.06,-236.16 104.06,-248.88 104.06,-248.88 104.06,-254.88 98.06,-260.88 92.06,-260.88"/>
+<text xml:space="preserve" text-anchor="start" x="47.02" y="-239.02" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Query</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#model" aria-label="Open Analysis model">
+<path fill="#edf3fa" stroke="#7997b7" stroke-width="1.2" d="M125.4,-186.16C125.4,-186.16 12,-186.16 12,-186.16 6,-186.16 0,-180.16 0,-174.16 0,-174.16 0,-161.44 0,-161.44 0,-155.44 6,-149.44 12,-149.44 12,-149.44 125.4,-149.44 125.4,-149.44 131.4,-149.44 137.4,-155.44 137.4,-161.44 137.4,-161.44 137.4,-174.16 137.4,-174.16 137.4,-180.16 131.4,-186.16 125.4,-186.16"/>
+<text xml:space="preserve" text-anchor="start" x="13.68" y="-164.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Analysis model</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#guide" aria-label="Open Comparison">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M114.13,-111.44C114.13,-111.44 23.26,-111.44 23.26,-111.44 17.26,-111.44 11.26,-105.44 11.26,-99.44 11.26,-99.44 11.26,-86.72 11.26,-86.72 11.26,-80.72 17.26,-74.72 23.26,-74.72 23.26,-74.72 114.13,-74.72 114.13,-74.72 120.13,-74.72 126.13,-80.72 126.13,-86.72 126.13,-86.72 126.13,-99.44 126.13,-99.44 126.13,-105.44 120.13,-111.44 114.13,-111.44"/>
+<text xml:space="preserve" text-anchor="start" x="24.94" y="-89.58" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Comparison</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#controller" aria-label="Open Controller">
+<path fill="#edf3fa" stroke="#7997b7" stroke-width="1.2" d="M106.21,-36.72C106.21,-36.72 31.19,-36.72 31.19,-36.72 25.19,-36.72 19.19,-30.72 19.19,-24.72 19.19,-24.72 19.19,-12 19.19,-12 19.19,-6 25.19,0 31.19,0 31.19,0 106.21,0 106.21,0 112.21,0 118.21,-6 118.21,-12 118.21,-12 118.21,-24.72 118.21,-24.72 118.21,-30.72 112.21,-36.72 106.21,-36.72"/>
+<text xml:space="preserve" text-anchor="start" x="32.87" y="-14.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Controller</text>
+</a>
+</g>
+</g>
+</g>
+</svg>
+
+<p class="legend">The data path follows the arrows. The controller applies user actions to the query, not to the source records.</p></div>
+<details class="directory"><summary>Diagram index · 3 figures</summary><div><a href="#fig-data-flow">From retained evidence to a dashboard</a>
+<a href="#fig-dashboard">Query, calculation and presentation</a>
+<a href="#fig-dashboard-mvc">Dashboard controller and views</a></div></details>
+<div class="book">
+<nav aria-label="On this page" class="contents"><a href="#map">↑ System map</a>
+<a href="#source"><span>01</span>Prepared data</a>
+<a href="#query"><span>02</span>Query</a>
+<a href="#model"><span>03</span>Analysis model</a>
+<a href="#guide"><span>04</span>Comparison</a>
+<a href="#controller"><span>05</span>Controller</a>
+<button type="button" class="print">Print guide</button></nav>
+<div class="chapters">
+<section class="chapter" tabindex="-1" id="source"><div class="marker"><small>01 / Prepared data</small><a href="#map">Map ↑</a></div>
+<h2>What reaches the browser?</h2>
+<p>Preparation establishes the source population upstream. The browser opens a versioned product and applies its own settings. Switching charts should change the question, not silently replace the dataset.</p><figure class="plate" id="fig-data-flow"><a class="enlarge" href="figures/data-flow.svg" aria-label="Inspect From retained evidence to a dashboard"><img loading="lazy" src="figures/data-flow.svg" alt="From retained evidence to a dashboard"><span>Inspect diagram</span></a><figcaption><small>Source and read boundaries</small><h3>From retained evidence to a dashboard</h3><p>The loader locates original objects. The inventory checks membership. Preparation publishes the dataset. The client reads its pinned revision; models and views stay downstream.</p></figcaption></figure><a class="jump" href="quantum-system.html#prepare">Inspect the preparation contract →</a>
+</section>
+<section class="chapter" tabindex="-1" id="query"><div class="marker"><small>02 / Query</small><a href="#map">Map ↑</a></div>
+<h2>Apply a selection without inventing a cohort</h2>
+<p>Read the dataset identity and applied filters together. A request for grouped results should show the replay groups that actually exist in each comparison column.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Recorded membership reference"><table><thead><tr><th scope="col">Recorded membership</th><th scope="col">Display</th><th scope="col">Incorrect behavior</th></tr></thead><tbody><tr><th scope="row">T only</th><td>T</td><td>Inventing a combined group</td></tr><tr><th scope="row">Tb only</th><td>Tb</td><td>Leaving a valid panel blank</td></tr><tr><th scope="row">Separate T and Tb</th><td>Two groups</td><td>Averaging without an agreed rule</td></tr><tr><th scope="row">Recorded combined group</th><td>Combined group</td><td>Splitting a summary into invented individual values</td></tr></tbody></table></div>
+<aside class="call"><strong>Resolved display defect.</strong> A grouped view looked only for a combined key. The source contained Tb alone. Selecting Tb exposed the data. Reading the actual group keys restored three panels across 1,800 recorded P100 outcomes. That repair changed display logic, not the science.</aside><p class="scope">This P100 regression case is separate from the P165 comparison below.</p>
+</section>
+<section class="chapter" tabindex="-1" id="model"><div class="marker"><small>03 / Analysis model</small><a href="#map">Map ↑</a></div>
+<h2>Read the denominator</h2>
+<p>For a prefix of <i>n</i> decisions, reward per frame is cumulative reward divided by <i>n</i>. For eight routes with counts <i>c</i>, the route-selection Jain index is:</p><pre>J (%) = 100 × (Σ cᵢ)² / (8 × Σ cᵢ²)</pre>
+<p>Keep unused routes in the vector. A single route carrying all selections gives 12.5%; equal use gives 100%. With no selections the ratio is undefined.</p>
+<figure class="plate" id="fig-dashboard"><a class="enlarge" href="dashboard.svg" aria-label="Inspect Query, calculation and presentation"><img loading="lazy" src="dashboard.svg" alt="Query, calculation and presentation"><span>Inspect diagram</span></a><figcaption><small>Dashboard data-flow excerpt</small><h3>Query, calculation and presentation</h3><p>The query fixes the population. The model computes supported measures. The view exposes values and definitions without changing the underlying records.</p></figcaption></figure>
+<aside class="call"><strong>Why two measures?</strong> Reward describes an objective. Route balance describes the distribution of choices. Neither measures whether every eligible request received service.</aside>
+</section>
+<section class="chapter" tabindex="-1" id="guide"><div class="marker"><small>04 / Comparison</small><a href="#map">Map ↑</a></div>
+<h2>Inspect the matched histories</h2>
 <article class="card excerpt"><p class="eyebrow">Recorded example · P165 / Default / T / 1× / Adaptive / position 4</p><h3>Which policy earns more, and where does it send traffic?</h3><p>Read down each column. Each bar shows the share of decisions assigned to one route. R1–R8 follow the stored route order. Expand a shorter interval to see how the distribution developed within the same run.</p>
 <details open><summary>First 10,000 frames · route selections</summary><div class="grid2"><div><h4>iCPursuit</h4><p>0.2686 reward/frame · 83.16% Jain</p><div class="route"><span>R1</span><meter min="0" max="10000" value="1862" aria-label="Route 1 selections"></meter><span>1862</span></div><div class="route"><span>R2</span><meter min="0" max="10000" value="2348" aria-label="Route 2 selections"></meter><span>2348</span></div><div class="route"><span>R3</span><meter min="0" max="10000" value="1132" aria-label="Route 3 selections"></meter><span>1132</span></div><div class="route"><span>R4</span><meter min="0" max="10000" value="869" aria-label="Route 4 selections"></meter><span>869</span></div><div class="route"><span>R5</span><meter min="0" max="10000" value="683" aria-label="Route 5 selections"></meter><span>683</span></div><div class="route"><span>R6</span><meter min="0" max="10000" value="1416" aria-label="Route 6 selections"></meter><span>1416</span></div><div class="route"><span>R7</span><meter min="0" max="10000" value="1085" aria-label="Route 7 selections"></meter><span>1085</span></div><div class="route"><span>R8</span><meter min="0" max="10000" value="605" aria-label="Route 8 selections"></meter><span>605</span></div></div><div><h4>iCEpochGreedy</h4><p>0.2963 reward/frame · 12.99% Jain</p><div class="route"><span>R1</span><meter min="0" max="10000" value="19" aria-label="Route 1 selections"></meter><span>19</span></div><div class="route"><span>R2</span><meter min="0" max="10000" value="9810" aria-label="Route 2 selections"></meter><span>9810</span></div><div class="route"><span>R3</span><meter min="0" max="10000" value="5" aria-label="Route 3 selections"></meter><span>5</span></div><div class="route"><span>R4</span><meter min="0" max="10000" value="6" aria-label="Route 4 selections"></meter><span>6</span></div><div class="route"><span>R5</span><meter min="0" max="10000" value="18" aria-label="Route 5 selections"></meter><span>18</span></div><div class="route"><span>R6</span><meter min="0" max="10000" value="14" aria-label="Route 6 selections"></meter><span>14</span></div><div class="route"><span>R7</span><meter min="0" max="10000" value="111" aria-label="Route 7 selections"></meter><span>111</span></div><div class="route"><span>R8</span><meter min="0" max="10000" value="17" aria-label="Route 8 selections"></meter><span>17</span></div></div></div></details>
 <details><summary>First 5,000 frames · route selections</summary><div class="grid2"><div><h4>iCPursuit</h4><p>0.2656 reward/frame · 90.42% Jain</p><div class="route"><span>R1</span><meter min="0" max="5000" value="811" aria-label="Route 1 selections"></meter><span>811</span></div><div class="route"><span>R2</span><meter min="0" max="5000" value="1003" aria-label="Route 2 selections"></meter><span>1003</span></div><div class="route"><span>R3</span><meter min="0" max="5000" value="494" aria-label="Route 3 selections"></meter><span>494</span></div><div class="route"><span>R4</span><meter min="0" max="5000" value="514" aria-label="Route 4 selections"></meter><span>514</span></div><div class="route"><span>R5</span><meter min="0" max="5000" value="437" aria-label="Route 5 selections"></meter><span>437</span></div><div class="route"><span>R6</span><meter min="0" max="5000" value="772" aria-label="Route 6 selections"></meter><span>772</span></div><div class="route"><span>R7</span><meter min="0" max="5000" value="602" aria-label="Route 7 selections"></meter><span>602</span></div><div class="route"><span>R8</span><meter min="0" max="5000" value="367" aria-label="Route 8 selections"></meter><span>367</span></div></div><div><h4>iCEpochGreedy</h4><p>0.2955 reward/frame · 13.38% Jain</p><div class="route"><span>R1</span><meter min="0" max="5000" value="17" aria-label="Route 1 selections"></meter><span>17</span></div><div class="route"><span>R2</span><meter min="0" max="5000" value="4832" aria-label="Route 2 selections"></meter><span>4832</span></div><div class="route"><span>R3</span><meter min="0" max="5000" value="4" aria-label="Route 3 selections"></meter><span>4</span></div><div class="route"><span>R4</span><meter min="0" max="5000" value="5" aria-label="Route 4 selections"></meter><span>5</span></div><div class="route"><span>R5</span><meter min="0" max="5000" value="10" aria-label="Route 5 selections"></meter><span>10</span></div><div class="route"><span>R6</span><meter min="0" max="5000" value="9" aria-label="Route 6 selections"></meter><span>9</span></div><div class="route"><span>R7</span><meter min="0" max="5000" value="107" aria-label="Route 7 selections"></meter><span>107</span></div><div class="route"><span>R8</span><meter min="0" max="5000" value="16" aria-label="Route 8 selections"></meter><span>16</span></div></div></div></details>
 <details><summary>First 1,000 frames · route selections</summary><div class="grid2"><div><h4>iCPursuit</h4><p>0.2653 reward/frame · 95.58% Jain</p><div class="route"><span>R1</span><meter min="0" max="1000" value="154" aria-label="Route 1 selections"></meter><span>154</span></div><div class="route"><span>R2</span><meter min="0" max="1000" value="167" aria-label="Route 2 selections"></meter><span>167</span></div><div class="route"><span>R3</span><meter min="0" max="1000" value="125" aria-label="Route 3 selections"></meter><span>125</span></div><div class="route"><span>R4</span><meter min="0" max="1000" value="102" aria-label="Route 4 selections"></meter><span>102</span></div><div class="route"><span>R5</span><meter min="0" max="1000" value="97" aria-label="Route 5 selections"></meter><span>97</span></div><div class="route"><span>R6</span><meter min="0" max="1000" value="151" aria-label="Route 6 selections"></meter><span>151</span></div><div class="route"><span>R7</span><meter min="0" max="1000" value="110" aria-label="Route 7 selections"></meter><span>110</span></div><div class="route"><span>R8</span><meter min="0" max="1000" value="94" aria-label="Route 8 selections"></meter><span>94</span></div></div><div><h4>iCEpochGreedy</h4><p>0.2884 reward/frame · 16.36% Jain</p><div class="route"><span>R1</span><meter min="0" max="1000" value="9" aria-label="Route 1 selections"></meter><span>9</span></div><div class="route"><span>R2</span><meter min="0" max="1000" value="868" aria-label="Route 2 selections"></meter><span>868</span></div><div class="route"><span>R3</span><meter min="0" max="1000" value="1" aria-label="Route 3 selections"></meter><span>1</span></div><div class="route"><span>R4</span><meter min="0" max="1000" value="3" aria-label="Route 4 selections"></meter><span>3</span></div><div class="route"><span>R5</span><meter min="0" max="1000" value="4" aria-label="Route 5 selections"></meter><span>4</span></div><div class="route"><span>R6</span><meter min="0" max="1000" value="4" aria-label="Route 6 selections"></meter><span>4</span></div><div class="route"><span>R7</span><meter min="0" max="1000" value="103" aria-label="Route 7 selections"></meter><span>103</span></div><div class="route"><span>R8</span><meter min="0" max="1000" value="8" aria-label="Route 8 selections"></meter><span>8</span></div></div></div></details>
 <p><b>Read the result:</b> iCEpochGreedy chose the second route 9,810 times in 10,000 decisions. It earned more reward per frame than iCPursuit, but its route use was much more concentrated. These are nested intervals of one matched case, not three independent experiments.</p></article>
-<figure class="proof"><a href="dashboard.svg" target="_blank" rel="noopener"><img src="dashboard.svg" alt="From selection to chart: Check the applied selection and revision before interpreting a chart. The view displays the calculation; it does not rerun the experiment."></a><figcaption><p class="eyebrow">Dashboard data-flow excerpt</p><h3>From selection to chart</h3><p>Check the applied selection and revision before interpreting a chart. The view displays the calculation; it does not rerun the experiment.</p><a href="dashboard.svg" target="_blank" rel="noopener">Open full diagram ↗</a></figcaption></figure>
-<article class="card excerpt"><p class="eyebrow">Reader documentation · Playback excerpt</p><h3>Why does the chart differ from the current frame?</h3><p>In <strong>Follow checkpoint</strong>, the route maps and learning curves play the selected position; route concentration, baseline metrics and constituent targets summarize positions 1–N.</p><p>At checkpoint 5, compare the map with position 5, and the concentration summary with positions 1 through 5.</p></article>
+<div class="grid2"><div><h4>iCPursuit</h4><p>0.2686 reward/frame · 83.16% Jain</p><div class="route"><span>R1</span><meter min="0" max="10000" value="1862" aria-label="Route 1 selections"></meter><span>1862</span></div><div class="route"><span>R2</span><meter min="0" max="10000" value="2348" aria-label="Route 2 selections"></meter><span>2348</span></div><div class="route"><span>R3</span><meter min="0" max="10000" value="1132" aria-label="Route 3 selections"></meter><span>1132</span></div><div class="route"><span>R4</span><meter min="0" max="10000" value="869" aria-label="Route 4 selections"></meter><span>869</span></div><div class="route"><span>R5</span><meter min="0" max="10000" value="683" aria-label="Route 5 selections"></meter><span>683</span></div><div class="route"><span>R6</span><meter min="0" max="10000" value="1416" aria-label="Route 6 selections"></meter><span>1416</span></div><div class="route"><span>R7</span><meter min="0" max="10000" value="1085" aria-label="Route 7 selections"></meter><span>1085</span></div><div class="route"><span>R8</span><meter min="0" max="10000" value="605" aria-label="Route 8 selections"></meter><span>605</span></div></div><div><h4>iCEpochGreedy</h4><p>0.2963 reward/frame · 12.99% Jain</p><div class="route"><span>R1</span><meter min="0" max="10000" value="19" aria-label="Route 1 selections"></meter><span>19</span></div><div class="route"><span>R2</span><meter min="0" max="10000" value="9810" aria-label="Route 2 selections"></meter><span>9810</span></div><div class="route"><span>R3</span><meter min="0" max="10000" value="5" aria-label="Route 3 selections"></meter><span>5</span></div><div class="route"><span>R4</span><meter min="0" max="10000" value="6" aria-label="Route 4 selections"></meter><span>6</span></div><div class="route"><span>R5</span><meter min="0" max="10000" value="18" aria-label="Route 5 selections"></meter><span>18</span></div><div class="route"><span>R6</span><meter min="0" max="10000" value="14" aria-label="Route 6 selections"></meter><span>14</span></div><div class="route"><span>R7</span><meter min="0" max="10000" value="111" aria-label="Route 7 selections"></meter><span>111</span></div><div class="route"><span>R8</span><meter min="0" max="10000" value="17" aria-label="Route 8 selections"></meter><span>17</span></div></div></div></details>
+<details><summary>First 5,000 frames · route selections</summary><div class="grid2"><div><h4>iCPursuit</h4><p>0.2656 reward/frame · 90.42% Jain</p><div class="route"><span>R1</span><meter min="0" max="5000" value="811" aria-label="Route 1 selections"></meter><span>811</span></div><div class="route"><span>R2</span><meter min="0" max="5000" value="1003" aria-label="Route 2 selections"></meter><span>1003</span></div><div class="route"><span>R3</span><meter min="0" max="5000" value="494" aria-label="Route 3 selections"></meter><span>494</span></div><div class="route"><span>R4</span><meter min="0" max="5000" value="514" aria-label="Route 4 selections"></meter><span>514</span></div><div class="route"><span>R5</span><meter min="0" max="5000" value="437" aria-label="Route 5 selections"></meter><span>437</span></div><div class="route"><span>R6</span><meter min="0" max="5000" value="772" aria-label="Route 6 selections"></meter><span>772</span></div><div class="route"><span>R7</span><meter min="0" max="5000" value="602" aria-label="Route 7 selections"></meter><span>602</span></div><div class="route"><span>R8</span><meter min="0" max="5000" value="367" aria-label="Route 8 selections"></meter><span>367</span></div></div><div><h4>iCEpochGreedy</h4><p>0.2955 reward/frame · 13.38% Jain</p><div class="route"><span>R1</span><meter min="0" max="5000" value="17" aria-label="Route 1 selections"></meter><span>17</span></div><div class="route"><span>R2</span><meter min="0" max="5000" value="4832" aria-label="Route 2 selections"></meter><span>4832</span></div><div class="route"><span>R3</span><meter min="0" max="5000" value="4" aria-label="Route 3 selections"></meter><span>4</span></div><div class="route"><span>R4</span><meter min="0" max="5000" value="5" aria-label="Route 4 selections"></meter><span>5</span></div><div class="route"><span>R5</span><meter min="0" max="5000" value="10" aria-label="Route 5 selections"></meter><span>10</span></div><div class="route"><span>R6</span><meter min="0" max="5000" value="9" aria-label="Route 6 selections"></meter><span>9</span></div><div class="route"><span>R7</span><meter min="0" max="5000" value="107" aria-label="Route 7 selections"></meter><span>107</span></div><div class="route"><span>R8</span><meter min="0" max="5000" value="16" aria-label="Route 8 selections"></meter><span>16</span></div></div></div></details>
+<details><summary>First 1,000 frames · route selections</summary><div class="grid2"><div><h4>iCPursuit</h4><p>0.2653 reward/frame · 95.58% Jain</p><div class="route"><span>R1</span><meter min="0" max="1000" value="154" aria-label="Route 1 selections"></meter><span>154</span></div><div class="route"><span>R2</span><meter min="0" max="1000" value="167" aria-label="Route 2 selections"></meter><span>167</span></div><div class="route"><span>R3</span><meter min="0" max="1000" value="125" aria-label="Route 3 selections"></meter><span>125</span></div><div class="route"><span>R4</span><meter min="0" max="1000" value="102" aria-label="Route 4 selections"></meter><span>102</span></div><div class="route"><span>R5</span><meter min="0" max="1000" value="97" aria-label="Route 5 selections"></meter><span>97</span></div><div class="route"><span>R6</span><meter min="0" max="1000" value="151" aria-label="Route 6 selections"></meter><span>151</span></div><div class="route"><span>R7</span><meter min="0" max="1000" value="110" aria-label="Route 7 selections"></meter><span>110</span></div><div class="route"><span>R8</span><meter min="0" max="1000" value="94" aria-label="Route 8 selections"></meter><span>94</span></div></div><div><h4>iCEpochGreedy</h4><p>0.2884 reward/frame · 16.36% Jain</p><div class="route"><span>R1</span><meter min="0" max="1000" value="9" aria-label="Route 1 selections"></meter><span>9</span></div><div class="route"><span>R2</span><meter min="0" max="1000" value="868" aria-label="Route 2 selections"></meter><span>868</span></div><div class="route"><span>R3</span><meter min="0" max="1000" value="1" aria-label="Route 3 selections"></meter><span>1</span></div><div class="route"><span>R4</span><meter min="0" max="1000" value="3" aria-label="Route 4 selections"></meter><span>3</span></div><div class="route"><span>R5</span><meter min="0" max="1000" value="4" aria-label="Route 5 selections"></meter><span>4</span></div><div class="route"><span>R6</span><meter min="0" max="1000" value="4" aria-label="Route 6 selections"></meter><span>4</span></div><div class="route"><span>R7</span><meter min="0" max="1000" value="103" aria-label="Route 7 selections"></meter><span>103</span></div><div class="route"><span>R8</span><meter min="0" max="1000" value="8" aria-label="Route 8 selections"></meter><span>8</span></div></div></div></details>
+<p><b>Read the result:</b> iCEpochGreedy chose the second route 9,810 times in 10,000 decisions. It earned more reward per frame than iCPursuit, but its route use was much more concentrated. These are nested intervals of one matched case, not three independent experiments.</p></article>
 <div class="grid2"><article class="card"><p class="eyebrow">User guide</p><h3>Make a controlled comparison</h3><ol><li>Start with all 10,000 frames above. Check that each column totals 10,000.</li><li>Compare reward per frame, then compare route balance. Keep all eight routes, including any with zero selections.</li><li>Expand the first 1,000 frames. Compare the second route’s share, not its raw count, across the two intervals.</li><li>For other replays, verify that matched route histories exist before comparing balance. The outcome CSV alone cannot supply it.</li></ol></article>
 <article class="card"><p class="eyebrow">Strategy</p><h3>Explain the limit of each metric</h3><p>Reward per frame measures utility under the experiment’s reward definition. A higher Jain index indicates a more even distribution of route selections. Neither tells you how many eligible requests went unserved.</p><h4>How to report a trade-off</h4><p>If the higher-reward policy has the lower index, describe the result as higher reward with less even route selection for that filter set. Avoid calling either policy universally better.</p><p>I put the filters before the interpretation so another reader can reconstruct the comparison. To evaluate access to service, they would need a separate count of eligible requests and their outcomes.</p></article></div>
-<div class="actions"><a class="btn" href="index.html">← Overview</a><a class="btn" href="#main" onclick="window.print();return false">Print this sample</a><a class="btn primary" href="web-qa.html">Web Application →</a></div></div></section>
+
+</section>
+<section class="chapter" tabindex="-1" id="controller"><div class="marker"><small>05 / Controller</small><a href="#map">Map ↑</a></div>
+<h2>Replay and controller behavior</h2>
+<figure class="plate" id="fig-dashboard-mvc"><a class="enlarge" href="figures/dashboard-mvc.svg" aria-label="Inspect Dashboard controller and views"><img loading="lazy" src="figures/dashboard-mvc.svg" alt="Dashboard controller and views"><span>Inspect diagram</span></a><figcaption><small>MVC design</small><h3>Dashboard controller and views</h3><p>User actions return to the controller. The query applies settings to a shared source. The model computes transient results, and the view renders them.</p></figcaption></figure><article class="card excerpt"><p class="eyebrow">Reader documentation · Playback excerpt</p><h3>Why does the chart differ from the current frame?</h3><p>In <strong>Follow checkpoint</strong>, the route maps and learning curves play the selected position; route concentration, baseline metrics and constituent targets summarize positions 1–N.</p><p>At checkpoint 5, compare the map with position 5, and the concentration summary with positions 1 through 5.</p></article>
+<p class="scope">The playback example describes the checkpoint view. The frame intervals above are prefixes within one run.</p>
+</section>
+<div class="references"><h3>Source notes</h3><p>Dashboard analysis design · Prepared-data flow · Recorded replay panel correction · P165 native histories.</p></div>
+<div class="actions"><a class="btn" href="index.html">← Overview</a><a class="btn primary" href="web-qa.html">Web Application →</a></div>
+</div></div>
+<dialog id="viewer" aria-labelledby="figure-title"><div class="tools"><strong id="figure-title"></strong><button data-step="-1" aria-label="Zoom out">−</button><button data-step="1" aria-label="Zoom in">+</button><button id="fit">Fit</button><a id="original" target="_blank" rel="noopener">Open SVG</a><button id="close" autofocus>Close</button></div><div class="pan" tabindex="0" role="region" aria-label="Diagram, scroll to pan"><img alt="" draggable="false"></div></dialog>
 </main><footer class="footer"><div class="wrap"><strong>Piter Garcia</strong>Technical documentation &amp; strategy</div></footer></body></html>

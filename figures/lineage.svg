@@ -1,0 +1,145 @@
+<svg width="659pt" height="455pt"
+ viewBox="0.00 0.00 659.00 455.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(8.64 446.48)">
+<title>architecture</title>
+<g id="edge1" class="edge">
+<title>oltp&#45;&gt;reads</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M435.1,-401.85C468.6,-390.87 508.54,-373.78 538.22,-348.72 553.57,-335.75 565.46,-316.33 573.3,-300.76"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="575.22,-302.02 576,-295.18 571.12,-300.04 575.22,-302.02"/>
+<text xml:space="preserve" text-anchor="middle" x="529.14" y="-371.32" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">by date</text>
+</g>
+<g id="edge2" class="edge">
+<title>oltp&#45;&gt;refresh</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M338.68,-400.64C314.39,-386.9 280.69,-367.84 254.79,-353.18"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="256.13,-351.33 249.36,-350.11 253.89,-355.29 256.13,-351.33"/>
+<text xml:space="preserve" text-anchor="middle" x="317.11" y="-371.32" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">today</text>
+</g>
+<g id="edge8" class="edge">
+<title>oltp&#45;&gt;api</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M370.27,-400.92C370.44,-348.93 370.94,-195.57 371.13,-134.25"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="373.41,-134.63 371.15,-128.12 368.86,-134.61 373.41,-134.63"/>
+<text xml:space="preserve" text-anchor="middle" x="385.08" y="-271.04" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">totals</text>
+</g>
+<g id="edge7" class="edge">
+<title>reads&#45;&gt;api</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M580.08,-255.75C575.94,-240.26 568.55,-217.71 557.22,-200.56 537.33,-170.47 529.56,-162.69 498.22,-144.84 485.15,-137.4 470.45,-131.38 455.8,-126.55"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="456.84,-124.49 449.96,-124.7 455.47,-128.83 456.84,-124.49"/>
+<text xml:space="preserve" text-anchor="middle" x="608.05" y="-215.32" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">cached peak</text>
+</g>
+<g id="edge3" class="edge">
+<title>refresh&#45;&gt;daily</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M187.41,-311.57C181.4,-306.38 175.87,-300.15 172.52,-293 156.47,-258.76 174.7,-215.67 189.95,-189.04"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="191.81,-190.36 193.17,-183.61 187.9,-188.03 191.81,-190.36"/>
+<text xml:space="preserve" text-anchor="middle" x="200.87" y="-271.04" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">recompute</text>
+</g>
+<g id="edge4" class="edge">
+<title>refresh&#45;&gt;snapshot</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M163.98,-313.94C152.11,-308.68 140.25,-301.82 130.86,-293 100.49,-264.47 82.27,-218.54 73.25,-189.93"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="75.46,-189.37 71.4,-183.81 71.11,-190.69 75.46,-189.37"/>
+<text xml:space="preserve" text-anchor="middle" x="145.54" y="-271.04" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">count</text>
+</g>
+<g id="edge5" class="edge">
+<title>refresh&#45;&gt;velocity</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M224.73,-311.78C233.45,-293.77 247.09,-265.62 256.96,-245.22"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="258.94,-246.37 259.72,-239.53 254.84,-244.38 258.94,-246.37"/>
+<text xml:space="preserve" text-anchor="middle" x="269.23" y="-271.04" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">current</text>
+</g>
+<g id="edge12" class="edge">
+<title>daily&#45;&gt;quality</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" stroke-dasharray="5,2" d="M204.6,-144.4C202.33,-119.46 198.19,-73.96 195.57,-45.26"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="197.84,-45.09 194.99,-38.82 193.31,-45.5 197.84,-45.09"/>
+<text xml:space="preserve" text-anchor="middle" x="226.7" y="-103.88" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">definition</text>
+</g>
+<g id="edge13" class="edge">
+<title>snapshot&#45;&gt;quality</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" stroke-dasharray="5,2" d="M82.04,-144.4C104.79,-118.81 146.78,-71.59 172.14,-43.07"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="173.71,-44.72 176.33,-38.35 170.31,-41.7 173.71,-44.72"/>
+<text xml:space="preserve" text-anchor="middle" x="156.08" y="-103.88" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">undefined</text>
+</g>
+<g id="edge9" class="edge">
+<title>velocity&#45;&gt;api</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M277.68,-200.2C285.82,-184.41 299.28,-161.31 315.53,-144.84 320.42,-139.88 326.11,-135.23 331.94,-131.03"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="333.18,-132.94 337.25,-127.39 330.6,-129.19 333.18,-132.94"/>
+<text xml:space="preserve" text-anchor="middle" x="332.87" y="-159.6" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">render</text>
+</g>
+<g id="edge6" class="edge">
+<title>middleware&#45;&gt;activity</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M477.22,-311.78C477.22,-294.01 477.22,-266.36 477.22,-246.04"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="479.49,-246.22 477.22,-239.72 474.94,-246.22 479.49,-246.22"/>
+<text xml:space="preserve" text-anchor="middle" x="494.89" y="-271.04" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">events</text>
+</g>
+<g id="edge10" class="edge">
+<title>activity&#45;&gt;api</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M460.19,-200.34C442.29,-181.86 414.03,-152.68 394.17,-132.18"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="396.03,-130.83 389.87,-127.74 392.76,-133.99 396.03,-130.83"/>
+<text xml:space="preserve" text-anchor="middle" x="465.92" y="-159.6" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">freshness</text>
+</g>
+<g id="edge11" class="edge">
+<title>api&#45;&gt;dashboard</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M371.42,-88.85C371.56,-76.42 371.76,-59.55 371.92,-45.55"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="374.19,-45.68 371.99,-39.15 369.64,-45.63 374.19,-45.68"/>
+<text xml:space="preserve" text-anchor="middle" x="395.12" y="-59.32" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">compare</text>
+</g>
+<g id="edge14" class="edge">
+<title>api&#45;&gt;quality</title>
+<path fill="none" stroke="#56758b" stroke-width="1.25" stroke-dasharray="5,2" d="M334.77,-88.64C306.45,-74.78 267.07,-55.51 237.04,-40.81"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="238.16,-38.82 231.32,-38.01 236.16,-42.91 238.16,-38.82"/>
+<text xml:space="preserve" text-anchor="middle" x="319.23" y="-59.32" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">undefined</text>
+</g>
+<g id="node1" class="node">
+<title>oltp</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M422.75,-437.84C422.75,-437.84 317.68,-437.84 317.68,-437.84 311.68,-437.84 305.68,-431.84 305.68,-425.84 305.68,-425.84 305.68,-413.12 305.68,-413.12 305.68,-407.12 311.68,-401.12 317.68,-401.12 317.68,-401.12 422.75,-401.12 422.75,-401.12 428.75,-401.12 434.75,-407.12 434.75,-413.12 434.75,-413.12 434.75,-425.84 434.75,-425.84 434.75,-431.84 428.75,-437.84 422.75,-437.84"/>
+<text xml:space="preserve" text-anchor="middle" x="370.22" y="-414.98" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Source records</text>
+</g>
+<g id="node2" class="node">
+<title>reads</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M626.34,-293C626.34,-293 542.1,-293 542.1,-293 536.1,-293 530.1,-287 530.1,-281 530.1,-281 530.1,-268.28 530.1,-268.28 530.1,-262.28 536.1,-256.28 542.1,-256.28 542.1,-256.28 626.34,-256.28 626.34,-256.28 632.34,-256.28 638.34,-262.28 638.34,-268.28 638.34,-268.28 638.34,-281 638.34,-281 638.34,-287 632.34,-293 626.34,-293"/>
+<text xml:space="preserve" text-anchor="middle" x="584.22" y="-270.14" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Live queries</text>
+</g>
+<g id="node3" class="node">
+<title>refresh</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M256.25,-348.72C256.25,-348.72 176.18,-348.72 176.18,-348.72 170.18,-348.72 164.18,-342.72 164.18,-336.72 164.18,-336.72 164.18,-324 164.18,-324 164.18,-318 170.18,-312 176.18,-312 176.18,-312 256.25,-312 256.25,-312 262.25,-312 268.25,-318 268.25,-324 268.25,-324 268.25,-336.72 268.25,-336.72 268.25,-342.72 262.25,-348.72 256.25,-348.72"/>
+<text xml:space="preserve" text-anchor="middle" x="216.22" y="-325.86" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Refresh job</text>
+</g>
+<g id="node4" class="node">
+<title>daily</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M263.32,-181.56C263.32,-181.56 149.11,-181.56 149.11,-181.56 143.11,-181.56 137.11,-175.56 137.11,-169.56 137.11,-169.56 137.11,-156.84 137.11,-156.84 137.11,-150.84 143.11,-144.84 149.11,-144.84 149.11,-144.84 263.32,-144.84 263.32,-144.84 269.32,-144.84 275.32,-150.84 275.32,-156.84 275.32,-156.84 275.32,-169.56 275.32,-169.56 275.32,-175.56 269.32,-181.56 263.32,-181.56"/>
+<text xml:space="preserve" text-anchor="middle" x="206.22" y="-158.7" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Daily summaries</text>
+</g>
+<g id="node5" class="node">
+<title>snapshot</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M120.43,-181.56C120.43,-181.56 12,-181.56 12,-181.56 6,-181.56 0,-175.56 0,-169.56 0,-169.56 0,-156.84 0,-156.84 0,-150.84 6,-144.84 12,-144.84 12,-144.84 120.43,-144.84 120.43,-144.84 126.43,-144.84 132.43,-150.84 132.43,-156.84 132.43,-156.84 132.43,-169.56 132.43,-169.56 132.43,-175.56 126.43,-181.56 120.43,-181.56"/>
+<text xml:space="preserve" text-anchor="middle" x="66.22" y="-158.7" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Dated snapshot</text>
+</g>
+<g id="node6" class="node">
+<title>velocity</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M316.75,-237.28C316.75,-237.28 221.69,-237.28 221.69,-237.28 215.69,-237.28 209.69,-231.28 209.69,-225.28 209.69,-225.28 209.69,-212.56 209.69,-212.56 209.69,-206.56 215.69,-200.56 221.69,-200.56 221.69,-200.56 316.75,-200.56 316.75,-200.56 322.75,-200.56 328.75,-206.56 328.75,-212.56 328.75,-212.56 328.75,-225.28 328.75,-225.28 328.75,-231.28 322.75,-237.28 316.75,-237.28"/>
+<text xml:space="preserve" text-anchor="middle" x="269.22" y="-214.42" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Activity peaks</text>
+</g>
+<g id="node7" class="node">
+<title>middleware</title>
+<polygon fill="none" stroke="#609b99" stroke-width="1.2" points="524.68,-348.72 429.76,-348.72 429.76,-312 524.68,-312 524.68,-348.72"/>
+<text xml:space="preserve" text-anchor="middle" x="477.22" y="-325.86" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">aggregate</text>
+</g>
+<g id="node8" class="node">
+<title>activity</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M531.42,-237.28C531.42,-237.28 423.01,-237.28 423.01,-237.28 417.01,-237.28 411.01,-231.28 411.01,-225.28 411.01,-225.28 411.01,-212.56 411.01,-212.56 411.01,-206.56 417.01,-200.56 423.01,-200.56 423.01,-200.56 531.42,-200.56 531.42,-200.56 537.42,-200.56 543.42,-206.56 543.42,-212.56 543.42,-212.56 543.42,-225.28 543.42,-225.28 543.42,-231.28 537.42,-237.28 531.42,-237.28"/>
+<text xml:space="preserve" text-anchor="middle" x="477.22" y="-214.42" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Hourly counters</text>
+</g>
+<g id="node9" class="node">
+<title>api</title>
+<path fill="#eaf6f3" stroke="#609b99" stroke-width="1.2" d="M435.84,-125.84C435.84,-125.84 306.59,-125.84 306.59,-125.84 300.59,-125.84 294.59,-119.84 294.59,-113.84 294.59,-113.84 294.59,-101.12 294.59,-101.12 294.59,-95.12 300.59,-89.12 306.59,-89.12 306.59,-89.12 435.84,-89.12 435.84,-89.12 441.84,-89.12 447.84,-95.12 447.84,-101.12 447.84,-101.12 447.84,-113.84 447.84,-113.84 447.84,-119.84 441.84,-125.84 435.84,-125.84"/>
+<text xml:space="preserve" text-anchor="middle" x="371.22" y="-102.98" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Statistics response</text>
+</g>
+<g id="node10" class="node">
+<title>dashboard</title>
+<polygon fill="none" stroke="#609b99" stroke-width="1.2" points="406.32,-36.72 338.11,-36.72 338.11,0 406.32,0 406.32,-36.72"/>
+<text xml:space="preserve" text-anchor="middle" x="372.22" y="-13.86" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">derive</text>
+</g>
+<g id="node11" class="node">
+<title>quality</title>
+<path fill="#fff1d9" stroke="#609b99" stroke-width="1.2" d="M299.12,-36.72C299.12,-36.72 87.32,-36.72 87.32,-36.72 81.32,-36.72 75.32,-30.72 75.32,-24.72 75.32,-24.72 75.32,-12 75.32,-12 75.32,-6 81.32,0 87.32,0 87.32,0 299.12,0 299.12,0 305.12,0 311.12,-6 311.12,-12 311.12,-12 311.12,-24.72 311.12,-24.72 311.12,-30.72 305.12,-36.72 299.12,-36.72"/>
+<text xml:space="preserve" text-anchor="middle" x="193.22" y="-13.86" font-family="Helvetica,sans-Serif" font-size="15.00" fill="#113750">Definition and freshness review</text>
+</g>
+</g>
+</svg>

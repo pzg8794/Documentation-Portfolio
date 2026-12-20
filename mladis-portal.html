@@ -4,26 +4,235 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:,">
-<title>MLADIS Portal · Ledger and CSV exports — Piter Garcia</title>
+<title>MLADIS operations portal — Piter Garcia</title>
 <link rel="stylesheet" href="portfolio-v1.css">
 <link rel="stylesheet" href="portfolio-navigation.css">
 <link rel="stylesheet" href="samples.css">
+<script src="reader.js" defer></script>
 </head>
 <body class="project-page portfolio-overview"><a class="skip" href="#main">Skip to content</a>
 <div class="draftbar"><div class="wrap"><span>DOCUMENTATION PORTFOLIO · PITER GARCIA</span><span>Read-only samples · No sign-in</span></div></div>
 <header class="mast"><div class="wrap"><a class="brand" href="index.html"><span class="monogram" aria-hidden="true">PG</span><span><strong>Piter Garcia</strong><small>Documentation portfolio</small></span></a>
 <nav class="nav" aria-label="Projects"><a href="index.html">Overview</a><a href="mladis-system.html">MLADIS System</a><a aria-current="page" href="mladis-portal.html">MLADIS Portal</a><a href="quantum-system.html">Quantum System</a><a href="quantum-portal.html">Quantum Portal</a><a href="web-qa.html">Web Application</a></nav></div></header>
-<main id="main">
-<section class="section" id="export"><div class="wrap">
-<div class="section-head"><div><p class="eyebrow">02 / MLADIS Portal · Export guide</p><h1>Export the right work orders</h1></div><p>The summary and the exported file can show different counts. Check the filters, status tab and row selection before reporting missing orders.</p></div>
-<div class="grid2 excerpt"><article class="card"><p class="eyebrow">My approach</p><p>I document the population behind each number first. Filters, status tabs, pagination and checked rows answer four different questions.</p></article><article class="card"><p class="eyebrow">Worked result</p><p>Worked example: 12 ledger entries, 9 open orders, 8 visible on page one and 2 selected. Each count is correct for a different scope.</p></article></div>
+<main id="main" class="wrap manual">
+<header class="intro"><div><p class="eyebrow">02 / MLADIS Portal</p><h1>MLADIS operations portal</h1></div><p>Follow a staff reservation request from the availability check to the guest record. See which views share data, when a selection becomes stale, and what a successful save actually creates.</p></header>
+<div class="atlas " id="map">
+<div class="map-head"><h2>System map</h2><p>Select a component to explore it</p></div>
+<svg class="map" role="group" aria-label="MLADIS Portal diagram" width="839pt" height="175pt"
+ viewBox="0.00 0.00 839.00 175.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g class="graph" transform="scale(1 1) rotate(0) translate(8.64 166.36)">
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M132.51,-97.36C154.72,-97.36 179.87,-97.36 203.37,-97.36"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="203.22,-99.64 209.72,-97.36 203.22,-95.09 203.22,-99.64"/>
+<text xml:space="preserve" text-anchor="middle" x="172.14" y="-100.96" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">recheck</text>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M366.59,-110.25C388.08,-113.87 411.45,-117.82 432.95,-121.44"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="432.43,-123.66 439.22,-122.5 433.19,-119.18 432.43,-123.66"/>
+<text xml:space="preserve" text-anchor="middle" x="400.9" y="-121.68" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">link</text>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M366.59,-84.47C386.15,-81.17 407.27,-77.61 427.12,-74.26"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="427.34,-76.53 433.38,-73.21 426.59,-72.04 427.34,-76.53"/>
+<text xml:space="preserve" text-anchor="middle" x="400.9" y="-84.68" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">select</text>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M586,-72.32C608.22,-75.89 632.76,-79.83 655.67,-83.51"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="655.05,-85.72 661.83,-84.5 655.77,-81.23 655.05,-85.72"/>
+<text xml:space="preserve" text-anchor="middle" x="624.83" y="-84.68" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">inspect</text>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M586,-48.4C615.07,-43.73 648.11,-38.42 676.26,-33.9"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="676.53,-36.16 682.58,-32.88 675.8,-31.67 676.53,-36.16"/>
+<text xml:space="preserve" text-anchor="middle" x="624.83" y="-48.77" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#466579">if linked</text>
+</g>
+<g class="node">
+<g><a href="#availability" aria-label="Open Calendar">
+<path fill="#17344e" stroke="#17344e" stroke-width="1.2" d="M120.13,-120.72C120.13,-120.72 12,-120.72 12,-120.72 6,-120.72 0,-114.72 0,-108.72 0,-108.72 0,-86 0,-86 0,-80 6,-74 12,-74 12,-74 120.13,-74 120.13,-74 126.13,-74 132.13,-80 132.13,-86 132.13,-86 132.13,-108.72 132.13,-108.72 132.13,-114.72 126.13,-120.72 120.13,-120.72"/>
+<text xml:space="preserve" text-anchor="start" x="33.97" y="-98.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="white">Calendar</text>
+<text xml:space="preserve" text-anchor="start" x="13.68" y="-85.66" font-family="Helvetica,sans-Serif" font-size="13.00" fill="white">Physical inventory</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#entry" aria-label="Open Reservation entry">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M354.22,-120.72C354.22,-120.72 224.15,-120.72 224.15,-120.72 218.15,-120.72 212.15,-114.72 212.15,-108.72 212.15,-108.72 212.15,-86 212.15,-86 212.15,-80 218.15,-74 224.15,-74 224.15,-74 354.22,-74 354.22,-74 360.22,-74 366.22,-80 366.22,-86 366.22,-86 366.22,-108.72 366.22,-108.72 366.22,-114.72 360.22,-120.72 354.22,-120.72"/>
+<text xml:space="preserve" text-anchor="start" x="225.83" y="-98.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Reservation entry</text>
+<text xml:space="preserve" text-anchor="start" x="230.29" y="-85.66" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Validation · creation</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#guest" aria-label="Open Guest directory">
+<path fill="#edf3fa" stroke="#7997b7" stroke-width="1.2" d="M567.64,-157.72C567.64,-157.72 453.41,-157.72 453.41,-157.72 447.41,-157.72 441.41,-151.72 441.41,-145.72 441.41,-145.72 441.41,-123 441.41,-123 441.41,-117 447.41,-111 453.41,-111 453.41,-111 567.64,-111 567.64,-111 573.64,-111 579.64,-117 579.64,-123 579.64,-123 579.64,-145.72 579.64,-145.72 579.64,-151.72 573.64,-157.72 567.64,-157.72"/>
+<text xml:space="preserve" text-anchor="start" x="455.09" y="-135.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Guest directory</text>
+<text xml:space="preserve" text-anchor="start" x="463.2" y="-122.66" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Identity · history</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#reservation" aria-label="Open Reservation view">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M573.49,-83.72C573.49,-83.72 447.57,-83.72 447.57,-83.72 441.57,-83.72 435.57,-77.72 435.57,-71.72 435.57,-71.72 435.57,-49 435.57,-49 435.57,-43 441.57,-37 447.57,-37 447.57,-37 573.49,-37 573.49,-37 579.49,-37 585.49,-43 585.49,-49 585.49,-49 585.49,-71.72 585.49,-71.72 585.49,-77.72 579.49,-83.72 573.49,-83.72"/>
+<text xml:space="preserve" text-anchor="start" x="449.25" y="-61.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Reservation view</text>
+<text xml:space="preserve" text-anchor="start" x="462.48" y="-48.66" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Status · timeline</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#receipts" aria-label="Open Payments &amp; holds">
+<path fill="#edf3fa" stroke="#7997b7" stroke-width="1.2" d="M809.57,-120.72C809.57,-120.72 676.17,-120.72 676.17,-120.72 670.17,-120.72 664.17,-114.72 664.17,-108.72 664.17,-108.72 664.17,-86 664.17,-86 664.17,-80 670.17,-74 676.17,-74 676.17,-74 809.57,-74 809.57,-74 815.57,-74 821.57,-80 821.57,-86 821.57,-86 821.57,-108.72 821.57,-108.72 821.57,-114.72 815.57,-120.72 809.57,-120.72"/>
+<text xml:space="preserve" text-anchor="start" x="677.85" y="-98.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Payments &amp; holds</text>
+<text xml:space="preserve" text-anchor="start" x="704.57" y="-85.66" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Read models</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#export" aria-label="Open Work orders">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M788.73,-46.72C788.73,-46.72 697.01,-46.72 697.01,-46.72 691.01,-46.72 685.01,-40.72 685.01,-34.72 685.01,-34.72 685.01,-12 685.01,-12 685.01,-6 691.01,0 697.01,0 697.01,0 788.73,0 788.73,0 794.73,0 800.73,-6 800.73,-12 800.73,-12 800.73,-34.72 800.73,-34.72 800.73,-40.72 794.73,-46.72 788.73,-46.72"/>
+<text xml:space="preserve" text-anchor="start" x="698.69" y="-24.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Work orders</text>
+<text xml:space="preserve" text-anchor="start" x="701.34" y="-11.66" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Metrics · CSV</text>
+</a>
+</g>
+</g>
+</g>
+</svg>
+
+<svg class="phone" role="group" aria-label="MLADIS Portal diagram" width="397pt" height="278pt"
+ viewBox="0.00 0.00 397.00 278.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g class="graph" transform="scale(1 1) rotate(0) translate(8.64 269.52)">
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M154.11,-223.92C154.11,-215.2 154.11,-204.51 154.11,-194.87"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="156.39,-195.14 154.11,-188.64 151.84,-195.14 156.39,-195.14"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M133.54,-149.2C122.32,-139.6 108.31,-127.61 96.21,-117.27"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="97.95,-115.75 91.53,-113.26 94.99,-119.21 97.95,-115.75"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M174.93,-149.2C186.28,-139.6 200.46,-127.61 212.69,-117.27"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="213.95,-119.18 217.44,-113.25 211.01,-115.71 213.95,-119.18"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M220.26,-74.48C209.55,-64.97 196.17,-53.11 184.58,-42.83"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="186.14,-41.17 179.77,-38.56 183.12,-44.58 186.14,-41.17"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M259.96,-74.48C270.68,-64.97 284.05,-53.11 295.65,-42.83"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="297.11,-44.58 300.46,-38.56 294.09,-41.17 297.11,-44.58"/>
+</g>
+<g class="node">
+<g><a href="#availability" aria-label="Open Calendar">
+<path fill="#17344e" stroke="#17344e" stroke-width="1.2" d="M187.89,-260.88C187.89,-260.88 120.34,-260.88 120.34,-260.88 114.34,-260.88 108.34,-254.88 108.34,-248.88 108.34,-248.88 108.34,-236.16 108.34,-236.16 108.34,-230.16 114.34,-224.16 120.34,-224.16 120.34,-224.16 187.89,-224.16 187.89,-224.16 193.89,-224.16 199.89,-230.16 199.89,-236.16 199.89,-236.16 199.89,-248.88 199.89,-248.88 199.89,-254.88 193.89,-260.88 187.89,-260.88"/>
+<text xml:space="preserve" text-anchor="start" x="122.02" y="-239.02" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="white">Calendar</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#entry" aria-label="Open Reservation entry">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M219.15,-186.16C219.15,-186.16 89.08,-186.16 89.08,-186.16 83.08,-186.16 77.08,-180.16 77.08,-174.16 77.08,-174.16 77.08,-161.44 77.08,-161.44 77.08,-155.44 83.08,-149.44 89.08,-149.44 89.08,-149.44 219.15,-149.44 219.15,-149.44 225.15,-149.44 231.15,-155.44 231.15,-161.44 231.15,-161.44 231.15,-174.16 231.15,-174.16 231.15,-180.16 225.15,-186.16 219.15,-186.16"/>
+<text xml:space="preserve" text-anchor="start" x="90.76" y="-164.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Reservation entry</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#guest" aria-label="Open Guest directory">
+<path fill="#edf3fa" stroke="#7997b7" stroke-width="1.2" d="M126.23,-111.44C126.23,-111.44 12,-111.44 12,-111.44 6,-111.44 0,-105.44 0,-99.44 0,-99.44 0,-86.72 0,-86.72 0,-80.72 6,-74.72 12,-74.72 12,-74.72 126.23,-74.72 126.23,-74.72 132.23,-74.72 138.23,-80.72 138.23,-86.72 138.23,-86.72 138.23,-99.44 138.23,-99.44 138.23,-105.44 132.23,-111.44 126.23,-111.44"/>
+<text xml:space="preserve" text-anchor="start" x="13.68" y="-89.58" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Guest directory</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#reservation" aria-label="Open Reservation view">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M303.07,-111.44C303.07,-111.44 177.16,-111.44 177.16,-111.44 171.16,-111.44 165.16,-105.44 165.16,-99.44 165.16,-99.44 165.16,-86.72 165.16,-86.72 165.16,-80.72 171.16,-74.72 177.16,-74.72 177.16,-74.72 303.07,-74.72 303.07,-74.72 309.07,-74.72 315.07,-80.72 315.07,-86.72 315.07,-86.72 315.07,-99.44 315.07,-99.44 315.07,-105.44 309.07,-111.44 303.07,-111.44"/>
+<text xml:space="preserve" text-anchor="start" x="178.84" y="-89.58" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Reservation view</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#receipts" aria-label="Open Payments &amp; holds">
+<path fill="#edf3fa" stroke="#7997b7" stroke-width="1.2" d="M224.81,-36.72C224.81,-36.72 91.42,-36.72 91.42,-36.72 85.42,-36.72 79.42,-30.72 79.42,-24.72 79.42,-24.72 79.42,-12 79.42,-12 79.42,-6 85.42,0 91.42,0 91.42,0 224.81,0 224.81,0 230.81,0 236.81,-6 236.81,-12 236.81,-12 236.81,-24.72 236.81,-24.72 236.81,-30.72 230.81,-36.72 224.81,-36.72"/>
+<text xml:space="preserve" text-anchor="start" x="93.1" y="-14.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Payments &amp; holds</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#export" aria-label="Open Work orders">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M367.97,-36.72C367.97,-36.72 276.26,-36.72 276.26,-36.72 270.26,-36.72 264.26,-30.72 264.26,-24.72 264.26,-24.72 264.26,-12 264.26,-12 264.26,-6 270.26,0 276.26,0 276.26,0 367.97,0 367.97,0 373.97,0 379.97,-6 379.97,-12 379.97,-12 379.97,-24.72 379.97,-24.72 379.97,-30.72 373.97,-36.72 367.97,-36.72"/>
+<text xml:space="preserve" text-anchor="start" x="277.94" y="-14.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Work orders</text>
+</a>
+</g>
+</g>
+</g>
+</svg>
+
+<p class="legend">Operational dependencies. A request can lead to later work without authorizing a charge or message.</p></div>
+<details class="directory"><summary>Diagram index · 7 figures</summary><div><a href="#fig-entry">Staff reservation entry</a>
+<a href="#fig-guest-flow">How a stay updates the guest workspace</a>
+<a href="#fig-relations">Guest and reservation relationships</a>
+<a href="#fig-guests-frontend">Guest workspace classes</a>
+<a href="#fig-reservations-frontend">Reservation view and service classes</a>
+<a href="#fig-relationships">Guest, stay and financial summaries</a>
+<a href="#fig-work-orders-frontend">Work order projections</a></div></details>
+<div class="book">
+<nav aria-label="On this page" class="contents"><a href="#map">↑ System map</a>
+<a href="#availability"><span>01</span>Calendar</a>
+<a href="#entry"><span>02</span>Reservation entry</a>
+<a href="#guest"><span>03</span>Guest directory</a>
+<a href="#reservation"><span>04</span>Reservation view</a>
+<a href="#receipts"><span>05</span>Payments &amp; holds</a>
+<a href="#export"><span>06</span>Work orders</a>
+<button type="button" class="print">Print guide</button></nav>
+<div class="chapters">
+<section class="chapter" tabindex="-1" id="availability"><div class="marker"><small>01 / Calendar</small><a href="#map">Map ↑</a></div>
+<h2>Calendar: match the resource, not just the listing</h2>
+<p>Start with the physical resources the offer consumes. A calendar can advertise two separate units and their combination. The combined listing has its own content and history, but it cannot supply an extra unit of capacity.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Overlapping dates reference"><table><thead><tr><th scope="col">Overlapping dates</th><th scope="col">A</th><th scope="col">B</th><th scope="col">A+B</th></tr></thead><tbody><tr><th scope="row">Neither occupied</th><td>Available</td><td>Available</td><td>Available</td></tr><tr><th scope="row">A occupied</th><td>Blocked</td><td>Available</td><td>Blocked</td></tr><tr><th scope="row">B occupied</th><td>Available</td><td>Blocked</td><td>Blocked</td></tr><tr><th scope="row">Combined stay</th><td>Blocked</td><td>Blocked</td><td>Blocked</td></tr></tbody></table></div><p class="scope">Illustrative inventory check. Assume no other blocks or restrictions. The calendar rechecks live availability when the request is created.</p>
+<a class="jump" href="mladis-system.html#booking">Inspect the inventory ERD →</a>
+<aside class="call"><strong>Calendar QA.</strong> In the recorded Rooms and Nights review, 24 frontend tests passed. The resize check covered 320–1440 CSS pixels. Reaching the last date disabled forward navigation. This was a navigation check, not a booking transaction.</aside>
+</section>
+<section class="chapter" tabindex="-1" id="entry"><div class="marker"><small>02 / Reservation entry</small><a href="#map">Map ↑</a></div>
+<h2>Create a reservation request</h2>
+<p>A staff member enters a request on a guest’s behalf. The operator is the actor; the guest is the customer. The form must not transfer the operator’s identity, permissions or contact details to the guest.</p>
+<figure class="plate" id="fig-entry"><a class="enlarge" href="figures/entry.svg" aria-label="Inspect Staff reservation entry"><img loading="lazy" src="figures/entry.svg" alt="Staff reservation entry"><span>Inspect diagram</span></a><figcaption><small>Implementation mapping</small><h3>Staff reservation entry</h3><p>The staff form inherits booking validation. The staff service reuses request creation, pricing and inventory checks, then records actor provenance. On the client, the draft carries the entered values across validation errors.</p></figcaption></figure>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Event reference"><table><thead><tr><th scope="col">Event</th><th scope="col">Expected interface</th><th scope="col">Persistence boundary</th></tr></thead><tbody><tr><th scope="row">Change dates or property</th><td>Clear the previous check. Ignore an older result arriving late.</td><td>No reservation written.</td></tr><tr><th scope="row">Submit invalid fields</th><td>Keep values and focus the error summary.</td><td>No success state.</td></tr><tr><th scope="row">Inventory changes</th><td>Recheck on the server before creation.</td><td>A previous availability result is not a guarantee.</td></tr><tr><th scope="row">Save succeeds</th><td>Open the selected request with its reference.</td><td>New inquiry only. No charge, hold, invoice, email or confirmation.</td></tr><tr><th scope="row">Reload the result</th><td>Show the selected request again.</td><td>Redirect prevents an ordinary refresh from reposting the form.</td></tr></tbody></table></div>
+<aside class="call"><strong>Recorded acceptance.</strong> 15 entry tests passed. The wider suite recorded 378 passes and two opt-in skips. Staff browser tests ran separately at 1440, 834 and 390 pixels. Repeat-click prevention and redirect behavior are not a persistent exactly-once guarantee.</aside>
+</section>
+<section class="chapter" tabindex="-1" id="guest"><div class="marker"><small>03 / Guest directory</small><a href="#map">Map ↑</a></div>
+<h2>Guest directory: distinguish a person from a stay</h2>
+<p>The guest profile summarizes a relationship across stays. A matching display name is not enough to merge two identities. Check the listing, dates and source evidence. If competing references remain, keep the candidates separate.</p>
+<figure class="plate" id="fig-guest-flow"><a class="enlarge" href="figures/guest-flow.svg" aria-label="Inspect How a stay updates the guest workspace"><img loading="lazy" src="figures/guest-flow.svg" alt="How a stay updates the guest workspace"><span>Inspect diagram</span></a><figcaption><small>Design contract</small><h3>How a stay updates the guest workspace</h3><p>Follow a reservation to its payment, authorization, message and feedback projections. A later update can change a summary without changing the guest’s identity.</p></figcaption></figure>
+<figure class="plate" id="fig-relations"><a class="enlarge" href="figures/relations.svg" aria-label="Inspect Guest and reservation relationships"><img loading="lazy" src="figures/relations.svg" alt="Guest and reservation relationships"><span>Inspect diagram</span></a><figcaption><small>Design contract</small><h3>Guest and reservation relationships</h3><p>The profile summarizes payment and hold histories without taking ownership of either lifecycle. One reservation can produce several related records.</p></figcaption></figure>
+<figure class="plate" id="fig-guests-frontend"><a class="enlarge" href="figures/guests-frontend.svg" aria-label="Inspect Guest workspace classes"><img loading="lazy" src="figures/guests-frontend.svg" alt="Guest workspace classes"><span>Inspect diagram</span></a><figcaption><small>Design contract</small><h3>Guest workspace classes</h3><p>The frontend separates the guest model from its display components. Inspect how objects become summary metrics and detail views.</p></figcaption></figure>
+<aside class="call"><strong>Avoid double counting.</strong> A stay with two payments and three messages can yield six rows in a direct join. Group each child collection by stay first. Count distinct stays and sum payments at their original transaction grain.</aside>
+<p>The shared directory is a read model. A visible contact does not grant permission to message them. Edit authority and marketing consent remain separate checks.</p>
+</section>
+<section class="chapter" tabindex="-1" id="reservation"><div class="marker"><small>04 / Reservation view</small><a href="#map">Map ↑</a></div>
+<h2>Reservation workspace: one selection, several views</h2>
+<p>Select a reservation by ID. Its table row, guest panel, message history and deposit panel should all refer to the same reservation. Changing a filter must not leave the previous guest’s details attached to a new row.</p>
+<figure class="plate" id="fig-reservations-frontend"><a class="enlarge" href="figures/reservations-frontend.svg" aria-label="Inspect Reservation view and service classes"><img loading="lazy" src="figures/reservations-frontend.svg" alt="Reservation view and service classes"><span>Inspect diagram</span></a><figcaption><small>Design contract</small><h3>Reservation view and service classes</h3><p>Follow the page to its service, repository and snapshot. Then follow the selected reservation into the guest, message and deposit components.</p></figcaption></figure>
+<a class="jump" href="mladis-system.html#booking">Compare the server-side aggregate →</a>
+<aside class="call"><strong>Regression check.</strong> Select A, switch to B, then let the delayed response for A finish. Check the visible reference and each child panel. A mixed view fails even if all panels contain valid records.</aside>
+</section>
+<section class="chapter" tabindex="-1" id="receipts"><div class="marker"><small>05 / Payments &amp; holds</small><a href="#map">Map ↑</a></div>
+<h2>Read a payment without confusing it with a hold</h2>
+<p>Use the reservation reference to reconcile the ledger and its invoice. Inspect the authorization lifecycle separately. A released hold does not prove a refund, and a generated invoice does not prove a successful capture.</p>
+<figure class="plate" id="fig-relationships"><a class="enlarge" href="relationships.svg" aria-label="Inspect Guest, stay and financial summaries"><img loading="lazy" src="relationships.svg" alt="Guest, stay and financial summaries"><span>Inspect diagram</span></a><figcaption><small>Relationship excerpt</small><h3>Guest, stay and financial summaries</h3><p>The guest and the stay can both reference the same financial history. Do not sum the two views together.</p></figcaption></figure>
+<aside class="call"><strong>When two screens disagree.</strong> Check source, revision and reporting interval before editing a record. A verified read model can lag the transactional store. An invoice archive alone is not evidence that both views are current.</aside>
+<a class="jump" href="mladis-system.html#finance">Compare hold and payment diagrams →</a>
+</section>
+<section class="chapter" tabindex="-1" id="export"><div class="marker"><small>06 / Work orders</small><a href="#map">Map ↑</a></div>
+<h2>Work orders: reconcile a filtered export</h2>
 <article class="card excerpt"><p class="eyebrow">Worked example · Synthetic ledger</p><h3>Why did twelve orders produce two CSV rows?</h3>
 <p>Start with three drafts, six scheduled orders, two completed orders and one archived order. Keep the same property and date filters throughout.</p>
 <div class="steps"><div><strong>12</strong>Filtered ledger</div><div><strong>9</strong>Open orders</div><div><strong>8</strong>First page</div><div><strong>2</strong>Checked rows on page one</div></div>
 <p><b>To export nine:</b> clear the two selections, leave Open active and export all matches. Verify nine distinct order IDs, including the one on page two. If the file contains eight, compare its IDs against the first page before reporting a pagination defect.</p>
 <details><summary>Reconcile status, cost and trend discrepancies</summary><ul><li>Pending means Draft, so this example returns three. Open also includes Logged, Scheduled and In progress. Overdue means still open more than seven days after reporting.</li><li>Group costs by report month and currency. A December report paid in January belongs in December. Do not combine currencies into one total.</li><li>The 14-day trend groups orders by reported day and current state. Closing an old order can change a previous day’s grouping. It is not a daily snapshot.</li></ul></details></article>
-<div class="grid2"><article class="card"><p class="eyebrow">Export guide</p><h3>Prepare a list of open orders</h3><ol><li>Apply the filters for the ledger you need. The summary metrics reflect these filters.</li><li>Choose <b>Open</b> for Draft, Logged, Scheduled and In progress orders. Choose <b>Pending</b> only if you want drafts.</li><li>To export a subset, check the rows you need and export the selection. For the entire filtered tab, clear the selection and export all matches.</li><li>Open the CSV. Count data rows without the header and compare them with the intended set, including matches on later pages.</li></ol></article>
+<figure class="plate" id="fig-work-orders-frontend"><a class="enlarge" href="figures/work-orders-frontend.svg" aria-label="Inspect Work order projections"><img loading="lazy" src="figures/work-orders-frontend.svg" alt="Work order projections"><span>Inspect diagram</span></a><figcaption><small>Design contract</small><h3>Work order projections</h3><p>A snapshot supplies rows and metrics. The selected object drives the detail panel, report preview and timeline. The table does not decide whether a report is ready.</p></figcaption></figure><div class="grid2"><article class="card"><p class="eyebrow">Export guide</p><h3>Prepare a list of open orders</h3><ol><li>Apply the filters for the ledger you need. The summary metrics reflect these filters.</li><li>Choose <b>Open</b> for Draft, Logged, Scheduled and In progress orders. Choose <b>Pending</b> only if you want drafts.</li><li>To export a subset, check the rows you need and export the selection. For the entire filtered tab, clear the selection and export all matches.</li><li>Open the CSV. Count data rows without the header and compare them with the intended set, including matches on later pages.</li></ol></article>
 <article class="card"><p class="eyebrow">Strategy</p><h3>Show where the counts diverge</h3><p>I use a worked example to distinguish what the summary counts from what the file contains. These figures are illustrative.</p><div class="table-wrap"><table><thead><tr><th>Scope</th><th>Example</th></tr></thead><tbody><tr><td>Filtered ledger</td><td>14 orders across all states</td></tr><tr><td>Open tab</td><td>10 matches across two pages</td></tr><tr><td>Selected rows</td><td>3 orders for follow-up</td></tr></tbody></table></div><p><b>Expected:</b> the selection produces three data rows. Exporting all open matches produces ten, even though the first page shows only eight.</p></article></div>
-<details><summary style="cursor:pointer;padding:15px 0;font-weight:700">Related schema: why joining payment records can inflate stay counts</summary><figure class="proof"><a href="relationships.svg" target="_blank" rel="noopener"><img src="relationships.svg" alt="Guest relationships: A reservation can have several payments and holds. Counting joined rows as stays would inflate the total."></a><figcaption><p class="eyebrow">Related example from the guest workspace, not the work-order export</p><h3>Guest relationships</h3><p>A reservation can have several payments and holds. Counting joined rows as stays would inflate the total.</p><a href="relationships.svg" target="_blank" rel="noopener">Open full diagram ↗</a></figcaption></figure></details>
-<div class="actions"><a class="btn" href="index.html">← Overview</a><a class="btn" href="#main" onclick="window.print();return false">Print this sample</a><a class="btn primary" href="quantum-system.html">Quantum System →</a></div></div></section>
+<a class="jump" href="mladis-system.html#maintenance">Review closeout and archive controls →</a>
+</section>
+<div class="references"><h3>Source notes</h3><p>Operations workspace records · Guest and reservation class models · Calendar checks · Work order projection rules.</p></div>
+<div class="actions"><a class="btn" href="index.html">← Overview</a><a class="btn primary" href="quantum-system.html">Quantum System →</a></div>
+</div></div>
+<dialog id="viewer" aria-labelledby="figure-title"><div class="tools"><strong id="figure-title"></strong><button data-step="-1" aria-label="Zoom out">−</button><button data-step="1" aria-label="Zoom in">+</button><button id="fit">Fit</button><a id="original" target="_blank" rel="noopener">Open SVG</a><button id="close" autofocus>Close</button></div><div class="pan" tabindex="0" role="region" aria-label="Diagram, scroll to pan"><img alt="" draggable="false"></div></dialog>
 </main><footer class="footer"><div class="wrap"><strong>Piter Garcia</strong>Technical documentation &amp; strategy</div></footer></body></html>

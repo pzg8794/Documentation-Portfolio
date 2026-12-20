@@ -4,19 +4,173 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:,">
-<title>Quantum System · Release validation — Piter Garcia</title>
+<title>Quantum experiment architecture — Piter Garcia</title>
 <link rel="stylesheet" href="portfolio-v1.css">
 <link rel="stylesheet" href="portfolio-navigation.css">
 <link rel="stylesheet" href="samples.css">
+<script src="reader.js" defer></script>
 </head>
 <body class="project-page portfolio-overview"><a class="skip" href="#main">Skip to content</a>
 <div class="draftbar"><div class="wrap"><span>DOCUMENTATION PORTFOLIO · PITER GARCIA</span><span>Read-only samples · No sign-in</span></div></div>
 <header class="mast"><div class="wrap"><a class="brand" href="index.html"><span class="monogram" aria-hidden="true">PG</span><span><strong>Piter Garcia</strong><small>Documentation portfolio</small></span></a>
 <nav class="nav" aria-label="Projects"><a href="index.html">Overview</a><a href="mladis-system.html">MLADIS System</a><a href="mladis-portal.html">MLADIS Portal</a><a aria-current="page" href="quantum-system.html">Quantum System</a><a href="quantum-portal.html">Quantum Portal</a><a href="web-qa.html">Web Application</a></nav></div></header>
-<main id="main">
-<section class="section" id="readme"><div class="wrap">
-<div class="section-head"><div><p class="eyebrow">03 / Quantum System · Developer README</p><h1>Check a release before publishing</h1></div><p>Check a saved release of the public exhibit before citing it. These checks inspect published artifacts; they do not rerun the simulation.</p></div>
-<div class="grid2 excerpt"><article class="card"><p class="eyebrow">My approach</p><p>I start with a failure that a row count cannot detect. The release checks then trace each policy result to a specific condition and history.</p></article><article class="card"><p class="eyebrow">Observed results</p><p>The saved release passed checks covering 7,200 outcomes, 120 filter cohorts and five matched histories.</p></article></div>
+<main id="main" class="wrap manual">
+<header class="intro"><div><p class="eyebrow">03 / Quantum System</p><h1>Quantum experiment architecture</h1></div><p>A run log tells you that something happened. To justify a comparison, you also need to know which evaluator produced each outcome, what was held constant, and which revision reached the chart.</p></header>
+<div class="atlas " id="map">
+<div class="map-head"><h2>System map</h2><p>Select a component to explore it</p></div>
+<svg class="map" role="group" aria-label="Quantum System diagram" width="713pt" height="138pt"
+ viewBox="0.00 0.00 713.00 138.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g class="graph" transform="scale(1 1) rotate(0) translate(8.64 129.36)">
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M141.26,-60.36C150.72,-60.36 160.53,-60.36 170.24,-60.36"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="169.98,-62.64 176.48,-60.36 169.98,-58.09 169.98,-62.64"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M337.32,-60.36C346.92,-60.36 356.7,-60.36 366.21,-60.36"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="366.1,-62.64 372.6,-60.36 366.1,-58.09 366.1,-62.64"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M505.29,-73.77C517.1,-76.23 529.53,-78.82 541.66,-81.35"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="540.9,-83.51 547.73,-82.61 541.83,-79.06 540.9,-83.51"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M505.29,-46.95C514.75,-44.98 524.62,-42.92 534.41,-40.88"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="534.85,-43.12 540.75,-39.56 533.92,-38.66 534.85,-43.12"/>
+</g>
+<g class="node">
+<g><a href="#lineage" aria-label="Open Pipeline">
+<path fill="#17344e" stroke="#17344e" stroke-width="1.2" d="M128.81,-83.72C128.81,-83.72 12,-83.72 12,-83.72 6,-83.72 0,-77.72 0,-71.72 0,-71.72 0,-49 0,-49 0,-43 6,-37 12,-37 12,-37 128.81,-37 128.81,-37 134.81,-37 140.81,-43 140.81,-49 140.81,-49 140.81,-71.72 140.81,-71.72 140.81,-77.72 134.81,-83.72 128.81,-83.72"/>
+<text xml:space="preserve" text-anchor="start" x="41.64" y="-61.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="white">Pipeline</text>
+<text xml:space="preserve" text-anchor="start" x="13.68" y="-48.66" font-family="Helvetica,sans-Serif" font-size="13.00" fill="white">Evaluator · runners</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#prepare" aria-label="Open Preparation">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M324.93,-83.72C324.93,-83.72 190.81,-83.72 190.81,-83.72 184.81,-83.72 178.81,-77.72 178.81,-71.72 178.81,-71.72 178.81,-49 178.81,-49 178.81,-43 184.81,-37 190.81,-37 190.81,-37 324.93,-37 324.93,-37 330.93,-37 336.93,-43 336.93,-49 336.93,-49 336.93,-71.72 336.93,-71.72 336.93,-77.72 330.93,-83.72 324.93,-83.72"/>
+<text xml:space="preserve" text-anchor="start" x="216.19" y="-61.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Preparation</text>
+<text xml:space="preserve" text-anchor="start" x="192.49" y="-48.66" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Membership · revision</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#contract" aria-label="Open Data contract">
+<path fill="#edf3fa" stroke="#7997b7" stroke-width="1.2" d="M492.9,-83.72C492.9,-83.72 386.93,-83.72 386.93,-83.72 380.93,-83.72 374.93,-77.72 374.93,-71.72 374.93,-71.72 374.93,-49 374.93,-49 374.93,-43 380.93,-37 386.93,-37 386.93,-37 492.9,-37 492.9,-37 498.9,-37 504.9,-43 504.9,-49 504.9,-49 504.9,-71.72 504.9,-71.72 504.9,-77.72 498.9,-83.72 492.9,-83.72"/>
+<text xml:space="preserve" text-anchor="start" x="391.99" y="-61.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Data contract</text>
+<text xml:space="preserve" text-anchor="start" x="388.61" y="-48.66" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Condition × policy</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#verify" aria-label="Open Release checks">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M677.09,-120.72C677.09,-120.72 561.97,-120.72 561.97,-120.72 555.97,-120.72 549.97,-114.72 549.97,-108.72 549.97,-108.72 549.97,-86 549.97,-86 549.97,-80 555.97,-74 561.97,-74 561.97,-74 677.09,-74 677.09,-74 683.09,-74 689.09,-80 689.09,-86 689.09,-86 689.09,-108.72 689.09,-108.72 689.09,-114.72 683.09,-120.72 677.09,-120.72"/>
+<text xml:space="preserve" text-anchor="start" x="563.65" y="-98.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Release checks</text>
+<text xml:space="preserve" text-anchor="start" x="570.39" y="-85.66" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Joins · coverage</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#products" aria-label="Open Evidence families">
+<path fill="#edf3fa" stroke="#7997b7" stroke-width="1.2" d="M684.16,-46.72C684.16,-46.72 554.9,-46.72 554.9,-46.72 548.9,-46.72 542.9,-40.72 542.9,-34.72 542.9,-34.72 542.9,-12 542.9,-12 542.9,-6 548.9,0 554.9,0 554.9,0 684.16,0 684.16,0 690.16,0 696.16,-6 696.16,-12 696.16,-12 696.16,-34.72 696.16,-34.72 696.16,-40.72 690.16,-46.72 684.16,-46.72"/>
+<text xml:space="preserve" text-anchor="start" x="556.58" y="-24.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Evidence families</text>
+<text xml:space="preserve" text-anchor="start" x="559.19" y="-11.66" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Endpoints · histories</text>
+</a>
+</g>
+</g>
+</g>
+</svg>
+
+<svg class="phone" role="group" aria-label="Quantum System diagram" width="336pt" height="278pt"
+ viewBox="0.00 0.00 336.00 278.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g class="graph" transform="scale(1 1) rotate(0) translate(8.64 269.52)">
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M155.56,-223.92C155.56,-215.2 155.56,-204.51 155.56,-194.87"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="157.83,-195.14 155.56,-188.64 153.28,-195.14 157.83,-195.14"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M155.56,-149.2C155.56,-140.48 155.56,-129.79 155.56,-120.15"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="157.83,-120.42 155.56,-113.92 153.28,-120.42 157.83,-120.42"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M134.74,-74.48C123.39,-64.88 109.21,-52.89 96.98,-42.55"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="98.66,-40.99 92.23,-38.53 95.72,-44.46 98.66,-40.99"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M176.62,-74.48C188.09,-64.88 202.44,-52.89 214.82,-42.55"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="216.11,-44.43 219.63,-38.52 213.19,-40.94 216.11,-44.43"/>
+</g>
+<g class="node">
+<g><a href="#lineage" aria-label="Open Pipeline">
+<path fill="#17344e" stroke="#17344e" stroke-width="1.2" d="M186,-260.88C186,-260.88 125.12,-260.88 125.12,-260.88 119.12,-260.88 113.12,-254.88 113.12,-248.88 113.12,-248.88 113.12,-236.16 113.12,-236.16 113.12,-230.16 119.12,-224.16 125.12,-224.16 125.12,-224.16 186,-224.16 186,-224.16 192,-224.16 198,-230.16 198,-236.16 198,-236.16 198,-248.88 198,-248.88 198,-254.88 192,-260.88 186,-260.88"/>
+<text xml:space="preserve" text-anchor="start" x="126.8" y="-239.02" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="white">Pipeline</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#prepare" aria-label="Open Preparation">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M198.91,-186.16C198.91,-186.16 112.2,-186.16 112.2,-186.16 106.2,-186.16 100.2,-180.16 100.2,-174.16 100.2,-174.16 100.2,-161.44 100.2,-161.44 100.2,-155.44 106.2,-149.44 112.2,-149.44 112.2,-149.44 198.91,-149.44 198.91,-149.44 204.91,-149.44 210.91,-155.44 210.91,-161.44 210.91,-161.44 210.91,-174.16 210.91,-174.16 210.91,-180.16 204.91,-186.16 198.91,-186.16"/>
+<text xml:space="preserve" text-anchor="start" x="113.88" y="-164.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Preparation</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#contract" aria-label="Open Data contract">
+<path fill="#edf3fa" stroke="#7997b7" stroke-width="1.2" d="M205.17,-111.44C205.17,-111.44 105.95,-111.44 105.95,-111.44 99.95,-111.44 93.95,-105.44 93.95,-99.44 93.95,-99.44 93.95,-86.72 93.95,-86.72 93.95,-80.72 99.95,-74.72 105.95,-74.72 105.95,-74.72 205.17,-74.72 205.17,-74.72 211.17,-74.72 217.17,-80.72 217.17,-86.72 217.17,-86.72 217.17,-99.44 217.17,-99.44 217.17,-105.44 211.17,-111.44 205.17,-111.44"/>
+<text xml:space="preserve" text-anchor="start" x="107.63" y="-89.58" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Data contract</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#verify" aria-label="Open Release checks">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M127.11,-36.72C127.11,-36.72 12,-36.72 12,-36.72 6,-36.72 0,-30.72 0,-24.72 0,-24.72 0,-12 0,-12 0,-6 6,0 12,0 12,0 127.11,0 127.11,0 133.11,0 139.11,-6 139.11,-12 139.11,-12 139.11,-24.72 139.11,-24.72 139.11,-30.72 133.11,-36.72 127.11,-36.72"/>
+<text xml:space="preserve" text-anchor="start" x="13.68" y="-14.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Release checks</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#products" aria-label="Open Evidence families">
+<path fill="#edf3fa" stroke="#7997b7" stroke-width="1.2" d="M307.18,-36.72C307.18,-36.72 177.93,-36.72 177.93,-36.72 171.93,-36.72 165.93,-30.72 165.93,-24.72 165.93,-24.72 165.93,-12 165.93,-12 165.93,-6 171.93,0 177.93,0 177.93,0 307.18,0 307.18,0 313.18,0 319.18,-6 319.18,-12 319.18,-12 319.18,-24.72 319.18,-24.72 319.18,-30.72 313.18,-36.72 307.18,-36.72"/>
+<text xml:space="preserve" text-anchor="start" x="179.61" y="-14.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Evidence families</text>
+</a>
+</g>
+</g>
+</g>
+</svg>
+
+<p class="legend">The preparation path and the checks that bind it to a release. Select a stage to inspect its contract.</p></div>
+<details class="directory"><summary>Diagram index · 3 figures</summary><div><a href="#fig-pipeline-full">Pipeline hierarchy and membership</a>
+<a href="#fig-prepared-data">Prepared dataset upgrade path</a>
+<a href="#fig-comparison">From filter settings to 7,200 rows</a></div></details>
+<div class="book">
+<nav aria-label="On this page" class="contents"><a href="#map">↑ System map</a>
+<a href="#lineage"><span>01</span>Pipeline</a>
+<a href="#prepare"><span>02</span>Preparation</a>
+<a href="#contract"><span>03</span>Data contract</a>
+<a href="#verify"><span>04</span>Release checks</a>
+<a href="#products"><span>05</span>Evidence families</a>
+<button type="button" class="print">Print guide</button></nav>
+<div class="chapters">
+<section class="chapter" tabindex="-1" id="lineage"><div class="marker"><small>01 / Pipeline</small><a href="#map">Map ↑</a></div>
+<h2>Trace a result to the evaluator</h2>
+<p>A pipeline groups allocators. Each allocator can have several saved evaluators, each with its original schedule and compatible experiment runners. The runner connects the recorded model state to the outcomes. A log is corroborating evidence, not a substitute for the runner.</p>
+<figure class="plate" id="fig-pipeline-full"><a class="enlarge" href="figures/pipeline-full.svg" aria-label="Inspect Pipeline hierarchy and membership"><img loading="lazy" src="figures/pipeline-full.svg" alt="Pipeline hierarchy and membership"><span>Inspect diagram</span></a><figcaption><small>Experiment architecture</small><h3>Pipeline hierarchy and membership</h3><p>Follow the solid path to the model state. The index records which evaluator, runner and model belong together. A timestamp alone does not prove membership.</p></figcaption></figure>
+<aside class="call"><strong>A common counting error.</strong> One evaluator can produce many artifacts. Counting files as independent repeats inflates support. Count the experimental unit defined for the comparison.</aside>
+</section>
+<section class="chapter" tabindex="-1" id="prepare"><div class="marker"><small>02 / Preparation</small><a href="#map">Map ↑</a></div>
+<h2>Prepare a revision without overwriting the source</h2>
+<p>Preparation starts with a declared roster. The publisher preserves the inputs, derives the requested projection and verifies the published product before the dashboard consumes it. Existing evidence, complete membership and publication are separate checks.</p>
+<figure class="plate" id="fig-prepared-data"><a class="enlarge" href="figures/prepared-data.svg" aria-label="Inspect Prepared dataset upgrade path"><img loading="lazy" src="figures/prepared-data.svg" alt="Prepared dataset upgrade path"><span>Inspect diagram</span></a><figcaption><small>Preparation design</small><h3>Prepared dataset upgrade path</h3><p>Follow a dataset and revision through projection, validation and publication. The ledger retains both the original source identity and the output receipt. The model reads the published projection.</p></figcaption></figure>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Question reference"><table><thead><tr><th scope="col">Question</th><th scope="col">Evidence needed</th><th scope="col">If absent</th></tr></thead><tbody><tr><th scope="row">Was this run assigned?</th><td>Evaluator and runner membership</td><td>Keep it outside the group.</td></tr><tr><th scope="row">Did it finish?</th><td>Recorded outcome and expected horizon</td><td>Do not infer completion from a log.</td></tr><tr><th scope="row">Can a view consume it?</th><td>Matching purpose, schema and revision</td><td>Hold the projection for reconciliation.</td></tr><tr><th scope="row">Is the release recoverable?</th><td>Verified readback tied to the revision</td><td>Do not treat a local build as publication.</td></tr></tbody></table></div>
+</section>
+<section class="chapter" tabindex="-1" id="contract"><div class="marker"><small>03 / Data contract</small><a href="#map">Map ↑</a></div>
+<h2>Define a matched observation</h2>
+<p>The P165 outcome table records a model under an allocation, replay, capacity scale, threat, position and frame count. Those six coordinates identify the comparison condition. Add the model to identify a row.</p>
+<figure class="plate" id="fig-comparison"><a class="enlarge" href="figures/comparison.svg" aria-label="Inspect From filter settings to 7,200 rows"><img loading="lazy" src="figures/comparison.svg" alt="From filter settings to 7,200 rows"><span>Inspect diagram</span></a><figcaption><small>Derived from the verified release</small><h3>From filter settings to 7,200 rows</h3><p>Four allocators × two replays × three scales × five threats give 120 cohorts. Each contains ten matched positions. Five policies and the Oracle reference make six rows per condition.</p></figcaption></figure>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Field group reference"><table><thead><tr><th scope="col">Field group</th><th scope="col">Column names</th><th scope="col">Interpretation</th></tr></thead><tbody><tr><th scope="row">Setup</th><td>allocator, replay, scale, threat</td><td>Keep these fixed for a within-condition comparison.</td></tr><tr><th scope="row">Horizon</th><td>position, frames</td><td>Preserve the schedule position and actual frame count.</td></tr><tr><th scope="row">Identity</th><td>model</td><td>Five policies and a reference, not six competing policies.</td></tr><tr><th scope="row">Outcome</th><td>reward, rewardPerFrame, oracleAttainment</td><td>Cumulative reward, reward per frame and attainment relative to the matched reference.</td></tr></tbody></table></div>
+<aside class="call"><strong>Metric boundary.</strong> The outcome table does not contain route counts. Reconstructing route balance requires the matching recorded history.</aside>
+</section>
+<section class="chapter" tabindex="-1" id="verify"><div class="marker"><small>04 / Release checks</small><a href="#map">Map ↑</a></div>
+<h2>Test the release, not just the row count</h2>
 <article class="card excerpt"><p class="eyebrow">Developer reference · Release acceptance</p><h3>When 7,200 rows are still wrong</h3>
 <p>Duplicate one policy’s row and omit another in the same condition. The total stays at 7,200. Even the condition still contains six rows. Only a check of policy identities exposes the substitution.</p>
 <pre>node tests/verify_latest.mjs</pre>
@@ -27,12 +181,21 @@
 <tr><td>Pairing</td><td>Group by allocator, replay, scale, threat, position and frames. Each group contains each of the six models exactly once.</td><td>Report missing and repeated model IDs with the group key. Never pair across groups.</td></tr>
 <tr><td>History</td><td>For each recorded policy, the final cumulative reward agrees with its matched outcome.</td><td>Check frame count and source identity. Do not infer a trajectory from a scalar.</td></tr>
 <tr><td>Balance</td><td>Eight equally used routes score 100%. One used route out of eight scores 12.5%. No selections gives no value.</td><td>Keep unused routes in the denominator. Distinguish an empty history from a concentrated one.</td></tr></tbody></table></div></details></article>
-<figure class="proof"><a href="pipeline.svg" target="_blank" rel="noopener"><img src="pipeline.svg" alt="Experiment hierarchy: Follow the evaluator to the runner and model. An allocator log alone cannot establish which outcomes belong to a run."></a><figcaption><p class="eyebrow">Pipeline hierarchy excerpt</p><h3>Experiment hierarchy</h3><p>Follow the evaluator to the runner and model. An allocator log alone cannot establish which outcomes belong to a run.</p><a href="pipeline.svg" target="_blank" rel="noopener">Open full diagram ↗</a></figcaption></figure>
-<article class="card excerpt"><p class="eyebrow">Release documentation · Source inventory excerpt</p><h3>Which export should I check?</h3><dl><dt><strong>Routing P165</strong> · <code>data/latest-findings.json</code>, <code>data/latest-outcomes.csv</code></dt><dd>7,200 outcomes, six policies including Oracle, 1,200 matched condition cells; five saved 10,000-frame policy trajectories in one matched Adaptive case</dd><dt><strong>Historical routing comparisons</strong> · <code>data/comparison-catalog.json</code></dt><dd>14 captured profiles and 36,885 scientific rows; different workloads, retained separately</dd></dl></article>
-<div class="grid2"><article class="card"><p class="eyebrow">Developer README</p><h3>Run the repository checks</h3><p>Start with Git, Python 3 and Node.js. From the root of a clean local checkout, run each command in order. Stop at the first failed check.</p><pre>git rev-parse HEAD
+<div class="grid2"><article class="card"><p class="eyebrow">Developer README</p><h3 id="readme">Run the repository checks</h3><p>These commands apply to the research exhibit source checkout, not this documentation site. Start with Git, Python 3 and Node.js. From the root of a clean local checkout, run each command in order. Stop at the first failed check.</p><pre>git rev-parse HEAD
 python3 tests/verify_research.py
 python3 tests/verify_poster.py
 node tests/verify_mediation.mjs</pre><p>Save the commit hash with the check results. Preview the site with <code>python3 -m http.server 8000 --bind 127.0.0.1</code> and open <code>http://127.0.0.1:8000/#evidence</code>. Stop the server with Ctrl+C.</p></article>
 <article class="card"><p class="eyebrow">Strategy</p><h3>Define what a passing check proves</h3><p>I separate the research export, poster and mediation checks because a valid dataset can still be misrepresented in another artifact. A check applies to the revision you ran, not a newer live deployment.</p><h4>If a comparison is incomplete</h4><p>Match both observations on their experimental conditions. If either member is absent, mark the pair unavailable and report the number excluded. Substituting zero would create a measured difference where none was observed.</p><p><b>Issue report:</b> include the commit, failing command, first failed assertion and affected artifact. Keep the original export intact.</p></article></div>
-<div class="actions"><a class="btn" href="index.html">← Overview</a><a class="btn" href="#main" onclick="window.print();return false">Print this sample</a><a class="btn primary" href="quantum-portal.html">Quantum Portal →</a></div></div></section>
+<aside class="call"><strong>Recorded result.</strong> The P165 verifier passed across 7,200 rows, 120 filter cohorts and five matched histories. That verifies the published comparison structure, not the performance of a new simulation.</aside>
+</section>
+<section class="chapter" tabindex="-1" id="products"><div class="marker"><small>05 / Evidence families</small><a href="#map">Map ↑</a></div>
+<h2>Choose the evidence family before interpreting a result</h2>
+<article class="card excerpt"><p class="eyebrow">Release documentation · Source inventory excerpt</p><h3>Which export should I check?</h3><dl><dt><strong>Routing P165</strong> · <code>data/latest-findings.json</code>, <code>data/latest-outcomes.csv</code></dt><dd>7,200 outcomes, six policies including Oracle, 1,200 matched condition cells; five saved 10,000-frame policy trajectories in one matched Adaptive case</dd><dt><strong>Historical routing comparisons</strong> · <code>data/comparison-catalog.json</code></dt><dd>14 captured profiles and 36,885 scientific rows; different workloads, retained separately</dd></dl></article>
+
+<div class="table-wrap" tabindex="0" role="region" aria-label="Question reference"><table><thead><tr><th scope="col">Question</th><th scope="col">Evidence family</th><th scope="col">Limit</th></tr></thead><tbody><tr><th scope="row">Which policy earned more?</th><td>Matched P165 endpoints</td><td>Do not infer within-run learning from a final value.</td></tr><tr><th scope="row">Which route was selected?</th><td>Five P165 histories in one case</td><td>Do not extend that route distribution to all 120 cohorts.</td></tr><tr><th scope="row">What if the assignment changed?</th><td>P165 and P170 retrospective comparisons, 32 each</td><td>Separate saved-history evaluation from native execution.</td></tr><tr><th scope="row">How did the estimator generalize?</th><td>14,400 held-out predictions in the fixed-route kernel study</td><td>A different task and denominator from routing.</td></tr></tbody></table></div><a class="jump" href="quantum-portal.html#guide">Read the matched history example →</a>
+</section>
+<div class="references"><h3>Source notes</h3><p>Experiment collection design · Pipeline hierarchy · Prepared dataset contracts · P165 release verifier.</p></div>
+<div class="actions"><a class="btn" href="index.html">← Overview</a><a class="btn primary" href="quantum-portal.html">Quantum Portal →</a></div>
+</div></div>
+<dialog id="viewer" aria-labelledby="figure-title"><div class="tools"><strong id="figure-title"></strong><button data-step="-1" aria-label="Zoom out">−</button><button data-step="1" aria-label="Zoom in">+</button><button id="fit">Fit</button><a id="original" target="_blank" rel="noopener">Open SVG</a><button id="close" autofocus>Close</button></div><div class="pan" tabindex="0" role="region" aria-label="Diagram, scroll to pan"><img alt="" draggable="false"></div></dialog>
 </main><footer class="footer"><div class="wrap"><strong>Piter Garcia</strong>Technical documentation &amp; strategy</div></footer></body></html>

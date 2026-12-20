@@ -4,19 +4,170 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:,">
-<title>Web Application · Keyboard recovery and accessibility — Piter Garcia</title>
+<title>Web application quality engineering — Piter Garcia</title>
 <link rel="stylesheet" href="portfolio-v1.css">
 <link rel="stylesheet" href="portfolio-navigation.css">
 <link rel="stylesheet" href="samples.css">
+<script src="reader.js" defer></script>
 </head>
 <body class="project-page portfolio-overview"><a class="skip" href="#main">Skip to content</a>
 <div class="draftbar"><div class="wrap"><span>DOCUMENTATION PORTFOLIO · PITER GARCIA</span><span>Read-only samples · No sign-in</span></div></div>
 <header class="mast"><div class="wrap"><a class="brand" href="index.html"><span class="monogram" aria-hidden="true">PG</span><span><strong>Piter Garcia</strong><small>Documentation portfolio</small></span></a>
 <nav class="nav" aria-label="Projects"><a href="index.html">Overview</a><a href="mladis-system.html">MLADIS System</a><a href="mladis-portal.html">MLADIS Portal</a><a href="quantum-system.html">Quantum System</a><a href="quantum-portal.html">Quantum Portal</a><a aria-current="page" href="web-qa.html">Web Application</a></nav></div></header>
-<main id="main">
-<section class="section" id="qa"><div class="wrap">
-<div class="section-head"><div><p class="eyebrow">05 / Web application · QA runbook</p><h1>Diagnose a missing results page</h1></div><p>A blank list can mean the search returned no matches, the server failed, or the interface displayed the wrong response. Test each state separately.</p></div>
-<div class="grid2 excerpt"><article class="card"><p class="eyebrow">My approach</p><p>I test what the reader can use after an error. The disappearance of a warning is not evidence that the requested records returned.</p></article><article class="card"><p class="eyebrow">Observed results</p><p>Both builds passed eight recovery and state checks. Contrast findings remained in every state.</p></article></div>
+<main id="main" class="wrap manual">
+<header class="intro"><div><p class="eyebrow">05 / Web Application</p><h1>Web application quality engineering</h1></div><p>A missing result can originate in the data model, a stale aggregation, or the interface. This anonymized case follows the evidence from the underlying records to keyboard recovery and release review.</p></header>
+<div class="atlas " id="map">
+<div class="map-head"><h2>System map</h2><p>Select a component to explore it</p></div>
+<svg class="map" role="group" aria-label="Web Application diagram" width="774pt" height="138pt"
+ viewBox="0.00 0.00 774.00 138.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g class="graph" transform="scale(1 1) rotate(0) translate(8.64 129.36)">
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M162.19,-60.36C171.76,-60.36 181.58,-60.36 191.29,-60.36"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="191.03,-62.64 197.53,-60.36 191.03,-58.09 191.03,-62.64"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M368.6,-60.36C378.16,-60.36 387.89,-60.36 397.4,-60.36"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="397.31,-62.64 403.81,-60.36 397.31,-58.09 397.31,-62.64"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" stroke-dasharray="5,2" d="M553.01,-74.35C569.56,-77.53 587.09,-80.9 603.48,-84.06"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="602.75,-86.24 609.57,-85.23 603.61,-81.77 602.75,-86.24"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" stroke-dasharray="5,2" d="M553.01,-46.37C562.49,-44.55 572.28,-42.66 582,-40.79"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="582.33,-43.05 588.28,-39.59 581.47,-38.58 582.33,-43.05"/>
+</g>
+<g class="node">
+<g><a href="#schema" aria-label="Open Relationships">
+<path fill="#17344e" stroke="#17344e" stroke-width="1.2" d="M149.75,-83.72C149.75,-83.72 12,-83.72 12,-83.72 6,-83.72 0,-77.72 0,-71.72 0,-71.72 0,-49 0,-49 0,-43 6,-37 12,-37 12,-37 149.75,-37 149.75,-37 155.75,-37 161.75,-43 161.75,-49 161.75,-49 161.75,-71.72 161.75,-71.72 161.75,-77.72 155.75,-83.72 149.75,-83.72"/>
+<text xml:space="preserve" text-anchor="start" x="31.7" y="-61.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="white">Relationships</text>
+<text xml:space="preserve" text-anchor="start" x="13.68" y="-48.66" font-family="Helvetica,sans-Serif" font-size="13.00" fill="white">Records · associations</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#lineage" aria-label="Open Data lineage">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M356.04,-83.72C356.04,-83.72 211.75,-83.72 211.75,-83.72 205.75,-83.72 199.75,-77.72 199.75,-71.72 199.75,-71.72 199.75,-49 199.75,-49 199.75,-43 205.75,-37 211.75,-37 211.75,-37 356.04,-37 356.04,-37 362.04,-37 368.04,-43 368.04,-49 368.04,-49 368.04,-71.72 368.04,-71.72 368.04,-77.72 362.04,-83.72 356.04,-83.72"/>
+<text xml:space="preserve" text-anchor="start" x="239.71" y="-61.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Data lineage</text>
+<text xml:space="preserve" text-anchor="start" x="213.43" y="-48.66" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Live · cached · counted</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#qa" aria-label="Open Interface states">
+<path fill="#edf3fa" stroke="#7997b7" stroke-width="1.2" d="M540.58,-83.72C540.58,-83.72 418.04,-83.72 418.04,-83.72 412.04,-83.72 406.04,-77.72 406.04,-71.72 406.04,-71.72 406.04,-49 406.04,-49 406.04,-43 412.04,-37 418.04,-37 418.04,-37 540.58,-37 540.58,-37 546.58,-37 552.58,-43 552.58,-49 552.58,-49 552.58,-71.72 552.58,-71.72 552.58,-77.72 546.58,-83.72 540.58,-83.72"/>
+<text xml:space="preserve" text-anchor="start" x="424.28" y="-61.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Interface states</text>
+<text xml:space="preserve" text-anchor="start" x="419.72" y="-48.66" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Empty · error · retry</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#access" aria-label="Open Accessibility">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M723.34,-120.72C723.34,-120.72 623.89,-120.72 623.89,-120.72 617.89,-120.72 611.89,-114.72 611.89,-108.72 611.89,-108.72 611.89,-86 611.89,-86 611.89,-80 617.89,-74 623.89,-74 623.89,-74 723.34,-74 723.34,-74 729.34,-74 735.34,-80 735.34,-86 735.34,-86 735.34,-108.72 735.34,-108.72 735.34,-114.72 729.34,-120.72 723.34,-120.72"/>
+<text xml:space="preserve" text-anchor="start" x="627.76" y="-98.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Accessibility</text>
+<text xml:space="preserve" text-anchor="start" x="625.57" y="-85.66" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Focus · contrast</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#release" aria-label="Open Release evidence">
+<path fill="#edf3fa" stroke="#7997b7" stroke-width="1.2" d="M744.66,-46.72C744.66,-46.72 602.58,-46.72 602.58,-46.72 596.58,-46.72 590.58,-40.72 590.58,-34.72 590.58,-34.72 590.58,-12 590.58,-12 590.58,-6 596.58,0 602.58,0 602.58,0 744.66,0 744.66,0 750.66,0 756.66,-6 756.66,-12 756.66,-12 756.66,-34.72 756.66,-34.72 756.66,-40.72 750.66,-46.72 744.66,-46.72"/>
+<text xml:space="preserve" text-anchor="start" x="611.08" y="-24.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Release evidence</text>
+<text xml:space="preserve" text-anchor="start" x="604.26" y="-11.66" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#113750">Build · runtime · review</text>
+</a>
+</g>
+</g>
+</g>
+</svg>
+
+<svg class="phone" role="group" aria-label="Web Application diagram" width="316pt" height="278pt"
+ viewBox="0.00 0.00 316.00 278.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g class="graph" transform="scale(1 1) rotate(0) translate(8.64 269.52)">
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M140.54,-223.92C140.54,-215.2 140.54,-204.51 140.54,-194.87"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="142.81,-195.14 140.54,-188.64 138.26,-195.14 142.81,-195.14"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" d="M140.54,-149.2C140.54,-140.48 140.54,-129.79 140.54,-120.15"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="142.81,-120.42 140.54,-113.92 138.26,-120.42 142.81,-120.42"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" stroke-dasharray="5,2" d="M120.93,-74.48C110.34,-64.97 97.13,-53.11 85.68,-42.83"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="87.29,-41.22 80.93,-38.57 84.25,-44.61 87.29,-41.22"/>
+</g>
+<g class="edge">
+<path fill="none" stroke="#56758b" stroke-width="1.25" stroke-dasharray="5,2" d="M160.39,-74.48C171.1,-64.97 184.48,-53.11 196.07,-42.83"/>
+<polygon fill="#56758b" stroke="#56758b" stroke-width="1.25" points="197.53,-44.58 200.88,-38.56 194.51,-41.17 197.53,-44.58"/>
+</g>
+<g class="node">
+<g><a href="#schema" aria-label="Open Relationships">
+<path fill="#17344e" stroke="#17344e" stroke-width="1.2" d="M191.39,-260.88C191.39,-260.88 89.68,-260.88 89.68,-260.88 83.68,-260.88 77.68,-254.88 77.68,-248.88 77.68,-248.88 77.68,-236.16 77.68,-236.16 77.68,-230.16 83.68,-224.16 89.68,-224.16 89.68,-224.16 191.39,-224.16 191.39,-224.16 197.39,-224.16 203.39,-230.16 203.39,-236.16 203.39,-236.16 203.39,-248.88 203.39,-248.88 203.39,-254.88 197.39,-260.88 191.39,-260.88"/>
+<text xml:space="preserve" text-anchor="start" x="91.36" y="-239.02" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="white">Relationships</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#lineage" aria-label="Open Data lineage">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M186.4,-186.16C186.4,-186.16 94.67,-186.16 94.67,-186.16 88.67,-186.16 82.67,-180.16 82.67,-174.16 82.67,-174.16 82.67,-161.44 82.67,-161.44 82.67,-155.44 88.67,-149.44 94.67,-149.44 94.67,-149.44 186.4,-149.44 186.4,-149.44 192.4,-149.44 198.4,-155.44 198.4,-161.44 198.4,-161.44 198.4,-174.16 198.4,-174.16 198.4,-180.16 192.4,-186.16 186.4,-186.16"/>
+<text xml:space="preserve" text-anchor="start" x="96.35" y="-164.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Data lineage</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#qa" aria-label="Open Interface states">
+<path fill="#edf3fa" stroke="#7997b7" stroke-width="1.2" d="M197.24,-111.44C197.24,-111.44 83.83,-111.44 83.83,-111.44 77.83,-111.44 71.83,-105.44 71.83,-99.44 71.83,-99.44 71.83,-86.72 71.83,-86.72 71.83,-80.72 77.83,-74.72 83.83,-74.72 83.83,-74.72 197.24,-74.72 197.24,-74.72 203.24,-74.72 209.24,-80.72 209.24,-86.72 209.24,-86.72 209.24,-99.44 209.24,-99.44 209.24,-105.44 203.24,-111.44 197.24,-111.44"/>
+<text xml:space="preserve" text-anchor="start" x="85.51" y="-89.58" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Interface states</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#access" aria-label="Open Accessibility">
+<path fill="#e7f4f0" stroke="#609b99" stroke-width="1.2" d="M107.07,-36.72C107.07,-36.72 12,-36.72 12,-36.72 6,-36.72 0,-30.72 0,-24.72 0,-24.72 0,-12 0,-12 0,-6 6,0 12,0 12,0 107.07,0 107.07,0 113.07,0 119.07,-6 119.07,-12 119.07,-12 119.07,-24.72 119.07,-24.72 119.07,-30.72 113.07,-36.72 107.07,-36.72"/>
+<text xml:space="preserve" text-anchor="start" x="13.68" y="-14.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Accessibility</text>
+</a>
+</g>
+</g>
+<g class="node">
+<g><a href="#release" aria-label="Open Release evidence">
+<path fill="#edf3fa" stroke="#7997b7" stroke-width="1.2" d="M286.76,-36.72C286.76,-36.72 158.32,-36.72 158.32,-36.72 152.32,-36.72 146.32,-30.72 146.32,-24.72 146.32,-24.72 146.32,-12 146.32,-12 146.32,-6 152.32,0 158.32,0 158.32,0 286.76,0 286.76,0 292.76,0 298.76,-6 298.76,-12 298.76,-12 298.76,-24.72 298.76,-24.72 298.76,-30.72 292.76,-36.72 286.76,-36.72"/>
+<text xml:space="preserve" text-anchor="start" x="160" y="-14.86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="#113750">Release evidence</text>
+</a>
+</g>
+</g>
+</g>
+</svg>
+
+<p class="legend">Inspection points for a read-only review. Solid arrows follow the data; dashed arrows mark verification work.</p></div>
+<details class="directory"><summary>Diagram index · 4 figures</summary><div><a href="#fig-associations">Record associations</a>
+<a href="#fig-lineage">Analytics data lineage</a>
+<a href="#fig-review">CRISP-DM review plan</a>
+<a href="#fig-release">From source review to release acceptance</a></div></details>
+<div class="book">
+<nav aria-label="On this page" class="contents"><a href="#map">↑ System map</a>
+<a href="#schema"><span>01</span>Relationships</a>
+<a href="#lineage"><span>02</span>Data lineage</a>
+<a href="#qa"><span>03</span>Interface states</a>
+<a href="#access"><span>04</span>Accessibility</a>
+<a href="#release"><span>05</span>Release evidence</a>
+<button type="button" class="print">Print guide</button></nav>
+<div class="chapters">
+<section class="chapter" tabindex="-1" id="schema"><div class="marker"><small>01 / Relationships</small><a href="#map">Map ↑</a></div>
+<h2>Choose the correct unit of analysis</h2>
+<p>A record may have several participants, labels and revisions. A reviewer may evaluate several revisions. The number of rows produced by a join is not necessarily the number of records in the application.</p><figure class="plate" id="fig-associations"><a class="enlarge" href="figures/associations.svg" aria-label="Inspect Record associations"><img loading="lazy" src="figures/associations.svg" alt="Record associations"><span>Inspect diagram</span></a><figcaption><small>Anonymized relationship excerpt</small><h3>Record associations</h3><p>Arrows point from an association to the object it references. Two links between updates and accounts distinguish author from approver. The loop connects related updates.</p></figcaption></figure><aside class="call"><strong>Fixture.</strong> One record with two participants and three labels produces six joined rows. Expect one record, two participants and three labels. Test all three counts independently.</aside>
+</section>
+<section class="chapter" tabindex="-1" id="lineage"><div class="marker"><small>02 / Data lineage</small><a href="#map">Map ↑</a></div>
+<h2>Trace a metric before reporting a defect</h2>
+<figure class="plate" id="fig-lineage"><a class="enlarge" href="figures/lineage.svg" aria-label="Inspect Analytics data lineage"><img loading="lazy" src="figures/lineage.svg" alt="Analytics data lineage"><span>Inspect diagram</span></a><figcaption><small>Anonymized architecture map</small><h3>Analytics data lineage</h3><p>Follow live queries, daily summaries, cached peaks and request counters separately. A dashboard refresh time is not proof that every underlying measure was refreshed.</p></figcaption></figure>
+<figure class="plate" id="fig-review"><a class="enlarge" href="review.svg" aria-label="Inspect CRISP-DM review plan"><img loading="lazy" src="review.svg" alt="CRISP-DM review plan"><span>Inspect diagram</span></a><figcaption><small>Anonymized methodology proposal</small><h3>CRISP-DM review plan</h3><p>Define the decision and audience, inspect the population, document transformations, then compare results with known fixtures. This was a proposed review structure for descriptive analytics.</p></figcaption></figure>
+</section>
+<section class="chapter" tabindex="-1" id="qa"><div class="marker"><small>03 / Interface states</small><a href="#map">Map ↑</a></div>
+<h2>Distinguish an empty result from a failed request</h2>
+<div class="grid2"><article class="card"><p class="eyebrow">QA runbook</p><h3>Reproduce with synthetic data</h3><ol><li>Use a read-only test environment preloaded with six distinct labels, A–F, sorted alphabetically in groups of three. Expect A–C on page one and D–F on page two.</li><li>Tab to <b>Next</b> and press Enter. Compare the requested page, the returned labels and the visible rows. Check that keyboard focus remains visible.</li><li>Repeat with a simulated error on the second request. Restore the successful response and retry without changing the filter.</li></ol><p><b>Pass:</b> the error is distinguishable from an empty search. Retry shows D–F exactly once. Returning to page one restores A–C.</p></article>
+<article class="card"><p class="eyebrow">Strategy</p><h3>Separate retrieval from rendering</h3><p>I use a known sequence so a tester can detect duplicates and omissions even when the row count looks right.</p><div class="table-wrap"><table><thead><tr><th>Observation</th><th>Next check</th></tr></thead><tbody><tr><td>No second request</td><td>Compare keyboard and pointer activation.</td></tr><tr><td>Correct response, stale rows</td><td>Inspect how the view applies the response.</td></tr><tr><td>Failed request, “No results”</td><td>Check whether the error handler clears the list.</td></tr></tbody></table></div><p><b>Handoff:</b> record the build, input method, response status and expected versus observed labels. Omit account details and raw request headers.</p></article></div>
+<aside class="call"><strong>Product decision.</strong> Keeping old rows visible while page two fails is a separate design choice. The test must distinguish the page actually shown from the one requested. Do not mark a proposed visibility rule as an accepted requirement.</aside>
+</section>
+<section class="chapter" tabindex="-1" id="access"><div class="marker"><small>04 / Accessibility</small><a href="#map">Map ↑</a></div>
+<h2>Keyboard recovery and accessibility evidence</h2>
 <article class="card excerpt"><p class="eyebrow">Anonymized test report · Keyboard recovery</p><h3>The error disappeared. Did the data come back?</h3>
 <p>The original test started an accessibility scan as soon as the error alert disappeared. That condition was also true while the table was loading. A scan could finish without ever examining the recovered rows.</p>
 <div class="steps"><div><strong>01</strong>Return an error</div><div><strong>02</strong>Retry by keyboard</div><div><strong>03</strong>Wait for the expected row</div><div><strong>04</strong>Scan the recovered view</div></div>
@@ -25,8 +176,15 @@
 <p>Automated contrast findings by affected node, baseline → draft. Both builds passed all eight state and recovery checks.</p>
 <div class="table-wrap"><table><thead><tr><th>View</th><th>Empty</th><th>Populated</th><th>Error</th><th>Recovered</th></tr></thead><tbody><tr><td>List A</td><td>17 → 10</td><td>17 → 11</td><td>18 → 10</td><td>17 → 11</td></tr><tr><td>List B</td><td>21 → 17</td><td>22 → 18</td><td>16 → 10</td><td>22 → 18</td></tr></tbody></table></div>
 <p><b>Decision:</b> keep the corrected wait. Contrast findings fell in every state, but each scan still reported a landmark issue. Keep accessibility review open. These local synthetic checks did not test screen-reader announcements or production permissions.</p></details></article>
-<figure class="proof"><a href="review.svg" target="_blank" rel="noopener"><img src="review.svg" alt="CRISP-DM review map: Before diagnosing an empty result, check how the team defines the metric, filters the records and tests for failure."></a><figcaption><p class="eyebrow">Anonymized review proposal, not a deployment record</p><h3>CRISP-DM review map</h3><p>Before diagnosing an empty result, check how the team defines the metric, filters the records and tests for failure.</p><a href="review.svg" target="_blank" rel="noopener">Open full diagram ↗</a></figcaption></figure>
-<div class="grid2"><article class="card"><p class="eyebrow">QA runbook</p><h3>Reproduce with synthetic data</h3><ol><li>Use a read-only test environment preloaded with six distinct labels, A–F, sorted alphabetically in groups of three. Expect A–C on page one and D–F on page two.</li><li>Tab to <b>Next</b> and press Enter. Compare the requested page, the returned labels and the visible rows. Check that keyboard focus remains visible.</li><li>Repeat with a simulated error on the second request. Restore the successful response and retry without changing the filter.</li></ol><p><b>Pass:</b> the error is distinguishable from an empty search. Retry shows D–F exactly once. Returning to page one restores A–C.</p></article>
-<article class="card"><p class="eyebrow">Strategy</p><h3>Separate retrieval from rendering</h3><p>I use a known sequence so a tester can detect duplicates and omissions even when the row count looks right.</p><div class="table-wrap"><table><thead><tr><th>Observation</th><th>Next check</th></tr></thead><tbody><tr><td>No second request</td><td>Compare keyboard and pointer activation.</td></tr><tr><td>Correct response, stale rows</td><td>Inspect how the view applies the response.</td></tr><tr><td>Failed request, “No results”</td><td>Check whether the error handler clears the list.</td></tr></tbody></table></div><p><b>Handoff:</b> record the build, input method, response status and expected versus observed labels. Omit account details and raw request headers.</p></article></div>
-<div class="actions"><a class="btn" href="index.html">← Overview</a><a class="btn" href="#main" onclick="window.print();return false">Print this sample</a><a class="btn primary" href="#main">Back to top →</a></div></div></section>
+
+</section>
+<section class="chapter" tabindex="-1" id="release"><div class="marker"><small>05 / Release evidence</small><a href="#map">Map ↑</a></div>
+<h2>What qualifies as release evidence?</h2>
+<figure class="plate" id="fig-release"><a class="enlarge" href="figures/release.svg" aria-label="Inspect From source review to release acceptance"><img loading="lazy" src="figures/release.svg" alt="From source review to release acceptance"><span>Inspect diagram</span></a><figcaption><small>Anonymized release process</small><h3>From source review to release acceptance</h3><p>A build identifies a candidate artifact. Deployment requires a matching runtime record. A reviewer then checks behavior on that specific version. Dashed arrows require separate evidence.</p></figcaption></figure>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Evidence reference"><table><thead><tr><th scope="col">Evidence</th><th scope="col">Supports</th><th scope="col">Does not establish</th></tr></thead><tbody><tr><th scope="row">Revision and build record</th><td>The candidate was produced.</td><td>The same version is running.</td></tr><tr><th scope="row">Runtime version match</th><td>The intended artifact is present.</td><td>The user flow works.</td></tr><tr><th scope="row">Synthetic recovery test</th><td>A known fixture recovers.</td><td>Production permissions or screen-reader behavior.</td></tr><tr><th scope="row">Accessibility scan</th><td>Specific rule findings in a tested state.</td><td>Complete accessibility acceptance.</td></tr></tbody></table></div>
+</section>
+<div class="references"><h3>Source notes</h3><p>Anonymized object relationships · Analytics lineage review · Synthetic admin validation · Release evidence review.</p></div>
+<div class="actions"><a class="btn" href="index.html">← Overview</a><a class="btn primary" href="mladis-system.html">MLADIS System →</a></div>
+</div></div>
+<dialog id="viewer" aria-labelledby="figure-title"><div class="tools"><strong id="figure-title"></strong><button data-step="-1" aria-label="Zoom out">−</button><button data-step="1" aria-label="Zoom in">+</button><button id="fit">Fit</button><a id="original" target="_blank" rel="noopener">Open SVG</a><button id="close" autofocus>Close</button></div><div class="pan" tabindex="0" role="region" aria-label="Diagram, scroll to pan"><img alt="" draggable="false"></div></dialog>
 </main><footer class="footer"><div class="wrap"><strong>Piter Garcia</strong>Technical documentation &amp; strategy</div></footer></body></html>
